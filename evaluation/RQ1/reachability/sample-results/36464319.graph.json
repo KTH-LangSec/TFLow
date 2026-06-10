@@ -1,0 +1,4339 @@
+{
+  "metadata": {
+    "node_count": 296,
+    "edge_count": 320
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "36464319::__semantic_source__.file.09b664eb1023",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "file"
+    },
+    {
+      "id": "36464319::__semantic_source__.file.0bf09d7df67a",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "file"
+    },
+    {
+      "id": "36464319::__semantic_source__.file.0e09f02f201a",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "file"
+    },
+    {
+      "id": "36464319::__semantic_source__.file.409c4be08abf",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "file"
+    },
+    {
+      "id": "36464319::__semantic_source__.file.7ba6f44fbb38",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "file"
+    },
+    {
+      "id": "36464319::__semantic_source__.file.8a5e8230da3c",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "file"
+    },
+    {
+      "id": "36464319::__semantic_source__.file.99deb881aae2",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "file"
+    },
+    {
+      "id": "36464319::__semantic_source__.file.a506ef9a2269",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "file"
+    },
+    {
+      "id": "36464319::__semantic_source__.file.ae35a443e5d4",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "file"
+    },
+    {
+      "id": "36464319::aws_autoscaling_group.worker",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "worker"
+    },
+    {
+      "id": "36464319::aws_autoscaling_group.worker.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_autoscaling_group.worker.desired_capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "desired_capacity"
+    },
+    {
+      "id": "36464319::aws_autoscaling_group.worker.launch_configuration",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "launch_configuration"
+    },
+    {
+      "id": "36464319::aws_autoscaling_group.worker.max_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "max_size"
+    },
+    {
+      "id": "36464319::aws_autoscaling_group.worker.min_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "min_size"
+    },
+    {
+      "id": "36464319::aws_autoscaling_group.worker.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "name"
+    },
+    {
+      "id": "36464319::aws_autoscaling_group.worker.tag",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "tag"
+    },
+    {
+      "id": "36464319::aws_autoscaling_group.worker.tag.key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "key"
+    },
+    {
+      "id": "36464319::aws_autoscaling_group.worker.tag.propagate_at_launch",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "propagate_at_launch"
+    },
+    {
+      "id": "36464319::aws_autoscaling_group.worker.tag.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "value"
+    },
+    {
+      "id": "36464319::aws_autoscaling_group.worker.vpc_zone_identifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "vpc_zone_identifier"
+    },
+    {
+      "id": "36464319::aws_iam_instance_profile.master",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "master"
+    },
+    {
+      "id": "36464319::aws_iam_instance_profile.master.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_iam_instance_profile.master.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "name"
+    },
+    {
+      "id": "36464319::aws_iam_instance_profile.master.roles",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "roles"
+    },
+    {
+      "id": "36464319::aws_iam_instance_profile.worker",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "worker"
+    },
+    {
+      "id": "36464319::aws_iam_instance_profile.worker.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_iam_instance_profile.worker.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "name"
+    },
+    {
+      "id": "36464319::aws_iam_instance_profile.worker.roles",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "roles"
+    },
+    {
+      "id": "36464319::aws_iam_role.master",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "master"
+    },
+    {
+      "id": "36464319::aws_iam_role.master.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_iam_role.master.assume_role_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "assume_role_policy"
+    },
+    {
+      "id": "36464319::aws_iam_role.master.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "aws_iam_role.master.id"
+    },
+    {
+      "id": "36464319::aws_iam_role.master.name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "aws_iam_role.master.name"
+    },
+    {
+      "id": "36464319::aws_iam_role.master.path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "path"
+    },
+    {
+      "id": "36464319::aws_iam_role.worker",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "worker"
+    },
+    {
+      "id": "36464319::aws_iam_role.worker.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_iam_role.worker.assume_role_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "assume_role_policy"
+    },
+    {
+      "id": "36464319::aws_iam_role.worker.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "aws_iam_role.worker.id"
+    },
+    {
+      "id": "36464319::aws_iam_role.worker.name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "aws_iam_role.worker.name"
+    },
+    {
+      "id": "36464319::aws_iam_role.worker.path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "path"
+    },
+    {
+      "id": "36464319::aws_iam_role_policy.master",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "master"
+    },
+    {
+      "id": "36464319::aws_iam_role_policy.master.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_iam_role_policy.master.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "name"
+    },
+    {
+      "id": "36464319::aws_iam_role_policy.master.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "36464319::aws_iam_role_policy.master.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "role"
+    },
+    {
+      "id": "36464319::aws_iam_role_policy.worker",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "worker"
+    },
+    {
+      "id": "36464319::aws_iam_role_policy.worker.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_iam_role_policy.worker.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "name"
+    },
+    {
+      "id": "36464319::aws_iam_role_policy.worker.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "36464319::aws_iam_role_policy.worker.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "role"
+    },
+    {
+      "id": "36464319::aws_instance.etcd",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "etcd"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.ami",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "ami"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.associate_public_ip_address",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "associate_public_ip_address"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.connection[0]",
+      "kind": "connection",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "0"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "count"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.instance_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "instance_type"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.key_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "key_name"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.security_groups",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "security_groups"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.subnet_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "subnet_id"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.tags.Cluster",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "Cluster"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.tags.Name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "Name"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.tags.Role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "Role"
+    },
+    {
+      "id": "36464319::aws_instance.etcd.user_data",
+      "kind": "user_data",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "user_data"
+    },
+    {
+      "id": "36464319::aws_instance.master",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "master"
+    },
+    {
+      "id": "36464319::aws_instance.master.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_instance.master.ami",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "ami"
+    },
+    {
+      "id": "36464319::aws_instance.master.associate_public_ip_address",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "associate_public_ip_address"
+    },
+    {
+      "id": "36464319::aws_instance.master.connection[0]",
+      "kind": "connection",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "0"
+    },
+    {
+      "id": "36464319::aws_instance.master.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "count"
+    },
+    {
+      "id": "36464319::aws_instance.master.iam_instance_profile",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "iam_instance_profile"
+    },
+    {
+      "id": "36464319::aws_instance.master.instance_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "instance_type"
+    },
+    {
+      "id": "36464319::aws_instance.master.key_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "key_name"
+    },
+    {
+      "id": "36464319::aws_instance.master.private_ip",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "self.private_ip"
+    },
+    {
+      "id": "36464319::aws_instance.master.provisioner.file",
+      "kind": "provisioner",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "file"
+    },
+    {
+      "id": "36464319::aws_instance.master.provisioner.remote-exec",
+      "kind": "remote_exec",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "remote-exec"
+    },
+    {
+      "id": "36464319::aws_instance.master.provisioner.remote-exec.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "value"
+    },
+    {
+      "id": "36464319::aws_instance.master.public_ip",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "self.public_ip"
+    },
+    {
+      "id": "36464319::aws_instance.master.security_groups",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "security_groups"
+    },
+    {
+      "id": "36464319::aws_instance.master.subnet_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "subnet_id"
+    },
+    {
+      "id": "36464319::aws_instance.master.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "36464319::aws_instance.master.tags.Cluster",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "Cluster"
+    },
+    {
+      "id": "36464319::aws_instance.master.tags.Name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "Name"
+    },
+    {
+      "id": "36464319::aws_instance.master.tags.Role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "Role"
+    },
+    {
+      "id": "36464319::aws_instance.master.user_data",
+      "kind": "user_data",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "user_data"
+    },
+    {
+      "id": "36464319::aws_internet_gateway.kubernetes",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "kubernetes"
+    },
+    {
+      "id": "36464319::aws_internet_gateway.kubernetes.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_internet_gateway.kubernetes.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "aws_internet_gateway.kubernetes.id"
+    },
+    {
+      "id": "36464319::aws_internet_gateway.kubernetes.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "36464319::aws_internet_gateway.kubernetes.tags.Name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "Name"
+    },
+    {
+      "id": "36464319::aws_internet_gateway.kubernetes.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "36464319::aws_launch_configuration.worker",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "worker"
+    },
+    {
+      "id": "36464319::aws_launch_configuration.worker.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_launch_configuration.worker.associate_public_ip_address",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "associate_public_ip_address"
+    },
+    {
+      "id": "36464319::aws_launch_configuration.worker.iam_instance_profile",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "iam_instance_profile"
+    },
+    {
+      "id": "36464319::aws_launch_configuration.worker.image_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "image_id"
+    },
+    {
+      "id": "36464319::aws_launch_configuration.worker.instance_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "instance_type"
+    },
+    {
+      "id": "36464319::aws_launch_configuration.worker.key_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "key_name"
+    },
+    {
+      "id": "36464319::aws_launch_configuration.worker.name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "aws_launch_configuration.worker.name"
+    },
+    {
+      "id": "36464319::aws_launch_configuration.worker.security_groups",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "security_groups"
+    },
+    {
+      "id": "36464319::aws_launch_configuration.worker.user_data",
+      "kind": "user_data",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "user_data"
+    },
+    {
+      "id": "36464319::aws_route_table.kubernetes",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "kubernetes"
+    },
+    {
+      "id": "36464319::aws_route_table.kubernetes.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_route_table.kubernetes.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "aws_route_table.kubernetes.id"
+    },
+    {
+      "id": "36464319::aws_route_table.kubernetes.route",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "route"
+    },
+    {
+      "id": "36464319::aws_route_table.kubernetes.route.cidr_block",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "cidr_block"
+    },
+    {
+      "id": "36464319::aws_route_table.kubernetes.route.gateway_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "gateway_id"
+    },
+    {
+      "id": "36464319::aws_route_table.kubernetes.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "36464319::aws_route_table.kubernetes.tags.Name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "Name"
+    },
+    {
+      "id": "36464319::aws_route_table.kubernetes.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "36464319::aws_route_table_association.kubernetes",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "kubernetes"
+    },
+    {
+      "id": "36464319::aws_route_table_association.kubernetes.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_route_table_association.kubernetes.route_table_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "route_table_id"
+    },
+    {
+      "id": "36464319::aws_route_table_association.kubernetes.subnet_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "subnet_id"
+    },
+    {
+      "id": "36464319::aws_security_group.kubernetes",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "kubernetes"
+    },
+    {
+      "id": "36464319::aws_security_group.kubernetes.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_security_group.kubernetes.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "aws_security_group.kubernetes.id"
+    },
+    {
+      "id": "36464319::aws_security_group.kubernetes.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "name"
+    },
+    {
+      "id": "36464319::aws_security_group.kubernetes.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "36464319::aws_security_group.kubernetes.tags.Name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "Name"
+    },
+    {
+      "id": "36464319::aws_security_group.kubernetes.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_cluster",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "allow_all_cluster"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_cluster.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_cluster.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_cluster.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_cluster.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_cluster.source_security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "source_security_group_id"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_cluster.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_cluster.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "type"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_egress",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "allow_all_egress"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_egress.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_egress.cidr_blocks",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "cidr_blocks"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_egress.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_egress.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_egress.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_egress.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_all_egress.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "type"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_kube_api",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "allow_kube_api"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_kube_api.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_kube_api.cidr_blocks",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "cidr_blocks"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_kube_api.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_kube_api.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_kube_api.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_kube_api.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_kube_api.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "type"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_ssh",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "allow_ssh"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_ssh.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_ssh.cidr_blocks",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "cidr_blocks"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_ssh.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_ssh.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_ssh.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_ssh.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "36464319::aws_security_group_rule.allow_ssh.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "type"
+    },
+    {
+      "id": "36464319::aws_subnet.kubernetes",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "kubernetes"
+    },
+    {
+      "id": "36464319::aws_subnet.kubernetes.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_subnet.kubernetes.cidr_block",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "cidr_block"
+    },
+    {
+      "id": "36464319::aws_subnet.kubernetes.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "aws_subnet.kubernetes.id"
+    },
+    {
+      "id": "36464319::aws_subnet.kubernetes.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "36464319::aws_subnet.kubernetes.tags.Name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "Name"
+    },
+    {
+      "id": "36464319::aws_subnet.kubernetes.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "36464319::aws_vpc.kubernetes",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "kubernetes"
+    },
+    {
+      "id": "36464319::aws_vpc.kubernetes.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::aws_vpc.kubernetes.cidr_block",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "cidr_block"
+    },
+    {
+      "id": "36464319::aws_vpc.kubernetes.enable_dns_hostnames",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "enable_dns_hostnames"
+    },
+    {
+      "id": "36464319::aws_vpc.kubernetes.enable_dns_support",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "enable_dns_support"
+    },
+    {
+      "id": "36464319::aws_vpc.kubernetes.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "aws_vpc.kubernetes.id"
+    },
+    {
+      "id": "36464319::aws_vpc.kubernetes.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "36464319::aws_vpc.kubernetes.tags.Name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "Name"
+    },
+    {
+      "id": "36464319::count.index",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "count.index"
+    },
+    {
+      "id": "36464319::data.rendered",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "data.rendered"
+    },
+    {
+      "id": "36464319::etcd_discovery_url.txt",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "etcd_discovery_url.txt"
+    },
+    {
+      "id": "36464319::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "36464319",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "36464319::kube_token.txt",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "kube_token.txt"
+    },
+    {
+      "id": "36464319::null_resource.init-kubernetes",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "init-kubernetes"
+    },
+    {
+      "id": "36464319::null_resource.init-kubernetes.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::null_resource.init-kubernetes.connection[0]",
+      "kind": "connection",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "0"
+    },
+    {
+      "id": "36464319::null_resource.init-kubernetes.provisioner.local-exec",
+      "kind": "local_exec",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "local-exec"
+    },
+    {
+      "id": "36464319::null_resource.init-kubernetes.provisioner.remote-exec",
+      "kind": "remote_exec",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "remote-exec"
+    },
+    {
+      "id": "36464319::null_resource.init-kubernetes.triggers",
+      "kind": "null_resource_triggers",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "triggers"
+    },
+    {
+      "id": "36464319::null_resource.init-kubernetes.triggers.id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "id"
+    },
+    {
+      "id": "36464319::null_resource.master",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "master"
+    },
+    {
+      "id": "36464319::null_resource.master.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::null_resource.master.connection[0]",
+      "kind": "connection",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "0"
+    },
+    {
+      "id": "36464319::null_resource.master.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "count"
+    },
+    {
+      "id": "36464319::null_resource.master.provisioner.local-exec",
+      "kind": "local_exec",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "local-exec"
+    },
+    {
+      "id": "36464319::null_resource.master.provisioner.remote-exec",
+      "kind": "remote_exec",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "remote-exec"
+    },
+    {
+      "id": "36464319::null_resource.master.triggers",
+      "kind": "null_resource_triggers",
+      "semantic_role": "sink",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "triggers"
+    },
+    {
+      "id": "36464319::null_resource.master.triggers.cluster_instance_ids",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "cluster_instance_ids"
+    },
+    {
+      "id": "36464319::output.kubernetes-api-server",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "kubernetes-api-server"
+    },
+    {
+      "id": "36464319::path.cwd",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "path.cwd"
+    },
+    {
+      "id": "36464319::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "aws"
+    },
+    {
+      "id": "36464319::template_file.create-admin-tls",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "create-admin-tls"
+    },
+    {
+      "id": "36464319::template_file.create-admin-tls.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::template_file.create-admin-tls.rendered",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "template_file.create-admin-tls.rendered"
+    },
+    {
+      "id": "36464319::template_file.create-admin-tls.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "template"
+    },
+    {
+      "id": "36464319::template_file.create-master-tls",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "create-master-tls"
+    },
+    {
+      "id": "36464319::template_file.create-master-tls.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::template_file.create-master-tls.rendered",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "template_file.create-master-tls.rendered"
+    },
+    {
+      "id": "36464319::template_file.create-master-tls.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "template"
+    },
+    {
+      "id": "36464319::template_file.etcd-user-data",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "etcd-user-data"
+    },
+    {
+      "id": "36464319::template_file.etcd-user-data.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::template_file.etcd-user-data.rendered",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "template_file.etcd-user-data.rendered"
+    },
+    {
+      "id": "36464319::template_file.etcd-user-data.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "template"
+    },
+    {
+      "id": "36464319::template_file.etcd-user-data.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "36464319::template_file.etcd-user-data.vars.etcd_discovery_url",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "etcd_discovery_url"
+    },
+    {
+      "id": "36464319::template_file.init-kubernetes",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "init-kubernetes"
+    },
+    {
+      "id": "36464319::template_file.init-kubernetes.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::template_file.init-kubernetes.rendered",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "template_file.init-kubernetes.rendered"
+    },
+    {
+      "id": "36464319::template_file.init-kubernetes.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "template"
+    },
+    {
+      "id": "36464319::template_file.init-kubernetes.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "36464319::template_file.init-kubernetes.vars.ETCD_SERVER",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "ETCD_SERVER"
+    },
+    {
+      "id": "36464319::template_file.init-kubernetes.vars.POD_NETWORK",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "POD_NETWORK"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "kubectl-config"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config-file",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "kubectl-config-file"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config-file.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config-file.rendered",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "template_file.kubectl-config-file.rendered"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config-file.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "template"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config-file.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config-file.vars.api_secure_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "api_secure_port"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config-file.vars.cluster_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "cluster_name"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config-file.vars.cwd",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "cwd"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config-file.vars.master_ip",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "master_ip"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config-file.vars.token",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "token"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config.rendered",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "template_file.kubectl-config.rendered"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "template"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config.vars.api_secure_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "api_secure_port"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config.vars.cluster_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "cluster_name"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config.vars.cwd",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "cwd"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config.vars.server",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "server"
+    },
+    {
+      "id": "36464319::template_file.kubectl-config.vars.token",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "token"
+    },
+    {
+      "id": "36464319::template_file.master-env",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "master-env"
+    },
+    {
+      "id": "36464319::template_file.master-env.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::template_file.master-env.rendered",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "template_file.master-env.rendered"
+    },
+    {
+      "id": "36464319::template_file.master-env.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "template"
+    },
+    {
+      "id": "36464319::template_file.master-env.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "36464319::template_file.master-env.vars.API_SECURE_PORT",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "API_SECURE_PORT"
+    },
+    {
+      "id": "36464319::template_file.master-env.vars.ETCD_ENDPOINTS",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "ETCD_ENDPOINTS"
+    },
+    {
+      "id": "36464319::template_file.master-env.vars.KUBERNETES_VERSION",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "KUBERNETES_VERSION"
+    },
+    {
+      "id": "36464319::template_file.master-env.vars.SERVICE_IP_RANGE",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "SERVICE_IP_RANGE"
+    },
+    {
+      "id": "36464319::template_file.master-user-data",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "master-user-data"
+    },
+    {
+      "id": "36464319::template_file.master-user-data.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::template_file.master-user-data.rendered",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "template_file.master-user-data.rendered"
+    },
+    {
+      "id": "36464319::template_file.master-user-data.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "template"
+    },
+    {
+      "id": "36464319::template_file.master-user-data.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "36464319::template_file.master-user-data.vars.DNS_SERVICE_IP",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "DNS_SERVICE_IP"
+    },
+    {
+      "id": "36464319::template_file.master-user-data.vars.FLANNELD_ETCD_ENDPOINTS",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "FLANNELD_ETCD_ENDPOINTS"
+    },
+    {
+      "id": "36464319::template_file.master-user-data.vars.KUBERNETES_CONTAINERS_CIDR",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "KUBERNETES_CONTAINERS_CIDR"
+    },
+    {
+      "id": "36464319::template_file.master-user-data.vars.etcd_discovery_url",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "etcd_discovery_url"
+    },
+    {
+      "id": "36464319::template_file.openssl",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "openssl"
+    },
+    {
+      "id": "36464319::template_file.openssl.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::template_file.openssl.rendered",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "template_file.openssl.rendered"
+    },
+    {
+      "id": "36464319::template_file.openssl.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "template"
+    },
+    {
+      "id": "36464319::template_file.openssl.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "36464319::template_file.openssl.vars.instancelist",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "instancelist"
+    },
+    {
+      "id": "36464319::template_file.openssl.vars.k8s_service_ip",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "k8s_service_ip"
+    },
+    {
+      "id": "36464319::template_file.openssl.vars.master_dns",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "master_dns"
+    },
+    {
+      "id": "36464319::template_file.tokens.rendered",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "template_file.tokens.rendered"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "worker-user-data"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data.__inline_comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "__inline_comments__"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data.__inline_comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "value"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data.rendered",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "template_file.worker-user-data.rendered"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "template"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data.vars.DNS_SERVICE_IP",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "DNS_SERVICE_IP"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data.vars.FLANNELD_ETCD_ENDPOINTS",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "FLANNELD_ETCD_ENDPOINTS"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data.vars.KUBERNETES_VERSION",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "KUBERNETES_VERSION"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data.vars.MASTER_HOSTS",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "MASTER_HOSTS"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data.vars.ca_key_pem",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "ca_key_pem"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data.vars.ca_pem",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "ca_pem"
+    },
+    {
+      "id": "36464319::template_file.worker-user-data.vars.etcd_discovery_url",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "etcd_discovery_url"
+    },
+    {
+      "id": "36464319::var.access_key",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "var.access_key"
+    },
+    {
+      "id": "36464319::var.ami",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "var.ami"
+    },
+    {
+      "id": "36464319::var.api_secure_port",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "var.api_secure_port"
+    },
+    {
+      "id": "36464319::var.cluster_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "var.cluster_name"
+    },
+    {
+      "id": "36464319::var.containers_cidr",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/variables.tf",
+      "detail": "containers_cidr"
+    },
+    {
+      "id": "36464319::var.dns_service_ip",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "var.dns_service_ip"
+    },
+    {
+      "id": "36464319::var.etcd_instance_type",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "var.etcd_instance_type"
+    },
+    {
+      "id": "36464319::var.k8s_service_ip",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "var.k8s_service_ip"
+    },
+    {
+      "id": "36464319::var.kubernetes_version",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "var.kubernetes_version"
+    },
+    {
+      "id": "36464319::var.master_dns_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "var.master_dns_name"
+    },
+    {
+      "id": "36464319::var.master_instance_type",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "var.master_instance_type"
+    },
+    {
+      "id": "36464319::var.num_etcd",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "var.num_etcd"
+    },
+    {
+      "id": "36464319::var.num_master",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "var.num_master"
+    },
+    {
+      "id": "36464319::var.num_worker",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "var.num_worker"
+    },
+    {
+      "id": "36464319::var.pod_network",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "var.pod_network"
+    },
+    {
+      "id": "36464319::var.portal_net",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/variables.tf",
+      "detail": "portal_net"
+    },
+    {
+      "id": "36464319::var.region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "var.region"
+    },
+    {
+      "id": "36464319::var.secret_key",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "var.secret_key"
+    },
+    {
+      "id": "36464319::var.service_ip_range",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+      "detail": "var.service_ip_range"
+    },
+    {
+      "id": "36464319::var.ssh_key_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "var.ssh_key_name"
+    },
+    {
+      "id": "36464319::var.worker_instance_type",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36464319",
+      "source_file": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+      "detail": "var.worker_instance_type"
+    }
+  ],
+  "edges": [
+    {
+      "source": "36464319::__semantic_source__.file.09b664eb1023",
+      "target": "36464319::template_file.kubectl-config-file.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "36464319::__semantic_source__.file.0bf09d7df67a",
+      "target": "36464319::template_file.openssl.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "36464319::__semantic_source__.file.0e09f02f201a",
+      "target": "36464319::template_file.etcd-user-data.vars.etcd_discovery_url",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "36464319::__semantic_source__.file.0e09f02f201a",
+      "target": "36464319::template_file.master-user-data.vars.etcd_discovery_url",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "36464319::__semantic_source__.file.0e09f02f201a",
+      "target": "36464319::template_file.worker-user-data.vars.etcd_discovery_url",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "36464319::__semantic_source__.file.409c4be08abf",
+      "target": "36464319::template_file.worker-user-data.vars.ca_pem",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "36464319::__semantic_source__.file.7ba6f44fbb38",
+      "target": "36464319::template_file.master-user-data.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "36464319::__semantic_source__.file.8a5e8230da3c",
+      "target": "36464319::template_file.worker-user-data.vars.ca_key_pem",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "36464319::__semantic_source__.file.99deb881aae2",
+      "target": "36464319::template_file.worker-user-data.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "36464319::__semantic_source__.file.a506ef9a2269",
+      "target": "36464319::template_file.etcd-user-data.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "36464319::__semantic_source__.file.ae35a443e5d4",
+      "target": "36464319::template_file.kubectl-config-file.vars.token",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "36464319::__semantic_source__.file.ae35a443e5d4",
+      "target": "36464319::template_file.kubectl-config.vars.token",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_autoscaling_group.worker.__is_block__",
+      "target": "36464319::aws_autoscaling_group.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_autoscaling_group.worker.desired_capacity",
+      "target": "36464319::aws_autoscaling_group.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_autoscaling_group.worker.launch_configuration",
+      "target": "36464319::aws_autoscaling_group.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_autoscaling_group.worker.max_size",
+      "target": "36464319::aws_autoscaling_group.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_autoscaling_group.worker.min_size",
+      "target": "36464319::aws_autoscaling_group.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_autoscaling_group.worker.name",
+      "target": "36464319::aws_autoscaling_group.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_autoscaling_group.worker.tag",
+      "target": "36464319::aws_autoscaling_group.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_autoscaling_group.worker.tag.key",
+      "target": "36464319::aws_autoscaling_group.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_autoscaling_group.worker.tag.propagate_at_launch",
+      "target": "36464319::aws_autoscaling_group.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_autoscaling_group.worker.tag.value",
+      "target": "36464319::aws_autoscaling_group.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_autoscaling_group.worker.vpc_zone_identifier",
+      "target": "36464319::aws_autoscaling_group.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_instance_profile.master.__is_block__",
+      "target": "36464319::aws_iam_instance_profile.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_instance_profile.master.name",
+      "target": "36464319::aws_iam_instance_profile.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_instance_profile.master.name",
+      "target": "36464319::aws_instance.master.iam_instance_profile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_instance_profile.master.roles",
+      "target": "36464319::aws_iam_instance_profile.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_instance_profile.worker.__is_block__",
+      "target": "36464319::aws_iam_instance_profile.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_instance_profile.worker.name",
+      "target": "36464319::aws_iam_instance_profile.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_instance_profile.worker.name",
+      "target": "36464319::aws_launch_configuration.worker.iam_instance_profile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_instance_profile.worker.roles",
+      "target": "36464319::aws_iam_instance_profile.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role.master.__is_block__",
+      "target": "36464319::aws_iam_role.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role.master.assume_role_policy",
+      "target": "36464319::aws_iam_role.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role.master.id",
+      "target": "36464319::aws_iam_role_policy.master.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role.master.name",
+      "target": "36464319::aws_iam_instance_profile.master.roles",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role.master.name",
+      "target": "36464319::aws_iam_role.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role.master.path",
+      "target": "36464319::aws_iam_role.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role.worker.__is_block__",
+      "target": "36464319::aws_iam_role.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role.worker.assume_role_policy",
+      "target": "36464319::aws_iam_role.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role.worker.id",
+      "target": "36464319::aws_iam_role_policy.worker.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role.worker.name",
+      "target": "36464319::aws_iam_instance_profile.worker.roles",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role.worker.name",
+      "target": "36464319::aws_iam_role.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role.worker.path",
+      "target": "36464319::aws_iam_role.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role_policy.master.__is_block__",
+      "target": "36464319::aws_iam_role_policy.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role_policy.master.name",
+      "target": "36464319::aws_iam_role_policy.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role_policy.master.policy",
+      "target": "36464319::aws_iam_role_policy.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role_policy.master.role",
+      "target": "36464319::aws_iam_role_policy.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role_policy.worker.__is_block__",
+      "target": "36464319::aws_iam_role_policy.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role_policy.worker.name",
+      "target": "36464319::aws_iam_role_policy.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role_policy.worker.policy",
+      "target": "36464319::aws_iam_role_policy.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_iam_role_policy.worker.role",
+      "target": "36464319::aws_iam_role_policy.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd",
+      "target": "36464319::template_file.init-kubernetes.vars.ETCD_SERVER",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd",
+      "target": "36464319::template_file.master-env.vars.ETCD_ENDPOINTS",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd",
+      "target": "36464319::template_file.master-user-data.vars.FLANNELD_ETCD_ENDPOINTS",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd",
+      "target": "36464319::template_file.worker-user-data.vars.FLANNELD_ETCD_ENDPOINTS",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd.__is_block__",
+      "target": "36464319::aws_instance.etcd",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd.ami",
+      "target": "36464319::aws_instance.etcd",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd.associate_public_ip_address",
+      "target": "36464319::aws_instance.etcd",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd.count",
+      "target": "36464319::aws_instance.etcd",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd.instance_type",
+      "target": "36464319::aws_instance.etcd",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd.key_name",
+      "target": "36464319::aws_instance.etcd",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd.security_groups",
+      "target": "36464319::aws_instance.etcd",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd.subnet_id",
+      "target": "36464319::aws_instance.etcd",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd.tags",
+      "target": "36464319::aws_instance.etcd",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd.tags.Cluster",
+      "target": "36464319::aws_instance.etcd",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd.tags.Name",
+      "target": "36464319::aws_instance.etcd",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd.tags.Role",
+      "target": "36464319::aws_instance.etcd",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.etcd.user_data",
+      "target": "36464319::aws_instance.etcd",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master",
+      "target": "36464319::null_resource.init-kubernetes.connection[0]",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master",
+      "target": "36464319::null_resource.init-kubernetes.triggers.id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master",
+      "target": "36464319::null_resource.master.connection[0]",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master",
+      "target": "36464319::null_resource.master.provisioner.local-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master",
+      "target": "36464319::null_resource.master.triggers.cluster_instance_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master",
+      "target": "36464319::template_file.kubectl-config-file.vars.master_ip",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master",
+      "target": "36464319::template_file.kubectl-config.vars.server",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master",
+      "target": "36464319::template_file.openssl.vars.instancelist",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master",
+      "target": "36464319::template_file.worker-user-data.__inline_comments__.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master",
+      "target": "36464319::template_file.worker-user-data.vars.MASTER_HOSTS",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.__is_block__",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.ami",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.associate_public_ip_address",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.count",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.iam_instance_profile",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.instance_type",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.key_name",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.private_ip",
+      "target": "36464319::aws_instance.master.provisioner.remote-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.provisioner.remote-exec.value",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.public_ip",
+      "target": "36464319::aws_instance.master.provisioner.remote-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.security_groups",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.subnet_id",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.tags",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.tags.Cluster",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.tags.Name",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.tags.Role",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_instance.master.user_data",
+      "target": "36464319::aws_instance.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_internet_gateway.kubernetes.__is_block__",
+      "target": "36464319::aws_internet_gateway.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_internet_gateway.kubernetes.id",
+      "target": "36464319::aws_route_table.kubernetes.route.gateway_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_internet_gateway.kubernetes.tags",
+      "target": "36464319::aws_internet_gateway.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_internet_gateway.kubernetes.tags.Name",
+      "target": "36464319::aws_internet_gateway.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_internet_gateway.kubernetes.vpc_id",
+      "target": "36464319::aws_internet_gateway.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_launch_configuration.worker.__is_block__",
+      "target": "36464319::aws_launch_configuration.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_launch_configuration.worker.associate_public_ip_address",
+      "target": "36464319::aws_launch_configuration.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_launch_configuration.worker.iam_instance_profile",
+      "target": "36464319::aws_launch_configuration.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_launch_configuration.worker.image_id",
+      "target": "36464319::aws_launch_configuration.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_launch_configuration.worker.instance_type",
+      "target": "36464319::aws_launch_configuration.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_launch_configuration.worker.key_name",
+      "target": "36464319::aws_launch_configuration.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_launch_configuration.worker.name",
+      "target": "36464319::aws_autoscaling_group.worker.launch_configuration",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_launch_configuration.worker.security_groups",
+      "target": "36464319::aws_launch_configuration.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_launch_configuration.worker.user_data",
+      "target": "36464319::aws_launch_configuration.worker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_route_table.kubernetes.__is_block__",
+      "target": "36464319::aws_route_table.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_route_table.kubernetes.id",
+      "target": "36464319::aws_route_table_association.kubernetes.route_table_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_route_table.kubernetes.route",
+      "target": "36464319::aws_route_table.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_route_table.kubernetes.route.cidr_block",
+      "target": "36464319::aws_route_table.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_route_table.kubernetes.route.gateway_id",
+      "target": "36464319::aws_route_table.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_route_table.kubernetes.tags",
+      "target": "36464319::aws_route_table.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_route_table.kubernetes.tags.Name",
+      "target": "36464319::aws_route_table.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_route_table.kubernetes.vpc_id",
+      "target": "36464319::aws_route_table.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_route_table_association.kubernetes.__is_block__",
+      "target": "36464319::aws_route_table_association.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_route_table_association.kubernetes.route_table_id",
+      "target": "36464319::aws_route_table_association.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_route_table_association.kubernetes.subnet_id",
+      "target": "36464319::aws_route_table_association.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group.kubernetes.__is_block__",
+      "target": "36464319::aws_security_group.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group.kubernetes.id",
+      "target": "36464319::aws_instance.etcd.security_groups",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group.kubernetes.id",
+      "target": "36464319::aws_instance.master.security_groups",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group.kubernetes.id",
+      "target": "36464319::aws_launch_configuration.worker.security_groups",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group.kubernetes.id",
+      "target": "36464319::aws_security_group_rule.allow_all_cluster.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group.kubernetes.id",
+      "target": "36464319::aws_security_group_rule.allow_all_cluster.source_security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group.kubernetes.id",
+      "target": "36464319::aws_security_group_rule.allow_all_egress.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group.kubernetes.id",
+      "target": "36464319::aws_security_group_rule.allow_kube_api.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group.kubernetes.id",
+      "target": "36464319::aws_security_group_rule.allow_ssh.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group.kubernetes.name",
+      "target": "36464319::aws_security_group.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group.kubernetes.tags",
+      "target": "36464319::aws_security_group.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group.kubernetes.tags.Name",
+      "target": "36464319::aws_security_group.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group.kubernetes.vpc_id",
+      "target": "36464319::aws_security_group.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_cluster.__is_block__",
+      "target": "36464319::aws_security_group_rule.allow_all_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_cluster.from_port",
+      "target": "36464319::aws_security_group_rule.allow_all_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_cluster.protocol",
+      "target": "36464319::aws_security_group_rule.allow_all_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_cluster.security_group_id",
+      "target": "36464319::aws_security_group_rule.allow_all_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_cluster.source_security_group_id",
+      "target": "36464319::aws_security_group_rule.allow_all_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_cluster.to_port",
+      "target": "36464319::aws_security_group_rule.allow_all_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_cluster.type",
+      "target": "36464319::aws_security_group_rule.allow_all_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_egress.__is_block__",
+      "target": "36464319::aws_security_group_rule.allow_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_egress.cidr_blocks",
+      "target": "36464319::aws_security_group_rule.allow_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_egress.from_port",
+      "target": "36464319::aws_security_group_rule.allow_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_egress.protocol",
+      "target": "36464319::aws_security_group_rule.allow_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_egress.security_group_id",
+      "target": "36464319::aws_security_group_rule.allow_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_egress.to_port",
+      "target": "36464319::aws_security_group_rule.allow_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_all_egress.type",
+      "target": "36464319::aws_security_group_rule.allow_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_kube_api.__is_block__",
+      "target": "36464319::aws_security_group_rule.allow_kube_api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_kube_api.cidr_blocks",
+      "target": "36464319::aws_security_group_rule.allow_kube_api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_kube_api.from_port",
+      "target": "36464319::aws_security_group_rule.allow_kube_api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_kube_api.protocol",
+      "target": "36464319::aws_security_group_rule.allow_kube_api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_kube_api.security_group_id",
+      "target": "36464319::aws_security_group_rule.allow_kube_api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_kube_api.to_port",
+      "target": "36464319::aws_security_group_rule.allow_kube_api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_kube_api.type",
+      "target": "36464319::aws_security_group_rule.allow_kube_api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_ssh.__is_block__",
+      "target": "36464319::aws_security_group_rule.allow_ssh",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_ssh.cidr_blocks",
+      "target": "36464319::aws_security_group_rule.allow_ssh",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_ssh.from_port",
+      "target": "36464319::aws_security_group_rule.allow_ssh",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_ssh.protocol",
+      "target": "36464319::aws_security_group_rule.allow_ssh",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_ssh.security_group_id",
+      "target": "36464319::aws_security_group_rule.allow_ssh",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_ssh.to_port",
+      "target": "36464319::aws_security_group_rule.allow_ssh",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_security_group_rule.allow_ssh.type",
+      "target": "36464319::aws_security_group_rule.allow_ssh",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_subnet.kubernetes.__is_block__",
+      "target": "36464319::aws_subnet.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_subnet.kubernetes.cidr_block",
+      "target": "36464319::aws_subnet.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_subnet.kubernetes.id",
+      "target": "36464319::aws_autoscaling_group.worker.vpc_zone_identifier",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_subnet.kubernetes.id",
+      "target": "36464319::aws_instance.etcd.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_subnet.kubernetes.id",
+      "target": "36464319::aws_instance.master.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_subnet.kubernetes.id",
+      "target": "36464319::aws_route_table_association.kubernetes.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_subnet.kubernetes.tags",
+      "target": "36464319::aws_subnet.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_subnet.kubernetes.tags.Name",
+      "target": "36464319::aws_subnet.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_subnet.kubernetes.vpc_id",
+      "target": "36464319::aws_subnet.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_vpc.kubernetes.__is_block__",
+      "target": "36464319::aws_vpc.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_vpc.kubernetes.cidr_block",
+      "target": "36464319::aws_vpc.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_vpc.kubernetes.enable_dns_hostnames",
+      "target": "36464319::aws_vpc.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_vpc.kubernetes.enable_dns_support",
+      "target": "36464319::aws_vpc.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_vpc.kubernetes.id",
+      "target": "36464319::aws_internet_gateway.kubernetes.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_vpc.kubernetes.id",
+      "target": "36464319::aws_route_table.kubernetes.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_vpc.kubernetes.id",
+      "target": "36464319::aws_security_group.kubernetes.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_vpc.kubernetes.id",
+      "target": "36464319::aws_subnet.kubernetes.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_vpc.kubernetes.tags",
+      "target": "36464319::aws_vpc.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::aws_vpc.kubernetes.tags.Name",
+      "target": "36464319::aws_vpc.kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::count.index",
+      "target": "36464319::null_resource.master.connection[0]",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::count.index",
+      "target": "36464319::null_resource.master.provisioner.local-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::count.index",
+      "target": "36464319::template_file.openssl.vars.instancelist",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::data.rendered",
+      "target": "36464319::aws_instance.etcd.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::data.rendered",
+      "target": "36464319::aws_instance.master.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::data.rendered",
+      "target": "36464319::aws_launch_configuration.worker.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::etcd_discovery_url.txt",
+      "target": "36464319::template_file.etcd-user-data.vars.etcd_discovery_url",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::etcd_discovery_url.txt",
+      "target": "36464319::template_file.master-user-data.vars.etcd_discovery_url",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::etcd_discovery_url.txt",
+      "target": "36464319::template_file.worker-user-data.vars.etcd_discovery_url",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::kube_token.txt",
+      "target": "36464319::template_file.kubectl-config-file.vars.token",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::kube_token.txt",
+      "target": "36464319::template_file.kubectl-config.vars.token",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::null_resource.init-kubernetes.__is_block__",
+      "target": "36464319::null_resource.init-kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::null_resource.init-kubernetes.triggers",
+      "target": "36464319::null_resource.init-kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::null_resource.init-kubernetes.triggers.id",
+      "target": "36464319::null_resource.init-kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::null_resource.master.__is_block__",
+      "target": "36464319::null_resource.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::null_resource.master.count",
+      "target": "36464319::null_resource.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::null_resource.master.triggers",
+      "target": "36464319::null_resource.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::null_resource.master.triggers.cluster_instance_ids",
+      "target": "36464319::null_resource.master",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::path.cwd",
+      "target": "36464319::template_file.kubectl-config-file.vars.cwd",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::path.cwd",
+      "target": "36464319::template_file.kubectl-config.vars.cwd",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.create-admin-tls.__is_block__",
+      "target": "36464319::template_file.create-admin-tls",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.create-admin-tls.rendered",
+      "target": "36464319::null_resource.init-kubernetes.provisioner.local-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.create-admin-tls.template",
+      "target": "36464319::template_file.create-admin-tls",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.create-master-tls.__is_block__",
+      "target": "36464319::template_file.create-master-tls",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.create-master-tls.rendered",
+      "target": "36464319::null_resource.master.provisioner.local-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.create-master-tls.template",
+      "target": "36464319::template_file.create-master-tls",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.etcd-user-data.__is_block__",
+      "target": "36464319::template_file.etcd-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.etcd-user-data.rendered",
+      "target": "36464319::aws_instance.etcd.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.etcd-user-data.template",
+      "target": "36464319::template_file.etcd-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.etcd-user-data.vars",
+      "target": "36464319::template_file.etcd-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.etcd-user-data.vars.etcd_discovery_url",
+      "target": "36464319::template_file.etcd-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.init-kubernetes.__is_block__",
+      "target": "36464319::template_file.init-kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.init-kubernetes.rendered",
+      "target": "36464319::null_resource.init-kubernetes.provisioner.remote-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.init-kubernetes.template",
+      "target": "36464319::template_file.init-kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.init-kubernetes.vars",
+      "target": "36464319::template_file.init-kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.init-kubernetes.vars.ETCD_SERVER",
+      "target": "36464319::template_file.init-kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.init-kubernetes.vars.POD_NETWORK",
+      "target": "36464319::template_file.init-kubernetes",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config-file.__is_block__",
+      "target": "36464319::template_file.kubectl-config-file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config-file.rendered",
+      "target": "36464319::null_resource.init-kubernetes.provisioner.local-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config-file.template",
+      "target": "36464319::template_file.kubectl-config-file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config-file.vars",
+      "target": "36464319::template_file.kubectl-config-file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config-file.vars.api_secure_port",
+      "target": "36464319::template_file.kubectl-config-file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config-file.vars.cluster_name",
+      "target": "36464319::template_file.kubectl-config-file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config-file.vars.cwd",
+      "target": "36464319::template_file.kubectl-config-file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config-file.vars.master_ip",
+      "target": "36464319::template_file.kubectl-config-file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config-file.vars.token",
+      "target": "36464319::template_file.kubectl-config-file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config.__is_block__",
+      "target": "36464319::template_file.kubectl-config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config.rendered",
+      "target": "36464319::output.kubernetes-api-server",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config.template",
+      "target": "36464319::template_file.kubectl-config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config.vars",
+      "target": "36464319::template_file.kubectl-config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config.vars.api_secure_port",
+      "target": "36464319::template_file.kubectl-config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config.vars.cluster_name",
+      "target": "36464319::template_file.kubectl-config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config.vars.cwd",
+      "target": "36464319::template_file.kubectl-config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config.vars.server",
+      "target": "36464319::template_file.kubectl-config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.kubectl-config.vars.token",
+      "target": "36464319::template_file.kubectl-config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-env.__is_block__",
+      "target": "36464319::template_file.master-env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-env.rendered",
+      "target": "36464319::aws_instance.master.provisioner.remote-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-env.template",
+      "target": "36464319::template_file.master-env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-env.vars",
+      "target": "36464319::template_file.master-env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-env.vars.API_SECURE_PORT",
+      "target": "36464319::template_file.master-env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-env.vars.ETCD_ENDPOINTS",
+      "target": "36464319::template_file.master-env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-env.vars.KUBERNETES_VERSION",
+      "target": "36464319::template_file.master-env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-env.vars.SERVICE_IP_RANGE",
+      "target": "36464319::template_file.master-env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-user-data.__is_block__",
+      "target": "36464319::template_file.master-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-user-data.rendered",
+      "target": "36464319::aws_instance.master.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-user-data.template",
+      "target": "36464319::template_file.master-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-user-data.vars",
+      "target": "36464319::template_file.master-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-user-data.vars.DNS_SERVICE_IP",
+      "target": "36464319::template_file.master-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-user-data.vars.FLANNELD_ETCD_ENDPOINTS",
+      "target": "36464319::template_file.master-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-user-data.vars.KUBERNETES_CONTAINERS_CIDR",
+      "target": "36464319::template_file.master-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.master-user-data.vars.etcd_discovery_url",
+      "target": "36464319::template_file.master-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.openssl.__is_block__",
+      "target": "36464319::template_file.openssl",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.openssl.rendered",
+      "target": "36464319::null_resource.master.provisioner.local-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.openssl.template",
+      "target": "36464319::template_file.openssl",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.openssl.vars",
+      "target": "36464319::template_file.openssl",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.openssl.vars.instancelist",
+      "target": "36464319::template_file.openssl",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.openssl.vars.k8s_service_ip",
+      "target": "36464319::template_file.openssl",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.openssl.vars.master_dns",
+      "target": "36464319::template_file.openssl",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.tokens.rendered",
+      "target": "36464319::aws_instance.master.provisioner.remote-exec.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.worker-user-data.__inline_comments__",
+      "target": "36464319::template_file.worker-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.worker-user-data.__inline_comments__.value",
+      "target": "36464319::template_file.worker-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.worker-user-data.__is_block__",
+      "target": "36464319::template_file.worker-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.worker-user-data.rendered",
+      "target": "36464319::aws_launch_configuration.worker.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.worker-user-data.template",
+      "target": "36464319::template_file.worker-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.worker-user-data.vars",
+      "target": "36464319::template_file.worker-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.worker-user-data.vars.DNS_SERVICE_IP",
+      "target": "36464319::template_file.worker-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.worker-user-data.vars.FLANNELD_ETCD_ENDPOINTS",
+      "target": "36464319::template_file.worker-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.worker-user-data.vars.KUBERNETES_VERSION",
+      "target": "36464319::template_file.worker-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.worker-user-data.vars.MASTER_HOSTS",
+      "target": "36464319::template_file.worker-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.worker-user-data.vars.ca_key_pem",
+      "target": "36464319::template_file.worker-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.worker-user-data.vars.ca_pem",
+      "target": "36464319::template_file.worker-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::template_file.worker-user-data.vars.etcd_discovery_url",
+      "target": "36464319::template_file.worker-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.access_key",
+      "target": "36464319::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.ami",
+      "target": "36464319::aws_instance.etcd.ami",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.ami",
+      "target": "36464319::aws_instance.master.ami",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.ami",
+      "target": "36464319::aws_launch_configuration.worker.image_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.api_secure_port",
+      "target": "36464319::aws_security_group_rule.allow_kube_api.from_port",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.api_secure_port",
+      "target": "36464319::aws_security_group_rule.allow_kube_api.to_port",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.api_secure_port",
+      "target": "36464319::template_file.kubectl-config-file.vars.api_secure_port",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.api_secure_port",
+      "target": "36464319::template_file.kubectl-config.vars.api_secure_port",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.api_secure_port",
+      "target": "36464319::template_file.master-env.vars.API_SECURE_PORT",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.api_secure_port",
+      "target": "36464319::template_file.worker-user-data.vars.MASTER_HOSTS",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::aws_autoscaling_group.worker.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::aws_autoscaling_group.worker.tag.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::aws_instance.etcd.tags.Cluster",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::aws_instance.etcd.tags.Name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::aws_instance.master.tags.Cluster",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::aws_instance.master.tags.Name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::aws_internet_gateway.kubernetes.tags.Name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::aws_route_table.kubernetes.tags.Name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::aws_security_group.kubernetes.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::aws_security_group.kubernetes.tags.Name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::aws_subnet.kubernetes.tags.Name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::aws_vpc.kubernetes.tags.Name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::template_file.kubectl-config-file.vars.cluster_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.cluster_name",
+      "target": "36464319::template_file.kubectl-config.vars.cluster_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.dns_service_ip",
+      "target": "36464319::template_file.master-user-data.vars.DNS_SERVICE_IP",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.dns_service_ip",
+      "target": "36464319::template_file.worker-user-data.__inline_comments__.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.dns_service_ip",
+      "target": "36464319::template_file.worker-user-data.vars.DNS_SERVICE_IP",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.etcd_instance_type",
+      "target": "36464319::aws_instance.etcd.instance_type",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.k8s_service_ip",
+      "target": "36464319::template_file.openssl.vars.k8s_service_ip",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.kubernetes_version",
+      "target": "36464319::template_file.master-env.vars.KUBERNETES_VERSION",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.kubernetes_version",
+      "target": "36464319::template_file.worker-user-data.vars.KUBERNETES_VERSION",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.master_dns_name",
+      "target": "36464319::template_file.openssl.vars.master_dns",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.master_instance_type",
+      "target": "36464319::aws_instance.master.instance_type",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.num_etcd",
+      "target": "36464319::aws_instance.etcd.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.num_master",
+      "target": "36464319::aws_instance.master.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.num_master",
+      "target": "36464319::null_resource.master.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.num_worker",
+      "target": "36464319::aws_autoscaling_group.worker.desired_capacity",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.num_worker",
+      "target": "36464319::aws_autoscaling_group.worker.max_size",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.num_worker",
+      "target": "36464319::aws_autoscaling_group.worker.min_size",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.pod_network",
+      "target": "36464319::template_file.init-kubernetes.vars.POD_NETWORK",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.pod_network",
+      "target": "36464319::template_file.master-user-data.vars.KUBERNETES_CONTAINERS_CIDR",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.region",
+      "target": "36464319::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.secret_key",
+      "target": "36464319::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.service_ip_range",
+      "target": "36464319::template_file.master-env.vars.SERVICE_IP_RANGE",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.ssh_key_name",
+      "target": "36464319::aws_instance.etcd.key_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.ssh_key_name",
+      "target": "36464319::aws_instance.master.key_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.ssh_key_name",
+      "target": "36464319::aws_launch_configuration.worker.key_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36464319::var.worker_instance_type",
+      "target": "36464319::aws_launch_configuration.worker.instance_type",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "36464319": {
+      "directory": "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/kubernetes.tf",
+        "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/templates.tf",
+        "/home/moazen/IaC/TerraDS/36464319_extract_xtl3pz2w/36464319/variables.tf"
+      ],
+      "variables": [
+        "access_key",
+        "ami",
+        "api_secure_port",
+        "cluster_name",
+        "containers_cidr",
+        "dns_service_ip",
+        "etcd_instance_type",
+        "k8s_service_ip",
+        "kubernetes_version",
+        "master_dns_name",
+        "master_instance_type",
+        "num_etcd",
+        "num_master",
+        "num_worker",
+        "pod_network",
+        "portal_net",
+        "region",
+        "secret_key",
+        "service_ip_range",
+        "ssh_key_name",
+        "worker_instance_type"
+      ],
+      "outputs": [
+        "kubernetes-api-server"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "id": "D002",
+  "queryName": "Module pinning",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects `module` blocks that reference an external (registry, http, or git) source and supply a `version` attribute (or, for git sources, a `?ref=`/`?rev=` revision pin in the URL).",
+  "platform": "Terraform"
+}

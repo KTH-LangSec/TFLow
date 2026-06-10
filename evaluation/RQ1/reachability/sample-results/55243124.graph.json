@@ -1,0 +1,411 @@
+{
+  "metadata": {
+    "node_count": 28,
+    "edge_count": 25
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "55243124::__semantic_source__.file.24a41d468d42",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "file"
+    },
+    {
+      "id": "55243124::aws_cloudformation_stack.sns-topic",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "sns-topic"
+    },
+    {
+      "id": "55243124::aws_cloudformation_stack.sns-topic.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "55243124::aws_cloudformation_stack.sns-topic.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "55243124::aws_cloudformation_stack.sns-topic.outputs[",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/outputs.tf",
+      "detail": "aws_cloudformation_stack.sns-topic.outputs["
+    },
+    {
+      "id": "55243124::aws_cloudformation_stack.sns-topic.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "55243124::aws_cloudformation_stack.sns-topic.template_body",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "template_body"
+    },
+    {
+      "id": "55243124::data.template_file.cloudformation_sns_stack",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "cloudformation_sns_stack"
+    },
+    {
+      "id": "55243124::data.template_file.cloudformation_sns_stack.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "55243124::data.template_file.cloudformation_sns_stack.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "55243124::data.template_file.cloudformation_sns_stack.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "template"
+    },
+    {
+      "id": "55243124::data.template_file.cloudformation_sns_stack.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "55243124::data.template_file.cloudformation_sns_stack.vars.display_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "display_name"
+    },
+    {
+      "id": "55243124::data.template_file.cloudformation_sns_stack.vars.email_address",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "email_address"
+    },
+    {
+      "id": "55243124::data.template_file.cloudformation_sns_stack.vars.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "55243124::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "55243124",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "55243124::local.Terraform",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "Terraform"
+    },
+    {
+      "id": "55243124::local.Terraform-Module",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "Terraform-Module"
+    },
+    {
+      "id": "55243124::local.default_tags",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "local.default_tags"
+    },
+    {
+      "id": "55243124::output.arn",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/outputs.tf",
+      "detail": "arn"
+    },
+    {
+      "id": "55243124::path.module",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "path.module"
+    },
+    {
+      "id": "55243124::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/versions.tf",
+      "detail": "terraform"
+    },
+    {
+      "id": "55243124::var.additional_tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "var.additional_tags"
+    },
+    {
+      "id": "55243124::var.display_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "var.display_name"
+    },
+    {
+      "id": "55243124::var.email_address",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "var.email_address"
+    },
+    {
+      "id": "55243124::var.owner",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/variables.tf",
+      "detail": "owner"
+    },
+    {
+      "id": "55243124::var.protocol",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "var.protocol"
+    },
+    {
+      "id": "55243124::var.stack_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "55243124",
+      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "detail": "var.stack_name"
+    }
+  ],
+  "edges": [
+    {
+      "source": "55243124::__semantic_source__.file.24a41d468d42",
+      "target": "55243124::data.template_file.cloudformation_sns_stack.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "55243124::aws_cloudformation_stack.sns-topic.__is_block__",
+      "target": "55243124::aws_cloudformation_stack.sns-topic",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "55243124::aws_cloudformation_stack.sns-topic.name",
+      "target": "55243124::aws_cloudformation_stack.sns-topic",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "55243124::aws_cloudformation_stack.sns-topic.outputs[",
+      "target": "55243124::output.arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "55243124::aws_cloudformation_stack.sns-topic.tags",
+      "target": "55243124::aws_cloudformation_stack.sns-topic",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "55243124::aws_cloudformation_stack.sns-topic.template_body",
+      "target": "55243124::aws_cloudformation_stack.sns-topic",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "55243124::data.template_file.cloudformation_sns_stack.__is_block__",
+      "target": "55243124::data.template_file.cloudformation_sns_stack",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "55243124::data.template_file.cloudformation_sns_stack.rendered",
+      "target": "55243124::aws_cloudformation_stack.sns-topic.template_body",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "55243124::data.template_file.cloudformation_sns_stack.template",
+      "target": "55243124::data.template_file.cloudformation_sns_stack",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "55243124::data.template_file.cloudformation_sns_stack.template",
+      "target": "55243124::data.template_file.cloudformation_sns_stack.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "55243124::data.template_file.cloudformation_sns_stack.vars",
+      "target": "55243124::data.template_file.cloudformation_sns_stack",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "55243124::data.template_file.cloudformation_sns_stack.vars.display_name",
+      "target": "55243124::data.template_file.cloudformation_sns_stack",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "55243124::data.template_file.cloudformation_sns_stack.vars.display_name",
+      "target": "55243124::data.template_file.cloudformation_sns_stack.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "55243124::data.template_file.cloudformation_sns_stack.vars.email_address",
+      "target": "55243124::data.template_file.cloudformation_sns_stack",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "55243124::data.template_file.cloudformation_sns_stack.vars.email_address",
+      "target": "55243124::data.template_file.cloudformation_sns_stack.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "55243124::data.template_file.cloudformation_sns_stack.vars.protocol",
+      "target": "55243124::data.template_file.cloudformation_sns_stack",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "55243124::data.template_file.cloudformation_sns_stack.vars.protocol",
+      "target": "55243124::data.template_file.cloudformation_sns_stack.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "55243124::local.default_tags",
+      "target": "55243124::aws_cloudformation_stack.sns-topic.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "55243124::path.module",
+      "target": "55243124::data.template_file.cloudformation_sns_stack.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "55243124::var.additional_tags",
+      "target": "55243124::aws_cloudformation_stack.sns-topic.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "55243124::var.display_name",
+      "target": "55243124::data.template_file.cloudformation_sns_stack.vars.display_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "55243124::var.email_address",
+      "target": "55243124::data.template_file.cloudformation_sns_stack.vars.email_address",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "55243124::var.protocol",
+      "target": "55243124::data.template_file.cloudformation_sns_stack.vars.protocol",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "55243124::var.stack_name",
+      "target": "55243124::aws_cloudformation_stack.sns-topic.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "55243124::var.stack_name",
+      "target": "55243124::aws_cloudformation_stack.sns-topic.tags",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "55243124": {
+      "directory": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+        "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/outputs.tf",
+        "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/variables.tf",
+        "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/versions.tf"
+      ],
+      "variables": [
+        "additional_tags",
+        "display_name",
+        "email_address",
+        "owner",
+        "protocol",
+        "stack_name"
+      ],
+      "outputs": [
+        "arn"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

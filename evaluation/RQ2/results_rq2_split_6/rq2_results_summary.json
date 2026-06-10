@@ -1,0 +1,133 @@
+{
+  "metadata": {
+    "scan_dir": "repositories/split_6",
+    "timestamp": "2026-04-30T16:45:22.603536",
+    "total_tf_files_scanned": 234764,
+    "tool": "KICS",
+    "kics_version": "v2.1.20",
+    "queries_total": 12
+  },
+  "summary": {
+    "total_defense_detections": 25136,
+    "files_with_any_defense": 12179,
+    "files_with_any_defense_pct": 5.19
+  },
+  "per_defense": {
+    "D001": {
+      "name": "provider_pinning",
+      "label": "Provider pinning",
+      "threat_class": 1,
+      "occurrences": 3224,
+      "files": 2398
+    },
+    "D002": {
+      "name": "module_pinning",
+      "label": "Module pinning",
+      "threat_class": 1,
+      "occurrences": 3165,
+      "files": 1872
+    },
+    "D003": {
+      "name": "vendored_modules",
+      "label": "Vendored modules (local path)",
+      "threat_class": 1,
+      "occurrences": 3076,
+      "files": 1308
+    },
+    "D004": {
+      "name": "typed_inputs",
+      "label": "Typed inputs (non-any type)",
+      "threat_class": 2,
+      "occurrences": 3215,
+      "files": 371
+    },
+    "D005": {
+      "name": "input_validation",
+      "label": "Input validation blocks",
+      "threat_class": 2,
+      "occurrences": 3044,
+      "files": 879
+    },
+    "D006": {
+      "name": "runtime_checks",
+      "label": "Runtime checks (check blocks)",
+      "threat_class": 3,
+      "occurrences": 138,
+      "files": 78
+    },
+    "D007": {
+      "name": "destruction_guards",
+      "label": "Destruction guards (prevent_destroy)",
+      "threat_class": 3,
+      "occurrences": 824,
+      "files": 590
+    },
+    "D008": {
+      "name": "preconditions",
+      "label": "Preconditions",
+      "threat_class": 3,
+      "occurrences": 621,
+      "files": 468
+    },
+    "D009": {
+      "name": "protected_outputs",
+      "label": "Protected outputs (sensitive/ephemeral)",
+      "threat_class": 4,
+      "occurrences": 3200,
+      "files": 1781
+    },
+    "D010": {
+      "name": "protected_variables",
+      "label": "Protected variables (sensitive/ephemeral)",
+      "threat_class": 4,
+      "occurrences": 3189,
+      "files": 1640
+    },
+    "D011": {
+      "name": "ephemeral_state_boundaries",
+      "label": "Ephemeral state boundaries (ephemeral / write-only)",
+      "threat_class": 5,
+      "occurrences": 60,
+      "files": 38
+    },
+    "D012": {
+      "name": "hardened_remote_backends",
+      "label": "Hardened remote backends",
+      "threat_class": 5,
+      "occurrences": 1380,
+      "files": 1380
+    }
+  },
+  "per_threat_class": {
+    "1": {
+      "name": "Supply-Chain Compromise",
+      "total_detections": 9465,
+      "files_covered": 5348,
+      "files_covered_pct": 2.28
+    },
+    "2": {
+      "name": "Control-Plane / Input Compromise",
+      "total_detections": 6259,
+      "files_covered": 1198,
+      "files_covered_pct": 0.51
+    },
+    "3": {
+      "name": "Runtime Execution Compromise",
+      "total_detections": 1583,
+      "files_covered": 1127,
+      "files_covered_pct": 0.48
+    },
+    "4": {
+      "name": "Core-Artifact Compromise",
+      "total_detections": 6389,
+      "files_covered": 3408,
+      "files_covered_pct": 1.45
+    },
+    "5": {
+      "name": "State / Backend Compromise",
+      "total_detections": 1440,
+      "files_covered": 1418,
+      "files_covered_pct": 0.6
+    }
+  }
+}

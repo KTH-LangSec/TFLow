@@ -1,0 +1,5 @@
+digraph terraform_propagation_graph {
+  graph [rankdir=LR];
+  node [shape=box, fontsize=10];
+  "47937678::execution_context" [label="47937678::execution_context (execution_context)"];
+}

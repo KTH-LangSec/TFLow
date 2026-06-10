@@ -1,0 +1,8 @@
+{
+  "id": "D012",
+  "queryName": "Hardened remote backends",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects `terraform { backend \"...\" { ... } }` declarations that use a remote backend (s3, gcs, azurerm, remote, http, oss, cos, kubernetes, pg, consul, etcd, etcdv3) AND enable encryption-at-rest or use a service whose backend is encrypted by default (`remote`, Terraform Cloud).",
+  "platform": "Terraform"
+}

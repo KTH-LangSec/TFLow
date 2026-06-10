@@ -1,0 +1,8 @@
+{
+  "id": "012",
+  "queryName": "AWS user_data (bootstrapping sink)",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects user_data and user_data_base64 in AWS instances and launch configurations. User data scripts execute at boot and can be compromised.",
+  "platform": "Terraform"
+}

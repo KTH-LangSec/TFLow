@@ -1,0 +1,8 @@
+{
+  "id": "D008",
+  "queryName": "Preconditions",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects `precondition` blocks: inside `lifecycle { ... }` on resources or data sources (Terraform 1.2+), or directly inside `output` blocks.",
+  "platform": "Terraform"
+}

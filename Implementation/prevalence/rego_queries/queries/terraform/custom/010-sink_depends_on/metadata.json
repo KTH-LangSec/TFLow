@@ -1,0 +1,8 @@
+{
+  "id": "010",
+  "queryName": "Terraform depends_on usage (graph manipulation sink)",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects depends_on usage in resources and modules. Explicit dependency manipulation can alter execution order to enable timing-based attacks.",
+  "platform": "Terraform"
+}

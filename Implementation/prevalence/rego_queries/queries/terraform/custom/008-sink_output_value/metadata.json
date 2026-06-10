@@ -1,0 +1,8 @@
+{
+  "id": "008",
+  "queryName": "Terraform output block with value (exfiltration sink)",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects output blocks with value assignments. Output values propagate potentially sensitive data to consumers and can serve as exfiltration channels.",
+  "platform": "Terraform"
+}

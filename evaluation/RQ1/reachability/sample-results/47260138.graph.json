@@ -1,0 +1,2351 @@
+{
+  "metadata": {
+    "node_count": 163,
+    "edge_count": 160
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/.terraform/modules/modules.json",
+    "Remote module source not resolved: github.com/terraform-community-modules/tf_aws_ubuntu_ami/ebs (module key bastion_ami)"
+  ],
+  "nodes": [
+    {
+      "id": "47260138.samples::aws_iam_instance_profile.s3_readonly",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "s3_readonly"
+    },
+    {
+      "id": "47260138.samples::aws_iam_instance_profile.s3_readonly-allow_associateaddress",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "s3_readonly-allow_associateaddress"
+    },
+    {
+      "id": "47260138.samples::aws_iam_instance_profile.s3_readonly-allow_associateaddress.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138.samples::aws_iam_instance_profile.s3_readonly-allow_associateaddress.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "name"
+    },
+    {
+      "id": "47260138.samples::aws_iam_instance_profile.s3_readonly-allow_associateaddress.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "role"
+    },
+    {
+      "id": "47260138.samples::aws_iam_instance_profile.s3_readonly.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138.samples::aws_iam_instance_profile.s3_readonly.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "name"
+    },
+    {
+      "id": "47260138.samples::aws_iam_instance_profile.s3_readonly.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "role"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role.s3_readonly",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "s3_readonly"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "s3_readonly-allow_associateaddress"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress.assume_role_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "assume_role_policy"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "aws_iam_role.s3_readonly-allow_associateaddress.id"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress.name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "aws_iam_role.s3_readonly-allow_associateaddress.name"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress.path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "path"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role.s3_readonly.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role.s3_readonly.assume_role_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "assume_role_policy"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role.s3_readonly.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "aws_iam_role.s3_readonly.id"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role.s3_readonly.name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "aws_iam_role.s3_readonly.name"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role.s3_readonly.path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "path"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "s3_readonly-allow_associateaddress_policy"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "name"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+      "detail": "role"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role_policy.s3_readonly_policy",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "s3_readonly_policy"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role_policy.s3_readonly_policy.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role_policy.s3_readonly_policy.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "name"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role_policy.s3_readonly_policy.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "47260138.samples::aws_iam_role_policy.s3_readonly_policy.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+      "detail": "role"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket.ssh_public_keys",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "ssh_public_keys"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket.ssh_public_keys.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket.ssh_public_keys.acl",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "acl"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket.ssh_public_keys.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "bucket"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket.ssh_public_keys.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket.ssh_public_keys.region",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "region"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket_object.ssh_public_keys",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "ssh_public_keys"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "__comments__"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "value"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "bucket"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "count"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "depends_on"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "key"
+    },
+    {
+      "id": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.source",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "source"
+    },
+    {
+      "id": "47260138.samples::count.index",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "count.index"
+    },
+    {
+      "id": "47260138.samples::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "47260138.samples",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "47260138.samples::module.bastion_ami.distribution",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/ami.tf",
+      "detail": "distribution"
+    },
+    {
+      "id": "47260138.samples::module.bastion_ami.instance_type",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/ami.tf",
+      "detail": "instance_type"
+    },
+    {
+      "id": "47260138.samples::module.bastion_ami.region",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/ami.tf",
+      "detail": "region"
+    },
+    {
+      "id": "47260138.samples::module.bastion_ami.source",
+      "kind": "module_source",
+      "semantic_role": "artifact",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/ami.tf",
+      "detail": "bastion_ami"
+    },
+    {
+      "id": "47260138.samples::var.ssh_public_key_names",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138.samples",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf",
+      "detail": "ssh_public_key_names"
+    },
+    {
+      "id": "47260138::__semantic_source__.file.bf5db39ad9f6",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "file"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "bastion"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.desired_capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "desired_capacity"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.enabled_metrics",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "enabled_metrics"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.force_delete",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "force_delete"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.health_check_grace_period",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "health_check_grace_period"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.health_check_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "health_check_type"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/outputs.tf",
+      "detail": "aws_autoscaling_group.bastion.id"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.launch_configuration",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "launch_configuration"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "0"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.max_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "max_size"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.min_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "min_size"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.vpc_zone_identifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "vpc_zone_identifier"
+    },
+    {
+      "id": "47260138::aws_autoscaling_group.bastion.wait_for_capacity_timeout",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "wait_for_capacity_timeout"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "bastion"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.associate_public_ip_address",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "associate_public_ip_address"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.enable_monitoring",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "enable_monitoring"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.iam_instance_profile",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "iam_instance_profile"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.image_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "image_id"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.instance_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "instance_type"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.key_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "key_name"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "0"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "aws_launch_configuration.bastion.name"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.name_prefix",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "name_prefix"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.root_block_device",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "root_block_device"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.root_block_device.volume_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "volume_size"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.security_groups",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "security_groups"
+    },
+    {
+      "id": "47260138::aws_launch_configuration.bastion.user_data",
+      "kind": "user_data",
+      "semantic_role": "sink",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "user_data"
+    },
+    {
+      "id": "47260138::aws_security_group.bastion",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "bastion"
+    },
+    {
+      "id": "47260138::aws_security_group.bastion.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138::aws_security_group.bastion.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "description"
+    },
+    {
+      "id": "47260138::aws_security_group.bastion.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "aws_security_group.bastion.id"
+    },
+    {
+      "id": "47260138::aws_security_group.bastion.id]",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "aws_security_group.bastion.id]"
+    },
+    {
+      "id": "47260138::aws_security_group.bastion.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "47260138::aws_security_group.bastion.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "47260138::aws_security_group.bastion.tags.Name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "Name"
+    },
+    {
+      "id": "47260138::aws_security_group.bastion.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.bastion_all_egress",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "bastion_all_egress"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.bastion_all_egress.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.bastion_all_egress.cidr_blocks",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "cidr_blocks"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.bastion_all_egress.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.bastion_all_egress.ipv6_cidr_blocks",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "ipv6_cidr_blocks"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.bastion_all_egress.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.bastion_all_egress.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.bastion_all_egress.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.bastion_all_egress.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "type"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_ingress",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "ssh_ingress"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_ingress.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_ingress.cidr_blocks",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "cidr_blocks"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_ingress.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_ingress.ipv6_cidr_blocks",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "ipv6_cidr_blocks"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_ingress.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_ingress.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_ingress.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_ingress.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "type"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_sg_ingress",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "ssh_sg_ingress"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_sg_ingress.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_sg_ingress.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "count"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_sg_ingress.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_sg_ingress.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_sg_ingress.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_sg_ingress.source_security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "source_security_group_id"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_sg_ingress.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "47260138::aws_security_group_rule.ssh_sg_ingress.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "type"
+    },
+    {
+      "id": "47260138::count.index",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "count.index"
+    },
+    {
+      "id": "47260138::data.template_file.user_data",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "user_data"
+    },
+    {
+      "id": "47260138::data.template_file.user_data.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "47260138::data.template_file.user_data.rendered",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "data.template_file.user_data.rendered"
+    },
+    {
+      "id": "47260138::data.template_file.user_data.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "template"
+    },
+    {
+      "id": "47260138::data.template_file.user_data.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "47260138::data.template_file.user_data.vars.additional_user_data_script",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "additional_user_data_script"
+    },
+    {
+      "id": "47260138::data.template_file.user_data.vars.enable_hourly_cron_updates",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "enable_hourly_cron_updates"
+    },
+    {
+      "id": "47260138::data.template_file.user_data.vars.keys_update_frequency",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "keys_update_frequency"
+    },
+    {
+      "id": "47260138::data.template_file.user_data.vars.s3_bucket_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "s3_bucket_name"
+    },
+    {
+      "id": "47260138::data.template_file.user_data.vars.s3_bucket_uri",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "s3_bucket_uri"
+    },
+    {
+      "id": "47260138::data.template_file.user_data.vars.ssh_user",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "ssh_user"
+    },
+    {
+      "id": "47260138::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "47260138",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "47260138::output.asg_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/outputs.tf",
+      "detail": "asg_id"
+    },
+    {
+      "id": "47260138::output.security_group_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/outputs.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "47260138::output.ssh_user",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/outputs.tf",
+      "detail": "ssh_user"
+    },
+    {
+      "id": "47260138::path.module",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "path.module"
+    },
+    {
+      "id": "47260138::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/versions.tf",
+      "detail": "terraform"
+    },
+    {
+      "id": "47260138::var.additional_user_data_script",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.additional_user_data_script"
+    },
+    {
+      "id": "47260138::var.allowed_cidr",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.allowed_cidr"
+    },
+    {
+      "id": "47260138::var.allowed_ipv6_cidr",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.allowed_ipv6_cidr"
+    },
+    {
+      "id": "47260138::var.allowed_security_groups",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.allowed_security_groups"
+    },
+    {
+      "id": "47260138::var.ami",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.ami"
+    },
+    {
+      "id": "47260138::var.apply_changes_immediately",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.apply_changes_immediately"
+    },
+    {
+      "id": "47260138::var.associate_public_ip_address",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.associate_public_ip_address"
+    },
+    {
+      "id": "47260138::var.eip",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.eip"
+    },
+    {
+      "id": "47260138::var.enable_hourly_cron_updates",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.enable_hourly_cron_updates"
+    },
+    {
+      "id": "47260138::var.enable_monitoring",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.enable_monitoring"
+    },
+    {
+      "id": "47260138::var.extra_tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.extra_tags"
+    },
+    {
+      "id": "47260138::var.iam_instance_profile",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.iam_instance_profile"
+    },
+    {
+      "id": "47260138::var.instance_type",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.instance_type"
+    },
+    {
+      "id": "47260138::var.instance_volume_size_gb",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.instance_volume_size_gb"
+    },
+    {
+      "id": "47260138::var.key_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.key_name"
+    },
+    {
+      "id": "47260138::var.keys_update_frequency",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.keys_update_frequency"
+    },
+    {
+      "id": "47260138::var.name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.name"
+    },
+    {
+      "id": "47260138::var.region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/variables.tf",
+      "detail": "region"
+    },
+    {
+      "id": "47260138::var.s3_bucket_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.s3_bucket_name"
+    },
+    {
+      "id": "47260138::var.s3_bucket_uri",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.s3_bucket_uri"
+    },
+    {
+      "id": "47260138::var.security_group_ids",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.security_group_ids"
+    },
+    {
+      "id": "47260138::var.ssh_user",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.ssh_user"
+    },
+    {
+      "id": "47260138::var.subnet_ids",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.subnet_ids"
+    },
+    {
+      "id": "47260138::var.user_data_file",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.user_data_file"
+    },
+    {
+      "id": "47260138::var.vpc_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "47260138",
+      "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+      "detail": "var.vpc_id"
+    }
+  ],
+  "edges": [
+    {
+      "source": "47260138.samples::aws_iam_instance_profile.s3_readonly-allow_associateaddress.__is_block__",
+      "target": "47260138.samples::aws_iam_instance_profile.s3_readonly-allow_associateaddress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_instance_profile.s3_readonly-allow_associateaddress.name",
+      "target": "47260138.samples::aws_iam_instance_profile.s3_readonly-allow_associateaddress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_instance_profile.s3_readonly-allow_associateaddress.role",
+      "target": "47260138.samples::aws_iam_instance_profile.s3_readonly-allow_associateaddress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_instance_profile.s3_readonly.__is_block__",
+      "target": "47260138.samples::aws_iam_instance_profile.s3_readonly",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_instance_profile.s3_readonly.name",
+      "target": "47260138.samples::aws_iam_instance_profile.s3_readonly",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_instance_profile.s3_readonly.role",
+      "target": "47260138.samples::aws_iam_instance_profile.s3_readonly",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress.__is_block__",
+      "target": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress.assume_role_policy",
+      "target": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress.id",
+      "target": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress.name",
+      "target": "47260138.samples::aws_iam_instance_profile.s3_readonly-allow_associateaddress.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress.name",
+      "target": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress.path",
+      "target": "47260138.samples::aws_iam_role.s3_readonly-allow_associateaddress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role.s3_readonly.__is_block__",
+      "target": "47260138.samples::aws_iam_role.s3_readonly",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role.s3_readonly.assume_role_policy",
+      "target": "47260138.samples::aws_iam_role.s3_readonly",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role.s3_readonly.id",
+      "target": "47260138.samples::aws_iam_role_policy.s3_readonly_policy.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role.s3_readonly.name",
+      "target": "47260138.samples::aws_iam_instance_profile.s3_readonly.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role.s3_readonly.name",
+      "target": "47260138.samples::aws_iam_role.s3_readonly",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role.s3_readonly.path",
+      "target": "47260138.samples::aws_iam_role.s3_readonly",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy.__is_block__",
+      "target": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy.name",
+      "target": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy.policy",
+      "target": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy.role",
+      "target": "47260138.samples::aws_iam_role_policy.s3_readonly-allow_associateaddress_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role_policy.s3_readonly_policy.__is_block__",
+      "target": "47260138.samples::aws_iam_role_policy.s3_readonly_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role_policy.s3_readonly_policy.name",
+      "target": "47260138.samples::aws_iam_role_policy.s3_readonly_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role_policy.s3_readonly_policy.policy",
+      "target": "47260138.samples::aws_iam_role_policy.s3_readonly_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_iam_role_policy.s3_readonly_policy.role",
+      "target": "47260138.samples::aws_iam_role_policy.s3_readonly_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket.ssh_public_keys",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket.ssh_public_keys.__is_block__",
+      "target": "47260138.samples::aws_s3_bucket.ssh_public_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket.ssh_public_keys.acl",
+      "target": "47260138.samples::aws_s3_bucket.ssh_public_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket.ssh_public_keys.bucket",
+      "target": "47260138.samples::aws_s3_bucket.ssh_public_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket.ssh_public_keys.bucket",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket.ssh_public_keys.policy",
+      "target": "47260138.samples::aws_s3_bucket.ssh_public_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket.ssh_public_keys.region",
+      "target": "47260138.samples::aws_s3_bucket.ssh_public_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.__comments__",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.__comments__.value",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.__is_block__",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.bucket",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.count",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.depends_on",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.key",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.source",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::count.index",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.key",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::count.index",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.source",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::module.bastion_ami.source",
+      "target": "47260138.samples::module.bastion_ami",
+      "kind": "module-source",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::var.ssh_public_key_names",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::var.ssh_public_key_names",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.key",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138.samples::var.ssh_public_key_names",
+      "target": "47260138.samples::aws_s3_bucket_object.ssh_public_keys.source",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::__semantic_source__.file.bf5db39ad9f6",
+      "target": "47260138::data.template_file.user_data.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.__is_block__",
+      "target": "47260138::aws_autoscaling_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.desired_capacity",
+      "target": "47260138::aws_autoscaling_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.enabled_metrics",
+      "target": "47260138::aws_autoscaling_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.force_delete",
+      "target": "47260138::aws_autoscaling_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.health_check_grace_period",
+      "target": "47260138::aws_autoscaling_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.health_check_type",
+      "target": "47260138::aws_autoscaling_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.id",
+      "target": "47260138::output.asg_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.launch_configuration",
+      "target": "47260138::aws_autoscaling_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.max_size",
+      "target": "47260138::aws_autoscaling_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.min_size",
+      "target": "47260138::aws_autoscaling_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.name",
+      "target": "47260138::aws_autoscaling_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.tags",
+      "target": "47260138::aws_autoscaling_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.vpc_zone_identifier",
+      "target": "47260138::aws_autoscaling_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_autoscaling_group.bastion.wait_for_capacity_timeout",
+      "target": "47260138::aws_autoscaling_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.__is_block__",
+      "target": "47260138::aws_launch_configuration.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.associate_public_ip_address",
+      "target": "47260138::aws_launch_configuration.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.enable_monitoring",
+      "target": "47260138::aws_launch_configuration.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.iam_instance_profile",
+      "target": "47260138::aws_launch_configuration.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.image_id",
+      "target": "47260138::aws_launch_configuration.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.instance_type",
+      "target": "47260138::aws_launch_configuration.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.key_name",
+      "target": "47260138::aws_launch_configuration.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.name",
+      "target": "47260138::aws_autoscaling_group.bastion.launch_configuration",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.name",
+      "target": "47260138::aws_autoscaling_group.bastion.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.name_prefix",
+      "target": "47260138::aws_launch_configuration.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.root_block_device",
+      "target": "47260138::aws_launch_configuration.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.root_block_device.volume_size",
+      "target": "47260138::aws_launch_configuration.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.security_groups",
+      "target": "47260138::aws_launch_configuration.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_launch_configuration.bastion.user_data",
+      "target": "47260138::aws_launch_configuration.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group.bastion.__is_block__",
+      "target": "47260138::aws_security_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group.bastion.description",
+      "target": "47260138::aws_security_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group.bastion.id",
+      "target": "47260138::aws_security_group_rule.bastion_all_egress.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group.bastion.id",
+      "target": "47260138::aws_security_group_rule.ssh_ingress.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group.bastion.id",
+      "target": "47260138::aws_security_group_rule.ssh_sg_ingress.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group.bastion.id",
+      "target": "47260138::output.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group.bastion.id]",
+      "target": "47260138::aws_launch_configuration.bastion.security_groups",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group.bastion.name",
+      "target": "47260138::aws_security_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group.bastion.tags",
+      "target": "47260138::aws_security_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group.bastion.tags.Name",
+      "target": "47260138::aws_security_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group.bastion.vpc_id",
+      "target": "47260138::aws_security_group.bastion",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.bastion_all_egress.__is_block__",
+      "target": "47260138::aws_security_group_rule.bastion_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.bastion_all_egress.cidr_blocks",
+      "target": "47260138::aws_security_group_rule.bastion_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.bastion_all_egress.from_port",
+      "target": "47260138::aws_security_group_rule.bastion_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.bastion_all_egress.ipv6_cidr_blocks",
+      "target": "47260138::aws_security_group_rule.bastion_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.bastion_all_egress.protocol",
+      "target": "47260138::aws_security_group_rule.bastion_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.bastion_all_egress.security_group_id",
+      "target": "47260138::aws_security_group_rule.bastion_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.bastion_all_egress.to_port",
+      "target": "47260138::aws_security_group_rule.bastion_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.bastion_all_egress.type",
+      "target": "47260138::aws_security_group_rule.bastion_all_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_ingress.__is_block__",
+      "target": "47260138::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_ingress.cidr_blocks",
+      "target": "47260138::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_ingress.from_port",
+      "target": "47260138::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_ingress.ipv6_cidr_blocks",
+      "target": "47260138::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_ingress.protocol",
+      "target": "47260138::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_ingress.security_group_id",
+      "target": "47260138::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_ingress.to_port",
+      "target": "47260138::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_ingress.type",
+      "target": "47260138::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_sg_ingress.__is_block__",
+      "target": "47260138::aws_security_group_rule.ssh_sg_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_sg_ingress.count",
+      "target": "47260138::aws_security_group_rule.ssh_sg_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_sg_ingress.from_port",
+      "target": "47260138::aws_security_group_rule.ssh_sg_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_sg_ingress.protocol",
+      "target": "47260138::aws_security_group_rule.ssh_sg_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_sg_ingress.security_group_id",
+      "target": "47260138::aws_security_group_rule.ssh_sg_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_sg_ingress.source_security_group_id",
+      "target": "47260138::aws_security_group_rule.ssh_sg_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_sg_ingress.to_port",
+      "target": "47260138::aws_security_group_rule.ssh_sg_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::aws_security_group_rule.ssh_sg_ingress.type",
+      "target": "47260138::aws_security_group_rule.ssh_sg_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::count.index",
+      "target": "47260138::aws_security_group_rule.ssh_sg_ingress.source_security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.__is_block__",
+      "target": "47260138::data.template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.rendered",
+      "target": "47260138::aws_launch_configuration.bastion.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.template",
+      "target": "47260138::data.template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.template",
+      "target": "47260138::data.template_file.user_data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.vars",
+      "target": "47260138::data.template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.vars.additional_user_data_script",
+      "target": "47260138::data.template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.vars.additional_user_data_script",
+      "target": "47260138::data.template_file.user_data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.vars.enable_hourly_cron_updates",
+      "target": "47260138::data.template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.vars.enable_hourly_cron_updates",
+      "target": "47260138::data.template_file.user_data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.vars.keys_update_frequency",
+      "target": "47260138::data.template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.vars.keys_update_frequency",
+      "target": "47260138::data.template_file.user_data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.vars.s3_bucket_name",
+      "target": "47260138::data.template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.vars.s3_bucket_name",
+      "target": "47260138::data.template_file.user_data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.vars.s3_bucket_uri",
+      "target": "47260138::data.template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.vars.s3_bucket_uri",
+      "target": "47260138::data.template_file.user_data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.vars.ssh_user",
+      "target": "47260138::data.template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "47260138::data.template_file.user_data.vars.ssh_user",
+      "target": "47260138::data.template_file.user_data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::path.module",
+      "target": "47260138::data.template_file.user_data.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.additional_user_data_script",
+      "target": "47260138::data.template_file.user_data.vars.additional_user_data_script",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.allowed_cidr",
+      "target": "47260138::aws_security_group_rule.ssh_ingress.cidr_blocks",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.allowed_ipv6_cidr",
+      "target": "47260138::aws_security_group_rule.ssh_ingress.ipv6_cidr_blocks",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.allowed_security_groups",
+      "target": "47260138::aws_security_group_rule.ssh_sg_ingress.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.allowed_security_groups",
+      "target": "47260138::aws_security_group_rule.ssh_sg_ingress.source_security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.ami",
+      "target": "47260138::aws_launch_configuration.bastion.image_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.apply_changes_immediately",
+      "target": "47260138::aws_autoscaling_group.bastion.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.associate_public_ip_address",
+      "target": "47260138::aws_launch_configuration.bastion.associate_public_ip_address",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.eip",
+      "target": "47260138::aws_autoscaling_group.bastion.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.enable_hourly_cron_updates",
+      "target": "47260138::data.template_file.user_data.vars.enable_hourly_cron_updates",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.enable_monitoring",
+      "target": "47260138::aws_launch_configuration.bastion.enable_monitoring",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.extra_tags",
+      "target": "47260138::aws_autoscaling_group.bastion.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.iam_instance_profile",
+      "target": "47260138::aws_launch_configuration.bastion.iam_instance_profile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.instance_type",
+      "target": "47260138::aws_launch_configuration.bastion.instance_type",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.instance_volume_size_gb",
+      "target": "47260138::aws_launch_configuration.bastion.root_block_device.volume_size",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.key_name",
+      "target": "47260138::aws_launch_configuration.bastion.key_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.keys_update_frequency",
+      "target": "47260138::data.template_file.user_data.vars.keys_update_frequency",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.name",
+      "target": "47260138::aws_autoscaling_group.bastion.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.name",
+      "target": "47260138::aws_autoscaling_group.bastion.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.name",
+      "target": "47260138::aws_launch_configuration.bastion.name_prefix",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.name",
+      "target": "47260138::aws_security_group.bastion.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.name",
+      "target": "47260138::aws_security_group.bastion.tags.Name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.s3_bucket_name",
+      "target": "47260138::data.template_file.user_data.vars.s3_bucket_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.s3_bucket_uri",
+      "target": "47260138::data.template_file.user_data.vars.s3_bucket_uri",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.security_group_ids",
+      "target": "47260138::aws_launch_configuration.bastion.security_groups",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.ssh_user",
+      "target": "47260138::data.template_file.user_data.vars.ssh_user",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.ssh_user",
+      "target": "47260138::output.ssh_user",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.subnet_ids",
+      "target": "47260138::aws_autoscaling_group.bastion.vpc_zone_identifier",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.user_data_file",
+      "target": "47260138::data.template_file.user_data.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "47260138::var.vpc_id",
+      "target": "47260138::aws_security_group.bastion.vpc_id",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "47260138": {
+      "directory": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/main.tf",
+        "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/outputs.tf",
+        "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/variables.tf",
+        "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/versions.tf"
+      ],
+      "variables": [
+        "additional_user_data_script",
+        "allowed_cidr",
+        "allowed_ipv6_cidr",
+        "allowed_security_groups",
+        "ami",
+        "apply_changes_immediately",
+        "associate_public_ip_address",
+        "eip",
+        "enable_hourly_cron_updates",
+        "enable_monitoring",
+        "extra_tags",
+        "iam_instance_profile",
+        "instance_type",
+        "instance_volume_size_gb",
+        "key_name",
+        "keys_update_frequency",
+        "name",
+        "region",
+        "s3_bucket_name",
+        "s3_bucket_uri",
+        "security_group_ids",
+        "ssh_user",
+        "subnet_ids",
+        "user_data_file",
+        "vpc_id"
+      ],
+      "outputs": [
+        "asg_id",
+        "security_group_id",
+        "ssh_user"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    },
+    "47260138.samples": {
+      "directory": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/ami.tf",
+        "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_allow_associateaddress.tf",
+        "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/iam_s3_readonly.tf",
+        "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/s3_ssh_public_keys.tf"
+      ],
+      "variables": [
+        "ssh_public_key_names"
+      ],
+      "outputs": [],
+      "module_calls": [
+        {
+          "label": "bastion_ami",
+          "source": "github.com/terraform-community-modules/tf_aws_ubuntu_ami/ebs",
+          "args": [
+            "distribution",
+            "instance_type",
+            "region"
+          ],
+          "module_path": "module.bastion_ami",
+          "source_file": "/home/moazen/IaC/TerraDS/47260138_extract_bjywrdi8/47260138/samples/ami.tf"
+        }
+      ],
+      "parse_errors": []
+    }
+  }
+}

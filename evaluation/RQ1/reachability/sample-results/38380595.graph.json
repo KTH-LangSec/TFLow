@@ -1,0 +1,870 @@
+{
+  "metadata": {
+    "node_count": 60,
+    "edge_count": 55
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "ecs-cluster"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.availability_zones",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "availability_zones"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.default_cooldown",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "aws_autoscaling_group.ecs-cluster.default_cooldown"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.desired_capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "desired_capacity"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.health_check_grace_period",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "health_check_grace_period"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.health_check_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "health_check_type"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "aws_autoscaling_group.ecs-cluster.id"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.launch_configuration",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "launch_configuration"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.load_balancers",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "aws_autoscaling_group.ecs-cluster.load_balancers"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.max_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "max_size"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.min_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "min_size"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "name"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.tag",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "tag"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.tag.key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "key"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.tag.propagate_at_launch",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "propagate_at_launch"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.tag.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "value"
+    },
+    {
+      "id": "38380595::aws_autoscaling_group.ecs-cluster.vpc_zone_identifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "vpc_zone_identifier"
+    },
+    {
+      "id": "38380595::aws_launch_configuration.ecs",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "ecs"
+    },
+    {
+      "id": "38380595::aws_launch_configuration.ecs.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "38380595::aws_launch_configuration.ecs.iam_instance_profile",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "iam_instance_profile"
+    },
+    {
+      "id": "38380595::aws_launch_configuration.ecs.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "aws_launch_configuration.ecs.id"
+    },
+    {
+      "id": "38380595::aws_launch_configuration.ecs.image_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "image_id"
+    },
+    {
+      "id": "38380595::aws_launch_configuration.ecs.instance_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "instance_type"
+    },
+    {
+      "id": "38380595::aws_launch_configuration.ecs.key_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "key_name"
+    },
+    {
+      "id": "38380595::aws_launch_configuration.ecs.name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "aws_launch_configuration.ecs.name"
+    },
+    {
+      "id": "38380595::aws_launch_configuration.ecs.security_groups",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "security_groups"
+    },
+    {
+      "id": "38380595::aws_launch_configuration.ecs.user_data",
+      "kind": "user_data",
+      "semantic_role": "sink",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "user_data"
+    },
+    {
+      "id": "38380595::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "38380595",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "38380595::output.autoscaling.availability_zones",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "autoscaling.availability_zones"
+    },
+    {
+      "id": "38380595::output.autoscaling.default_cooldown",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "autoscaling.default_cooldown"
+    },
+    {
+      "id": "38380595::output.autoscaling.desired_capacity",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "autoscaling.desired_capacity"
+    },
+    {
+      "id": "38380595::output.autoscaling.health_check_grace_period",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "autoscaling.health_check_grace_period"
+    },
+    {
+      "id": "38380595::output.autoscaling.health_check_type",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "autoscaling.health_check_type"
+    },
+    {
+      "id": "38380595::output.autoscaling.id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "autoscaling.id"
+    },
+    {
+      "id": "38380595::output.autoscaling.launch_configuration",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "autoscaling.launch_configuration"
+    },
+    {
+      "id": "38380595::output.autoscaling.load_balancers",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "autoscaling.load_balancers"
+    },
+    {
+      "id": "38380595::output.autoscaling.max_size",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "autoscaling.max_size"
+    },
+    {
+      "id": "38380595::output.autoscaling.min_size",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "autoscaling.min_size"
+    },
+    {
+      "id": "38380595::output.autoscaling.name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "autoscaling.name"
+    },
+    {
+      "id": "38380595::output.autoscaling.vpc_zone_identifier",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "autoscaling.vpc_zone_identifier"
+    },
+    {
+      "id": "38380595::output.launch_configuration.id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+      "detail": "launch_configuration.id"
+    },
+    {
+      "id": "38380595::var.ami",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "var.ami"
+    },
+    {
+      "id": "38380595::var.ami.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/variables.tf",
+      "detail": "value"
+    },
+    {
+      "id": "38380595::var.availability_zones",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "var.availability_zones"
+    },
+    {
+      "id": "38380595::var.cluster_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "var.cluster_name"
+    },
+    {
+      "id": "38380595::var.desired_capacity",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "var.desired_capacity"
+    },
+    {
+      "id": "38380595::var.environment_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "var.environment_name"
+    },
+    {
+      "id": "38380595::var.health_check_grace_period",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "var.health_check_grace_period"
+    },
+    {
+      "id": "38380595::var.iam_instance_profile",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "var.iam_instance_profile"
+    },
+    {
+      "id": "38380595::var.instance_type",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "var.instance_type"
+    },
+    {
+      "id": "38380595::var.key_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "var.key_name"
+    },
+    {
+      "id": "38380595::var.max_size",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "var.max_size"
+    },
+    {
+      "id": "38380595::var.min_size",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "var.min_size"
+    },
+    {
+      "id": "38380595::var.region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/variables.tf",
+      "detail": "region"
+    },
+    {
+      "id": "38380595::var.registry_auth",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "var.registry_auth"
+    },
+    {
+      "id": "38380595::var.registry_email",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "var.registry_email"
+    },
+    {
+      "id": "38380595::var.registry_url",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "var.registry_url"
+    },
+    {
+      "id": "38380595::var.security_group_ids",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+      "detail": "var.security_group_ids"
+    },
+    {
+      "id": "38380595::var.subnet_ids",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "38380595",
+      "source_file": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+      "detail": "var.subnet_ids"
+    }
+  ],
+  "edges": [
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.__is_block__",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.availability_zones",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.availability_zones",
+      "target": "38380595::output.autoscaling.availability_zones",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.default_cooldown",
+      "target": "38380595::output.autoscaling.default_cooldown",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.desired_capacity",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.desired_capacity",
+      "target": "38380595::output.autoscaling.desired_capacity",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.health_check_grace_period",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.health_check_grace_period",
+      "target": "38380595::output.autoscaling.health_check_grace_period",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.health_check_type",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.health_check_type",
+      "target": "38380595::output.autoscaling.health_check_type",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.id",
+      "target": "38380595::output.autoscaling.id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.launch_configuration",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.launch_configuration",
+      "target": "38380595::output.autoscaling.launch_configuration",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.load_balancers",
+      "target": "38380595::output.autoscaling.load_balancers",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.max_size",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.max_size",
+      "target": "38380595::output.autoscaling.max_size",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.min_size",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.min_size",
+      "target": "38380595::output.autoscaling.min_size",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.name",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.name",
+      "target": "38380595::output.autoscaling.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.tag",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.tag.key",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.tag.propagate_at_launch",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.tag.value",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.vpc_zone_identifier",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_autoscaling_group.ecs-cluster.vpc_zone_identifier",
+      "target": "38380595::output.autoscaling.vpc_zone_identifier",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_launch_configuration.ecs.__is_block__",
+      "target": "38380595::aws_launch_configuration.ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_launch_configuration.ecs.iam_instance_profile",
+      "target": "38380595::aws_launch_configuration.ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_launch_configuration.ecs.id",
+      "target": "38380595::output.launch_configuration.id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_launch_configuration.ecs.image_id",
+      "target": "38380595::aws_launch_configuration.ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_launch_configuration.ecs.instance_type",
+      "target": "38380595::aws_launch_configuration.ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_launch_configuration.ecs.key_name",
+      "target": "38380595::aws_launch_configuration.ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_launch_configuration.ecs.name",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster.launch_configuration",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_launch_configuration.ecs.name",
+      "target": "38380595::aws_launch_configuration.ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_launch_configuration.ecs.security_groups",
+      "target": "38380595::aws_launch_configuration.ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::aws_launch_configuration.ecs.user_data",
+      "target": "38380595::aws_launch_configuration.ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.ami",
+      "target": "38380595::aws_launch_configuration.ecs.image_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.availability_zones",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster.availability_zones",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.cluster_name",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.cluster_name",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster.tag.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.cluster_name",
+      "target": "38380595::aws_launch_configuration.ecs.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.cluster_name",
+      "target": "38380595::aws_launch_configuration.ecs.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.desired_capacity",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster.desired_capacity",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.environment_name",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster.tag.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.health_check_grace_period",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster.health_check_grace_period",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.iam_instance_profile",
+      "target": "38380595::aws_launch_configuration.ecs.iam_instance_profile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.instance_type",
+      "target": "38380595::aws_launch_configuration.ecs.instance_type",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.key_name",
+      "target": "38380595::aws_launch_configuration.ecs.key_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.max_size",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster.max_size",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.min_size",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster.min_size",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.registry_auth",
+      "target": "38380595::aws_launch_configuration.ecs.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.registry_email",
+      "target": "38380595::aws_launch_configuration.ecs.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.registry_url",
+      "target": "38380595::aws_launch_configuration.ecs.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.security_group_ids",
+      "target": "38380595::aws_launch_configuration.ecs.security_groups",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "38380595::var.subnet_ids",
+      "target": "38380595::aws_autoscaling_group.ecs-cluster.vpc_zone_identifier",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "38380595": {
+      "directory": "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+        "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+        "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/outputs.tf",
+        "/home/moazen/IaC/TerraDS/38380595_extract_m_cyagob/38380595/variables.tf"
+      ],
+      "variables": [
+        "ami",
+        "availability_zones",
+        "cluster_name",
+        "desired_capacity",
+        "environment_name",
+        "health_check_grace_period",
+        "iam_instance_profile",
+        "instance_type",
+        "key_name",
+        "max_size",
+        "min_size",
+        "region",
+        "registry_auth",
+        "registry_email",
+        "registry_url",
+        "security_group_ids",
+        "subnet_ids"
+      ],
+      "outputs": [
+        "autoscaling.availability_zones",
+        "autoscaling.default_cooldown",
+        "autoscaling.desired_capacity",
+        "autoscaling.health_check_grace_period",
+        "autoscaling.health_check_type",
+        "autoscaling.id",
+        "autoscaling.launch_configuration",
+        "autoscaling.load_balancers",
+        "autoscaling.max_size",
+        "autoscaling.min_size",
+        "autoscaling.name",
+        "autoscaling.vpc_zone_identifier",
+        "launch_configuration.id"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

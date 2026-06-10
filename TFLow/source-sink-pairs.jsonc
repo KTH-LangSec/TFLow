@@ -1,0 +1,119 @@
+{
+  "subclasses": [
+    // {
+    //   "id": "1.1",
+    //   "sources": [
+    //     {"kind": "module"}
+    //   ],
+    //   "sinks": [
+    //     {"kind":"resource"},
+    //     {"kind":"provider_config"}
+    //   ]
+    // },
+    // {
+    //   "id": "1.2",
+    //   "sources": [
+    //     {"kind": "provider_config"}
+    //   ],
+    //   "sinks": [
+    //     {"kind": "plugin_load_path"}
+    //   ]
+    // },
+    {
+      "id": "2.1",
+      "sources": [
+        {"kind": "variable"},
+        {"kind": "file_input"}
+      ],
+      "sinks": [
+        {"kind": "resource"}
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {"kind": "variable"},
+        {"kind": "data"},
+        {"kind": "file_input"}
+      ],
+      "sinks": [
+        {"kind": "backend_config"}
+      ]
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {"kind": "data", "id_regex": "data\\.terraform_remote_state\\."},
+        {"kind": "attribute", "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."},
+        {"kind": "policy_artifact"},
+        {"kind": "data", "id_regex": "data\\.external\\."}
+      ],
+      "sinks": [
+        {"kind": "resource"}
+      ]
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {"kind": "data"},
+        {"kind": "module_output"},
+        {"kind": "variable"},
+        {"kind": "file_input"}
+      ],
+      "sinks": [
+        {"kind": "local_exec"},
+        {"kind": "data", "id_regex": "data\\.external\\."},
+        {"kind": "remote_exec"}
+      ]
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {"kind": "data"},
+        {"kind": "variable"},
+        {"kind": "module_output"},
+        {"kind": "file_input"}
+      ],
+      "sinks": [
+        {"kind": "templatefile"},
+        {"kind": "resource", "id_regex": "terraform_data\\."},
+        {"kind": "custom_data"},
+        {"kind": "null_resource_triggers"},
+        {"kind": "data", "id_regex": "data\\.external\\."}
+      ]
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {"kind": "module_output"}
+      ],
+      "sinks": [
+        {"kind": "depends_on"}
+      ]
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {"kind": "data"},
+        {"kind": "variable"},
+        {"kind": "tfstate_input"},
+        {"kind": "file_input"}
+      ],
+      "sinks": [
+        {"kind": "output"},
+        {"kind": "log_artifact"}
+      ]
+    },
+    {
+      "id": "5.2",
+      "sources": [
+        {"kind": "tfstate_input"},
+        {"kind": "data", "id_regex": "data\\.terraform_remote_state\\."},
+        {"kind": "attribute", "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."}
+      ],
+      "sinks": [
+        {"kind": "resource"}
+      ]
+    }
+  ]
+}

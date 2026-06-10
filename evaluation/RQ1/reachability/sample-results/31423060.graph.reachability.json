@@ -1,0 +1,1177 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-22T15:32:20.039580+00:00",
+    "node_count": 112,
+    "edge_count": 113
+  },
+  "config_path": "/home/moazen/IaC/dfanalysis/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 29,
+      "sink_node_count": 12,
+      "reachable": true,
+      "path_count": 43,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 43
+        },
+        "sink": {
+          "resource": 43
+        }
+      },
+      "paths": [
+        {
+          "source": "31423060::var.rds_instance_identifier",
+          "sink": "31423060::aws_security_group.main_db_access",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_instance_identifier",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group.main_db_access.tags",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group.main_db_access",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_instance_identifier",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_instance_identifier",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.tags",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_instance_identifier",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_instance_identifier",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.identifier",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_instance_identifier",
+          "sink": "31423060::aws_db_subnet_group.main_db_subnet_group",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_instance_identifier",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_subnet_group.main_db_subnet_group.name",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_subnet_group.main_db_subnet_group",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_instance_identifier",
+          "sink": "31423060::aws_db_parameter_group.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_instance_identifier",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_parameter_group.main_rds_instance.tags",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_parameter_group.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_instance_identifier",
+          "sink": "31423060::aws_db_parameter_group.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_instance_identifier",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_parameter_group.main_rds_instance.name",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_parameter_group.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_instance_identifier",
+          "sink": "31423060::aws_security_group.main_db_access",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_instance_identifier",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group.main_db_access.name",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group.main_db_access",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_instance_identifier",
+          "sink": "31423060::aws_db_subnet_group.main_db_subnet_group",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_instance_identifier",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_subnet_group.main_db_subnet_group.tags",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_subnet_group.main_db_subnet_group",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_allocated_storage",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_allocated_storage",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.allocated_storage",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_engine_type",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_engine_type",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.engine",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_engine_version",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_engine_version",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.engine_version",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_instance_class",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_instance_class",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.instance_class",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.database_name",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.database_name",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.name",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.database_user",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.database_user",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.username",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.database_password",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.database_password",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.password",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.database_port",
+          "sink": "31423060::aws_security_group_rule.allow_db_access",
+          "nodes": [
+            {
+              "id": "31423060::var.database_port",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group_rule.allow_db_access.from_port",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group_rule.allow_db_access",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.database_port",
+          "sink": "31423060::aws_security_group_rule.allow_db_access",
+          "nodes": [
+            {
+              "id": "31423060::var.database_port",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group_rule.allow_db_access.to_port",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group_rule.allow_db_access",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.database_port",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.database_port",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.port",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.use_external_parameter_group",
+          "sink": "31423060::aws_db_parameter_group.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.use_external_parameter_group",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_parameter_group.main_rds_instance.count",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_parameter_group.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.use_external_parameter_group",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.use_external_parameter_group",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.parameter_group_name",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.parameter_group_name",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.parameter_group_name",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.parameter_group_name",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_is_multi_az",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_is_multi_az",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.multi_az",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_storage_type",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_storage_type",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.storage_type",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_iops",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_iops",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.iops",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.publicly_accessible",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.publicly_accessible",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.publicly_accessible",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.allow_major_version_upgrade",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.allow_major_version_upgrade",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.allow_major_version_upgrade",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.auto_minor_version_upgrade",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.auto_minor_version_upgrade",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.auto_minor_version_upgrade",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.apply_immediately",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.apply_immediately",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.apply_immediately",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.maintenance_window",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.maintenance_window",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.maintenance_window",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.skip_final_snapshot",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.skip_final_snapshot",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.skip_final_snapshot",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.copy_tags_to_snapshot",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.copy_tags_to_snapshot",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.copy_tags_to_snapshot",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.backup_retention_period",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.backup_retention_period",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.backup_retention_period",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.backup_window",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.backup_window",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.backup_window",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.monitoring_interval",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.monitoring_interval",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.monitoring_interval",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.tags",
+          "sink": "31423060::aws_db_instance.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.tags",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance.tags",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_instance.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.tags",
+          "sink": "31423060::aws_db_subnet_group.main_db_subnet_group",
+          "nodes": [
+            {
+              "id": "31423060::var.tags",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_subnet_group.main_db_subnet_group.tags",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_subnet_group.main_db_subnet_group",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.tags",
+          "sink": "31423060::aws_security_group.main_db_access",
+          "nodes": [
+            {
+              "id": "31423060::var.tags",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group.main_db_access.tags",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group.main_db_access",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.tags",
+          "sink": "31423060::aws_db_parameter_group.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.tags",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_parameter_group.main_rds_instance.tags",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_parameter_group.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.db_parameter_group",
+          "sink": "31423060::aws_db_parameter_group.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.db_parameter_group",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_parameter_group.main_rds_instance.name",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_parameter_group.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.db_parameter_group",
+          "sink": "31423060::aws_db_parameter_group.main_rds_instance",
+          "nodes": [
+            {
+              "id": "31423060::var.db_parameter_group",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_parameter_group.main_rds_instance.family",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_parameter_group.main_rds_instance",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.subnets",
+          "sink": "31423060::aws_db_subnet_group.main_db_subnet_group",
+          "nodes": [
+            {
+              "id": "31423060::var.subnets",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_subnet_group.main_db_subnet_group.subnet_ids",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_db_subnet_group.main_db_subnet_group",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.rds_vpc_id",
+          "sink": "31423060::aws_security_group.main_db_access",
+          "nodes": [
+            {
+              "id": "31423060::var.rds_vpc_id",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group.main_db_access.vpc_id",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group.main_db_access",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        },
+        {
+          "source": "31423060::var.private_cidr",
+          "sink": "31423060::aws_security_group_rule.allow_db_access",
+          "nodes": [
+            {
+              "id": "31423060::var.private_cidr",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group_rule.allow_db_access.cidr_blocks",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            },
+            {
+              "id": "31423060::aws_security_group_rule.allow_db_access",
+              "source_file": "31423060_extract_k5jf9nzb/31423060/main.tf",
+              "module_path": "31423060"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        }
+      ],
+      "source_node_count": 29,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "policy_artifact"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 12,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 29,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 29,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "module_output"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "depends_on"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        },
+        {
+          "kind": "log_artifact"
+        }
+      ],
+      "source_node_count": 29,
+      "sink_node_count": 5,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "5.2",
+      "sources": [
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 12,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1"
+  ]
+}

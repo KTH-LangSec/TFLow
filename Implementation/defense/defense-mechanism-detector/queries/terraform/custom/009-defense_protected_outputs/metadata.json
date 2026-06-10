@@ -1,0 +1,8 @@
+{
+  "id": "D009",
+  "queryName": "Protected outputs",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects `output` blocks marked with `sensitive = true` or `ephemeral = true` (Terraform 1.10+ for ephemeral). Such outputs are suppressed in CLI/plan output (sensitive) or never written to plan/state (ephemeral).",
+  "platform": "Terraform"
+}

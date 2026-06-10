@@ -1,0 +1,8 @@
+{
+  "id": "D004",
+  "queryName": "Typed inputs",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects `variable` declarations that carry an explicit `type` constraint other than the catch-all `any`.",
+  "platform": "Terraform"
+}

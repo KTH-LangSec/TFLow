@@ -1,0 +1,1613 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-22T16:50:13.406919+00:00",
+    "node_count": 356,
+    "edge_count": 401
+  },
+  "config_path": "/home/moazen/IaC/dfanalysis/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 89,
+      "sink_node_count": 4,
+      "reachable": true,
+      "path_count": 2,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "file_input": 2
+        },
+        "sink": {
+          "resource": 2
+        }
+      },
+      "paths": [
+        {
+          "source": "56287792::__semantic_source__.file.30a33ab6927d",
+          "sink": "56287792::null_resource.validator",
+          "nodes": [
+            {
+              "id": "56287792::__semantic_source__.file.30a33ab6927d",
+              "source_file": "56287792_extract_8ul79uzg/56287792/user-data.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::data.template_file.user-data.template",
+              "source_file": "56287792_extract_8ul79uzg/56287792/user-data.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::data.template_file.user-data.rendered",
+              "source_file": "56287792_extract_8ul79uzg/56287792/outputs.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::null_resource.validator.triggers.user-data",
+              "source_file": "56287792_extract_8ul79uzg/56287792/validator.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::null_resource.validator",
+              "source_file": "56287792_extract_8ul79uzg/56287792/validator.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::__semantic_source__.file.17f8c5c003fa",
+          "sink": "56287792::null_resource.validator",
+          "nodes": [
+            {
+              "id": "56287792::__semantic_source__.file.17f8c5c003fa",
+              "source_file": "56287792_extract_8ul79uzg/56287792/validator.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::null_resource.validator.triggers.validator-contents",
+              "source_file": "56287792_extract_8ul79uzg/56287792/validator.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::null_resource.validator",
+              "source_file": "56287792_extract_8ul79uzg/56287792/validator.tf",
+              "module_path": "56287792"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        }
+      ],
+      "source_node_count": 118,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "policy_artifact"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 4,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 118,
+      "sink_node_count": 1,
+      "reachable": true,
+      "path_count": 3,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "data": 2,
+          "file_input": 1
+        },
+        "sink": {
+          "local_exec": 3
+        }
+      },
+      "paths": [
+        {
+          "source": "56287792::data.template_file.user-data.rendered",
+          "sink": "56287792::null_resource.validator.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "56287792::data.template_file.user-data.rendered",
+              "source_file": "56287792_extract_8ul79uzg/56287792/outputs.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::null_resource.validator.provisioner.local-exec",
+              "source_file": "56287792_extract_8ul79uzg/56287792/validator.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::data.yml",
+          "sink": "56287792::null_resource.validator.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "56287792::data.yml",
+              "source_file": "56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::data.template_file.user-data.template",
+              "source_file": "56287792_extract_8ul79uzg/56287792/user-data.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::data.template_file.user-data.rendered",
+              "source_file": "56287792_extract_8ul79uzg/56287792/outputs.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::null_resource.validator.provisioner.local-exec",
+              "source_file": "56287792_extract_8ul79uzg/56287792/validator.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::__semantic_source__.file.30a33ab6927d",
+          "sink": "56287792::null_resource.validator.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "56287792::__semantic_source__.file.30a33ab6927d",
+              "source_file": "56287792_extract_8ul79uzg/56287792/user-data.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::data.template_file.user-data.template",
+              "source_file": "56287792_extract_8ul79uzg/56287792/user-data.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::data.template_file.user-data.rendered",
+              "source_file": "56287792_extract_8ul79uzg/56287792/outputs.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::null_resource.validator.provisioner.local-exec",
+              "source_file": "56287792_extract_8ul79uzg/56287792/validator.tf",
+              "module_path": "56287792"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 118,
+      "sink_node_count": 1,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "module_output"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "depends_on"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        },
+        {
+          "kind": "log_artifact"
+        }
+      ],
+      "source_node_count": 118,
+      "sink_node_count": 72,
+      "reachable": true,
+      "path_count": 74,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 71,
+          "data": 2,
+          "file_input": 1
+        },
+        "sink": {
+          "output": 74
+        }
+      },
+      "paths": [
+        {
+          "source": "56287792::var.enable_etcd2",
+          "sink": "56287792::output.enable_etcd2",
+          "nodes": [
+            {
+              "id": "56287792::var.enable_etcd2",
+              "source_file": "56287792_extract_8ul79uzg/56287792/coreos.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.enable_etcd2",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.enable_fleet",
+          "sink": "56287792::output.enable_fleet",
+          "nodes": [
+            {
+              "id": "56287792::var.enable_fleet",
+              "source_file": "56287792_extract_8ul79uzg/56287792/coreos.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.enable_fleet",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.enable_flannel",
+          "sink": "56287792::output.enable_flannel",
+          "nodes": [
+            {
+              "id": "56287792::var.enable_flannel",
+              "source_file": "56287792_extract_8ul79uzg/56287792/coreos.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.enable_flannel",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_name",
+          "sink": "56287792::output.etcd2_name",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_name",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_name",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_data-dir",
+          "sink": "56287792::output.etcd2_data-dir",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_data-dir",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_data-dir",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_snapshot-count",
+          "sink": "56287792::output.etcd2_snapshot-count",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_snapshot-count",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_snapshot-count",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_heartbeat-interval",
+          "sink": "56287792::output.etcd2_heartbeat-interval",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_heartbeat-interval",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_heartbeat-interval",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_election-timeout",
+          "sink": "56287792::output.etcd2_election-timeout",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_election-timeout",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_election-timeout",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_listen-peer-urls",
+          "sink": "56287792::output.etcd2_listen-peer-urls",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_listen-peer-urls",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_listen-peer-urls",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_listen-client-urls",
+          "sink": "56287792::output.etcd2_listen-client-urls",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_listen-client-urls",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_listen-client-urls",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_max-snapshots",
+          "sink": "56287792::output.etcd2_max-snapshots",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_max-snapshots",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_max-snapshots",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_max-wals",
+          "sink": "56287792::output.etcd2_max-wals",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_max-wals",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_max-wals",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_cors",
+          "sink": "56287792::output.etcd2_cors",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_cors",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_cors",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_initial-advertise-peer-urls",
+          "sink": "56287792::output.etcd2_initial-advertise-peer-urls",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_initial-advertise-peer-urls",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_initial-advertise-peer-urls",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_initial-cluster",
+          "sink": "56287792::output.etcd2_initial-cluster",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_initial-cluster",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_initial-cluster",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_initial-cluster-state",
+          "sink": "56287792::output.etcd2_initial-cluster-state",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_initial-cluster-state",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_initial-cluster-state",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_initial-cluster-token",
+          "sink": "56287792::output.etcd2_initial-cluster-token",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_initial-cluster-token",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_initial-cluster-token",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_advertise-client-urls",
+          "sink": "56287792::output.etcd2_advertise-client-urls",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_advertise-client-urls",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_advertise-client-urls",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_discovery",
+          "sink": "56287792::output.etcd2_discovery",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_discovery",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_discovery",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_discovery-srv",
+          "sink": "56287792::output.etcd2_discovery-srv",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_discovery-srv",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_discovery-srv",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_discovery-fallback",
+          "sink": "56287792::output.etcd2_discovery-fallback",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_discovery-fallback",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_discovery-fallback",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_discovery-proxy",
+          "sink": "56287792::output.etcd2_discovery-proxy",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_discovery-proxy",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_discovery-proxy",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_proxy",
+          "sink": "56287792::output.etcd2_proxy",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_proxy",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_proxy",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_proxy-failure-wait",
+          "sink": "56287792::output.etcd2_proxy-failure-wait",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_proxy-failure-wait",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_proxy-failure-wait",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_proxy-refresh-interval",
+          "sink": "56287792::output.etcd2_proxy-refresh-interval",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_proxy-refresh-interval",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_proxy-refresh-interval",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_proxy-dial-timeout",
+          "sink": "56287792::output.etcd2_proxy-dial-timeout",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_proxy-dial-timeout",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_proxy-dial-timeout",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_proxy-write-timeout",
+          "sink": "56287792::output.etcd2_proxy-write-timeout",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_proxy-write-timeout",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_proxy-write-timeout",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_proxy-read-timeout",
+          "sink": "56287792::output.etcd2_proxy-read-timeout",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_proxy-read-timeout",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_proxy-read-timeout",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_cert-file",
+          "sink": "56287792::output.etcd2_cert-file",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_cert-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_cert-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_key-file",
+          "sink": "56287792::output.etcd2_key-file",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_key-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_key-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_client-cert-auth",
+          "sink": "56287792::output.etcd2_client-cert-auth",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_client-cert-auth",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_client-cert-auth",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_trusted-ca-file",
+          "sink": "56287792::output.etcd2_trusted-ca-file",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_trusted-ca-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_trusted-ca-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_peer-cert-file",
+          "sink": "56287792::output.etcd2_peer-cert-file",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_peer-cert-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_peer-cert-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_peer-key-file",
+          "sink": "56287792::output.etcd2_peer-key-file",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_peer-key-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_peer-key-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_peer-client-cert-auth",
+          "sink": "56287792::output.etcd2_peer-client-cert-auth",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_peer-client-cert-auth",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_peer-client-cert-auth",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_peer-trusted-ca-file",
+          "sink": "56287792::output.etcd2_peer-trusted-ca-file",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_peer-trusted-ca-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_peer-trusted-ca-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_debug",
+          "sink": "56287792::output.etcd2_debug",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_debug",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_debug",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.etcd2_log-package-levels",
+          "sink": "56287792::output.etcd2_log-package-levels",
+          "nodes": [
+            {
+              "id": "56287792::var.etcd2_log-package-levels",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.etcd2_log-package-levels",
+              "source_file": "56287792_extract_8ul79uzg/56287792/etcd2.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.flannel_public-ip",
+          "sink": "56287792::output.flannel_public-ip",
+          "nodes": [
+            {
+              "id": "56287792::var.flannel_public-ip",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.flannel_public-ip",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.flannel_etcd-endpoints",
+          "sink": "56287792::output.flannel_etcd-endpoints",
+          "nodes": [
+            {
+              "id": "56287792::var.flannel_etcd-endpoints",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.flannel_etcd-endpoints",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.flannel_etcd-prefix",
+          "sink": "56287792::output.flannel_etcd-prefix",
+          "nodes": [
+            {
+              "id": "56287792::var.flannel_etcd-prefix",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.flannel_etcd-prefix",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.flannel_etcd-keyfile",
+          "sink": "56287792::output.flannel_etcd-keyfile",
+          "nodes": [
+            {
+              "id": "56287792::var.flannel_etcd-keyfile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.flannel_etcd-keyfile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.flannel_etcd-certfile",
+          "sink": "56287792::output.flannel_etcd-certfile",
+          "nodes": [
+            {
+              "id": "56287792::var.flannel_etcd-certfile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.flannel_etcd-certfile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.flannel_interface",
+          "sink": "56287792::output.flannel_interface",
+          "nodes": [
+            {
+              "id": "56287792::var.flannel_interface",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.flannel_interface",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.flannel_subnet-file",
+          "sink": "56287792::output.flannel_subnet-file",
+          "nodes": [
+            {
+              "id": "56287792::var.flannel_subnet-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.flannel_subnet-file",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.flannel_ip-masq",
+          "sink": "56287792::output.flannel_ip-masq",
+          "nodes": [
+            {
+              "id": "56287792::var.flannel_ip-masq",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.flannel_ip-masq",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.flannel_config",
+          "sink": "56287792::output.flannel_config",
+          "nodes": [
+            {
+              "id": "56287792::var.flannel_config",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.flannel_config",
+              "source_file": "56287792_extract_8ul79uzg/56287792/flannel.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.fleet_verbosity",
+          "sink": "56287792::output.fleet_verbosity",
+          "nodes": [
+            {
+              "id": "56287792::var.fleet_verbosity",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.fleet_verbosity",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.fleet_etcd_servers",
+          "sink": "56287792::output.fleet_etcd_servers",
+          "nodes": [
+            {
+              "id": "56287792::var.fleet_etcd_servers",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.fleet_etcd_servers",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.fleet_etcd_request_timeout",
+          "sink": "56287792::output.fleet_etcd_request_timeout",
+          "nodes": [
+            {
+              "id": "56287792::var.fleet_etcd_request_timeout",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.fleet_etcd_request_timeout",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.fleet_etcd_cafile",
+          "sink": "56287792::output.fleet_etcd_cafile",
+          "nodes": [
+            {
+              "id": "56287792::var.fleet_etcd_cafile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.fleet_etcd_cafile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.fleet_etcd_keyfile",
+          "sink": "56287792::output.fleet_etcd_keyfile",
+          "nodes": [
+            {
+              "id": "56287792::var.fleet_etcd_keyfile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.fleet_etcd_keyfile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.fleet_etcd_certfile",
+          "sink": "56287792::output.fleet_etcd_certfile",
+          "nodes": [
+            {
+              "id": "56287792::var.fleet_etcd_certfile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.fleet_etcd_certfile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.fleet_etcd_key_prefix",
+          "sink": "56287792::output.fleet_etcd_key_prefix",
+          "nodes": [
+            {
+              "id": "56287792::var.fleet_etcd_key_prefix",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.fleet_etcd_key_prefix",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.fleet_public_ip",
+          "sink": "56287792::output.fleet_public_ip",
+          "nodes": [
+            {
+              "id": "56287792::var.fleet_public_ip",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.fleet_public_ip",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.fleet_metadata",
+          "sink": "56287792::output.fleet_metadata",
+          "nodes": [
+            {
+              "id": "56287792::var.fleet_metadata",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.fleet_metadata",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.fleet_agent_ttl",
+          "sink": "56287792::output.fleet_agent_ttl",
+          "nodes": [
+            {
+              "id": "56287792::var.fleet_agent_ttl",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.fleet_agent_ttl",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.fleet_engine_reconcile_interval",
+          "sink": "56287792::output.fleet_engine_reconcile_interval",
+          "nodes": [
+            {
+              "id": "56287792::var.fleet_engine_reconcile_interval",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.fleet_engine_reconcile_interval",
+              "source_file": "56287792_extract_8ul79uzg/56287792/fleet.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.hostname",
+          "sink": "56287792::output.hostname",
+          "nodes": [
+            {
+              "id": "56287792::var.hostname",
+              "source_file": "56287792_extract_8ul79uzg/56287792/hostname.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.hostname",
+              "source_file": "56287792_extract_8ul79uzg/56287792/hostname.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.locksmith_reboot-strategy",
+          "sink": "56287792::output.locksmith_reboot-strategy",
+          "nodes": [
+            {
+              "id": "56287792::var.locksmith_reboot-strategy",
+              "source_file": "56287792_extract_8ul79uzg/56287792/locksmith.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.locksmith_reboot-strategy",
+              "source_file": "56287792_extract_8ul79uzg/56287792/locksmith.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.locksmith_endpoint",
+          "sink": "56287792::output.locksmith_endpoint",
+          "nodes": [
+            {
+              "id": "56287792::var.locksmith_endpoint",
+              "source_file": "56287792_extract_8ul79uzg/56287792/locksmith.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.locksmith_endpoint",
+              "source_file": "56287792_extract_8ul79uzg/56287792/locksmith.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.locksmith_etcd-keyfile",
+          "sink": "56287792::output.locksmith_etcd-keyfile",
+          "nodes": [
+            {
+              "id": "56287792::var.locksmith_etcd-keyfile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/locksmith.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.locksmith_etcd-keyfile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/locksmith.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.locksmith_etcd-certfile",
+          "sink": "56287792::output.locksmith_etcd-certfile",
+          "nodes": [
+            {
+              "id": "56287792::var.locksmith_etcd-certfile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/locksmith.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.locksmith_etcd-certfile",
+              "source_file": "56287792_extract_8ul79uzg/56287792/locksmith.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.locksmith_group",
+          "sink": "56287792::output.locksmith_group",
+          "nodes": [
+            {
+              "id": "56287792::var.locksmith_group",
+              "source_file": "56287792_extract_8ul79uzg/56287792/locksmith.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.locksmith_group",
+              "source_file": "56287792_extract_8ul79uzg/56287792/locksmith.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.manage_etc_hosts",
+          "sink": "56287792::output.manage_etc_hosts",
+          "nodes": [
+            {
+              "id": "56287792::var.manage_etc_hosts",
+              "source_file": "56287792_extract_8ul79uzg/56287792/manage_etc_hosts.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.manage_etc_hosts",
+              "source_file": "56287792_extract_8ul79uzg/56287792/manage_etc_hosts.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::data.template_file.user-data.rendered",
+          "sink": "56287792::output.user-data",
+          "nodes": [
+            {
+              "id": "56287792::data.template_file.user-data.rendered",
+              "source_file": "56287792_extract_8ul79uzg/56287792/outputs.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.user-data",
+              "source_file": "56287792_extract_8ul79uzg/56287792/outputs.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::data.yml",
+          "sink": "56287792::output.user-data",
+          "nodes": [
+            {
+              "id": "56287792::data.yml",
+              "source_file": "56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::data.template_file.user-data.template",
+              "source_file": "56287792_extract_8ul79uzg/56287792/user-data.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::data.template_file.user-data.rendered",
+              "source_file": "56287792_extract_8ul79uzg/56287792/outputs.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.user-data",
+              "source_file": "56287792_extract_8ul79uzg/56287792/outputs.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.units",
+          "sink": "56287792::output.units",
+          "nodes": [
+            {
+              "id": "56287792::var.units",
+              "source_file": "56287792_extract_8ul79uzg/56287792/units.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.units",
+              "source_file": "56287792_extract_8ul79uzg/56287792/units.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.update_reboot-strategy",
+          "sink": "56287792::output.update_reboot-strategy",
+          "nodes": [
+            {
+              "id": "56287792::var.update_reboot-strategy",
+              "source_file": "56287792_extract_8ul79uzg/56287792/update.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.update_reboot-strategy",
+              "source_file": "56287792_extract_8ul79uzg/56287792/update.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.update_group",
+          "sink": "56287792::output.update_group",
+          "nodes": [
+            {
+              "id": "56287792::var.update_group",
+              "source_file": "56287792_extract_8ul79uzg/56287792/update.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.update_group",
+              "source_file": "56287792_extract_8ul79uzg/56287792/update.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.update_server",
+          "sink": "56287792::output.update_server",
+          "nodes": [
+            {
+              "id": "56287792::var.update_server",
+              "source_file": "56287792_extract_8ul79uzg/56287792/update.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.update_server",
+              "source_file": "56287792_extract_8ul79uzg/56287792/update.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::__semantic_source__.file.30a33ab6927d",
+          "sink": "56287792::output.user-data",
+          "nodes": [
+            {
+              "id": "56287792::__semantic_source__.file.30a33ab6927d",
+              "source_file": "56287792_extract_8ul79uzg/56287792/user-data.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::data.template_file.user-data.template",
+              "source_file": "56287792_extract_8ul79uzg/56287792/user-data.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::data.template_file.user-data.rendered",
+              "source_file": "56287792_extract_8ul79uzg/56287792/outputs.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.user-data",
+              "source_file": "56287792_extract_8ul79uzg/56287792/outputs.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.users",
+          "sink": "56287792::output.users",
+          "nodes": [
+            {
+              "id": "56287792::var.users",
+              "source_file": "56287792_extract_8ul79uzg/56287792/users.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.users",
+              "source_file": "56287792_extract_8ul79uzg/56287792/users.tf",
+              "module_path": "56287792"
+            }
+          ]
+        },
+        {
+          "source": "56287792::var.write_files",
+          "sink": "56287792::output.write_files",
+          "nodes": [
+            {
+              "id": "56287792::var.write_files",
+              "source_file": "56287792_extract_8ul79uzg/56287792/write_files.tf",
+              "module_path": "56287792"
+            },
+            {
+              "id": "56287792::output.write_files",
+              "source_file": "56287792_extract_8ul79uzg/56287792/write_files.tf",
+              "module_path": "56287792"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "sources": [
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 4,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "3.1",
+    "4.1"
+  ]
+}

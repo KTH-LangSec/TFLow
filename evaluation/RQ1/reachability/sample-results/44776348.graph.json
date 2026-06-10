@@ -1,0 +1,2555 @@
+{
+  "metadata": {
+    "node_count": 153,
+    "edge_count": 207
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/tests/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "44776348.tests::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "44776348.tests",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "44776348.tests::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "44776348.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/tests/provider.tf",
+      "detail": "aws"
+    },
+    {
+      "id": "44776348.tests::var.aws_access_key",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/tests/provider.tf",
+      "detail": "aws_access_key"
+    },
+    {
+      "id": "44776348.tests::var.aws_region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/tests/provider.tf",
+      "detail": "var.aws_region"
+    },
+    {
+      "id": "44776348.tests::var.aws_secret_key",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/tests/provider.tf",
+      "detail": "aws_secret_key"
+    },
+    {
+      "id": "44776348::aws_eip.mod_nat",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/eip.tf",
+      "detail": "mod_nat"
+    },
+    {
+      "id": "44776348::aws_eip.mod_nat.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/eip.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_eip.mod_nat.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/eip.tf",
+      "detail": "count"
+    },
+    {
+      "id": "44776348::aws_eip.mod_nat.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/eip.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "44776348::aws_eip.mod_nat.vpc",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/eip.tf",
+      "detail": "vpc"
+    },
+    {
+      "id": "44776348::aws_internet_gateway.default",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/internet-gateway.tf",
+      "detail": "default"
+    },
+    {
+      "id": "44776348::aws_internet_gateway.default.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/internet-gateway.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_internet_gateway.default.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "aws_internet_gateway.default.id"
+    },
+    {
+      "id": "44776348::aws_internet_gateway.default.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/internet-gateway.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "44776348::aws_internet_gateway.default.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/internet-gateway.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "44776348::aws_nat_gateway.nat_gateway",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/nat-gateway.tf",
+      "detail": "nat_gateway"
+    },
+    {
+      "id": "44776348::aws_nat_gateway.nat_gateway.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/nat-gateway.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_nat_gateway.nat_gateway.allocation_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/nat-gateway.tf",
+      "detail": "allocation_id"
+    },
+    {
+      "id": "44776348::aws_nat_gateway.nat_gateway.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/nat-gateway.tf",
+      "detail": "count"
+    },
+    {
+      "id": "44776348::aws_nat_gateway.nat_gateway.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/nat-gateway.tf",
+      "detail": "depends_on"
+    },
+    {
+      "id": "44776348::aws_nat_gateway.nat_gateway.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/nat-gateway.tf",
+      "detail": "0"
+    },
+    {
+      "id": "44776348::aws_nat_gateway.nat_gateway.subnet_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/nat-gateway.tf",
+      "detail": "subnet_id"
+    },
+    {
+      "id": "44776348::aws_nat_gateway.nat_gateway.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/nat-gateway.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "44776348::aws_route.private_nat_gateway",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "private_nat_gateway"
+    },
+    {
+      "id": "44776348::aws_route.private_nat_gateway.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_route.private_nat_gateway.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "count"
+    },
+    {
+      "id": "44776348::aws_route.private_nat_gateway.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "depends_on"
+    },
+    {
+      "id": "44776348::aws_route.private_nat_gateway.destination_cidr_block",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "destination_cidr_block"
+    },
+    {
+      "id": "44776348::aws_route.private_nat_gateway.nat_gateway_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "nat_gateway_id"
+    },
+    {
+      "id": "44776348::aws_route.private_nat_gateway.route_table_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "route_table_id"
+    },
+    {
+      "id": "44776348::aws_route.public_internet_gateway",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "public_internet_gateway"
+    },
+    {
+      "id": "44776348::aws_route.public_internet_gateway.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_route.public_internet_gateway.destination_cidr_block",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "destination_cidr_block"
+    },
+    {
+      "id": "44776348::aws_route.public_internet_gateway.gateway_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "gateway_id"
+    },
+    {
+      "id": "44776348::aws_route.public_internet_gateway.route_table_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "route_table_id"
+    },
+    {
+      "id": "44776348::aws_route_table.private",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "private"
+    },
+    {
+      "id": "44776348::aws_route_table.private.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_route_table.private.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "count"
+    },
+    {
+      "id": "44776348::aws_route_table.private.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "44776348::aws_route_table.private.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "44776348::aws_route_table.public",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "public"
+    },
+    {
+      "id": "44776348::aws_route_table.public.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_route_table.public.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "aws_route_table.public.id"
+    },
+    {
+      "id": "44776348::aws_route_table.public.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "44776348::aws_route_table.public.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_admin",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "private_admin"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_admin.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_admin.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "count"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_admin.route_table_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "route_table_id"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_admin.subnet_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "subnet_id"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_private_prod",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "private_private_prod"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_private_prod.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_private_prod.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "count"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_private_prod.route_table_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "route_table_id"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_private_prod.subnet_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "subnet_id"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_private_working",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "private_private_working"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_private_working.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_private_working.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "count"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_private_working.route_table_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "route_table_id"
+    },
+    {
+      "id": "44776348::aws_route_table_association.private_private_working.subnet_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "subnet_id"
+    },
+    {
+      "id": "44776348::aws_route_table_association.public_public",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "public_public"
+    },
+    {
+      "id": "44776348::aws_route_table_association.public_public.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_route_table_association.public_public.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "count"
+    },
+    {
+      "id": "44776348::aws_route_table_association.public_public.route_table_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "route_table_id"
+    },
+    {
+      "id": "44776348::aws_route_table_association.public_public.subnet_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "subnet_id"
+    },
+    {
+      "id": "44776348::aws_subnet.admin",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "admin"
+    },
+    {
+      "id": "44776348::aws_subnet.admin.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_subnet.admin.availability_zone",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "availability_zone"
+    },
+    {
+      "id": "44776348::aws_subnet.admin.cidr_block",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "cidr_block"
+    },
+    {
+      "id": "44776348::aws_subnet.admin.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "count"
+    },
+    {
+      "id": "44776348::aws_subnet.admin.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "44776348::aws_subnet.admin.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "44776348::aws_subnet.private_prod",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "private_prod"
+    },
+    {
+      "id": "44776348::aws_subnet.private_prod.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_subnet.private_prod.availability_zone",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "availability_zone"
+    },
+    {
+      "id": "44776348::aws_subnet.private_prod.cidr_block",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "cidr_block"
+    },
+    {
+      "id": "44776348::aws_subnet.private_prod.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "count"
+    },
+    {
+      "id": "44776348::aws_subnet.private_prod.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "44776348::aws_subnet.private_prod.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "44776348::aws_subnet.private_working",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "private_working"
+    },
+    {
+      "id": "44776348::aws_subnet.private_working.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_subnet.private_working.availability_zone",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "availability_zone"
+    },
+    {
+      "id": "44776348::aws_subnet.private_working.cidr_block",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "cidr_block"
+    },
+    {
+      "id": "44776348::aws_subnet.private_working.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "count"
+    },
+    {
+      "id": "44776348::aws_subnet.private_working.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "44776348::aws_subnet.private_working.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "44776348::aws_subnet.public",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/nat-gateway.tf",
+      "detail": "aws_subnet.public"
+    },
+    {
+      "id": "44776348::aws_subnet.public.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_subnet.public.availability_zone",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "availability_zone"
+    },
+    {
+      "id": "44776348::aws_subnet.public.cidr_block",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "cidr_block"
+    },
+    {
+      "id": "44776348::aws_subnet.public.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "count"
+    },
+    {
+      "id": "44776348::aws_subnet.public.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "44776348::aws_subnet.public.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "44776348::aws_vpc.default",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc.tf",
+      "detail": "default"
+    },
+    {
+      "id": "44776348::aws_vpc.default.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_vpc.default.cidr_block",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc.tf",
+      "detail": "cidr_block"
+    },
+    {
+      "id": "44776348::aws_vpc.default.enable_dns_hostnames",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc.tf",
+      "detail": "enable_dns_hostnames"
+    },
+    {
+      "id": "44776348::aws_vpc.default.enable_dns_support",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc.tf",
+      "detail": "enable_dns_support"
+    },
+    {
+      "id": "44776348::aws_vpc.default.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/internet-gateway.tf",
+      "detail": "aws_vpc.default.id"
+    },
+    {
+      "id": "44776348::aws_vpc.default.instance_tenancy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc.tf",
+      "detail": "instance_tenancy"
+    },
+    {
+      "id": "44776348::aws_vpc.default.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc.tf",
+      "detail": "0"
+    },
+    {
+      "id": "44776348::aws_vpc.default.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "44776348::aws_vpc_endpoint.s3_endpoint",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc-endpoint.tf",
+      "detail": "s3_endpoint"
+    },
+    {
+      "id": "44776348::aws_vpc_endpoint.s3_endpoint.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc-endpoint.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "44776348::aws_vpc_endpoint.s3_endpoint.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc-endpoint.tf",
+      "detail": "count"
+    },
+    {
+      "id": "44776348::aws_vpc_endpoint.s3_endpoint.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc-endpoint.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "44776348::aws_vpc_endpoint.s3_endpoint.route_table_ids",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc-endpoint.tf",
+      "detail": "route_table_ids"
+    },
+    {
+      "id": "44776348::aws_vpc_endpoint.s3_endpoint.service_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc-endpoint.tf",
+      "detail": "service_name"
+    },
+    {
+      "id": "44776348::aws_vpc_endpoint.s3_endpoint.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc-endpoint.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "44776348::count.index",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/nat-gateway.tf",
+      "detail": "count.index"
+    },
+    {
+      "id": "44776348::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "44776348",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "44776348::output.aws_eip_nat_ips",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/eip.tf",
+      "detail": "aws_eip_nat_ips"
+    },
+    {
+      "id": "44776348::output.aws_nat_gateway_count",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/nat-gateway.tf",
+      "detail": "aws_nat_gateway_count"
+    },
+    {
+      "id": "44776348::output.aws_nat_gateway_ids",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/nat-gateway.tf",
+      "detail": "aws_nat_gateway_ids"
+    },
+    {
+      "id": "44776348::output.aws_route_table_private_ids",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "aws_route_table_private_ids"
+    },
+    {
+      "id": "44776348::output.aws_route_table_public_ids",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "aws_route_table_public_ids"
+    },
+    {
+      "id": "44776348::output.aws_subnet_admin_ids",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "aws_subnet_admin_ids"
+    },
+    {
+      "id": "44776348::output.aws_subnet_private_prod_ids",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "aws_subnet_private_prod_ids"
+    },
+    {
+      "id": "44776348::output.aws_subnet_private_working_ids",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "aws_subnet_private_working_ids"
+    },
+    {
+      "id": "44776348::output.aws_subnet_public_ids",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "aws_subnet_public_ids"
+    },
+    {
+      "id": "44776348::output.aws_vpc_cidr",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc.tf",
+      "detail": "aws_vpc_cidr"
+    },
+    {
+      "id": "44776348::output.aws_vpc_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc.tf",
+      "detail": "aws_vpc_id"
+    },
+    {
+      "id": "44776348::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/versions.tf",
+      "detail": "terraform"
+    },
+    {
+      "id": "44776348::terraform.required_providers.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/versions.tf",
+      "detail": "aws"
+    },
+    {
+      "id": "44776348::var.admin_subnet_cidrs",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "var.admin_subnet_cidrs"
+    },
+    {
+      "id": "44776348::var.admin_subnet_parent_cidr",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/variables.tf",
+      "detail": "admin_subnet_parent_cidr"
+    },
+    {
+      "id": "44776348::var.admin_subnet_tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "var.admin_subnet_tags"
+    },
+    {
+      "id": "44776348::var.aws_azs",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "var.aws_azs"
+    },
+    {
+      "id": "44776348::var.aws_region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/variables.tf",
+      "detail": "aws_region"
+    },
+    {
+      "id": "44776348::var.aws_vpc_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/internet-gateway.tf",
+      "detail": "var.aws_vpc_name"
+    },
+    {
+      "id": "44776348::var.az_count",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/eip.tf",
+      "detail": "var.az_count"
+    },
+    {
+      "id": "44776348::var.enable_s3_vpc_endpoint",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/variables.tf",
+      "detail": "enable_s3_vpc_endpoint"
+    },
+    {
+      "id": "44776348::var.global_tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/eip.tf",
+      "detail": "var.global_tags"
+    },
+    {
+      "id": "44776348::var.internet_gateway_tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/internet-gateway.tf",
+      "detail": "var.internet_gateway_tags"
+    },
+    {
+      "id": "44776348::var.multi_az_nat_gateway",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/eip.tf",
+      "detail": "var.multi_az_nat_gateway"
+    },
+    {
+      "id": "44776348::var.private_prod_subnet_cidrs",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "var.private_prod_subnet_cidrs"
+    },
+    {
+      "id": "44776348::var.private_prod_subnet_parent_cidr",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/variables.tf",
+      "detail": "private_prod_subnet_parent_cidr"
+    },
+    {
+      "id": "44776348::var.private_prod_subnet_tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "var.private_prod_subnet_tags"
+    },
+    {
+      "id": "44776348::var.private_route_table_tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "var.private_route_table_tags"
+    },
+    {
+      "id": "44776348::var.private_working_subnet_cidrs",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "var.private_working_subnet_cidrs"
+    },
+    {
+      "id": "44776348::var.private_working_subnet_parent_cidr",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/variables.tf",
+      "detail": "private_working_subnet_parent_cidr"
+    },
+    {
+      "id": "44776348::var.private_working_subnet_tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "var.private_working_subnet_tags"
+    },
+    {
+      "id": "44776348::var.public_route_table_tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+      "detail": "var.public_route_table_tags"
+    },
+    {
+      "id": "44776348::var.public_subnet_cidrs",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "var.public_subnet_cidrs"
+    },
+    {
+      "id": "44776348::var.public_subnet_parent_cidr",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/variables.tf",
+      "detail": "public_subnet_parent_cidr"
+    },
+    {
+      "id": "44776348::var.public_subnet_tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "var.public_subnet_tags"
+    },
+    {
+      "id": "44776348::var.s3_vpc_endpoint_policy",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/variables.tf",
+      "detail": "s3_vpc_endpoint_policy"
+    },
+    {
+      "id": "44776348::var.s3_vpc_endpoint_route_table_ids",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/variables.tf",
+      "detail": "s3_vpc_endpoint_route_table_ids"
+    },
+    {
+      "id": "44776348::var.single_nat_gateway",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/eip.tf",
+      "detail": "var.single_nat_gateway"
+    },
+    {
+      "id": "44776348::var.vpc_cidr_base",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+      "detail": "var.vpc_cidr_base"
+    },
+    {
+      "id": "44776348::var.vpc_enable_dns_hostnames",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/variables.tf",
+      "detail": "vpc_enable_dns_hostnames"
+    },
+    {
+      "id": "44776348::var.vpc_enable_dns_support",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/variables.tf",
+      "detail": "vpc_enable_dns_support"
+    },
+    {
+      "id": "44776348::var.vpc_instance_tenancy",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "44776348",
+      "source_file": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/variables.tf",
+      "detail": "vpc_instance_tenancy"
+    }
+  ],
+  "edges": [
+    {
+      "source": "44776348.tests::var.aws_access_key",
+      "target": "44776348.tests::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348.tests::var.aws_region",
+      "target": "44776348.tests::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348.tests::var.aws_secret_key",
+      "target": "44776348.tests::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_eip.mod_nat",
+      "target": "44776348::aws_nat_gateway.nat_gateway.allocation_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_eip.mod_nat",
+      "target": "44776348::aws_nat_gateway.nat_gateway.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_eip.mod_nat",
+      "target": "44776348::output.aws_eip_nat_ips",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_eip.mod_nat.__is_block__",
+      "target": "44776348::aws_eip.mod_nat",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_eip.mod_nat.count",
+      "target": "44776348::aws_eip.mod_nat",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_eip.mod_nat.tags",
+      "target": "44776348::aws_eip.mod_nat",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_eip.mod_nat.vpc",
+      "target": "44776348::aws_eip.mod_nat",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_internet_gateway.default",
+      "target": "44776348::aws_nat_gateway.nat_gateway.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_internet_gateway.default.__is_block__",
+      "target": "44776348::aws_internet_gateway.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_internet_gateway.default.id",
+      "target": "44776348::aws_route.public_internet_gateway.gateway_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_internet_gateway.default.tags",
+      "target": "44776348::aws_internet_gateway.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_internet_gateway.default.vpc_id",
+      "target": "44776348::aws_internet_gateway.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_nat_gateway.nat_gateway",
+      "target": "44776348::aws_route.private_nat_gateway.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_nat_gateway.nat_gateway",
+      "target": "44776348::aws_route.private_nat_gateway.nat_gateway_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_nat_gateway.nat_gateway",
+      "target": "44776348::output.aws_nat_gateway_count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_nat_gateway.nat_gateway",
+      "target": "44776348::output.aws_nat_gateway_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_nat_gateway.nat_gateway.__is_block__",
+      "target": "44776348::aws_nat_gateway.nat_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_nat_gateway.nat_gateway.allocation_id",
+      "target": "44776348::aws_nat_gateway.nat_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_nat_gateway.nat_gateway.count",
+      "target": "44776348::aws_nat_gateway.nat_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_nat_gateway.nat_gateway.depends_on",
+      "target": "44776348::aws_nat_gateway.nat_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_nat_gateway.nat_gateway.subnet_id",
+      "target": "44776348::aws_nat_gateway.nat_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_nat_gateway.nat_gateway.tags",
+      "target": "44776348::aws_nat_gateway.nat_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route.private_nat_gateway.__is_block__",
+      "target": "44776348::aws_route.private_nat_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route.private_nat_gateway.count",
+      "target": "44776348::aws_route.private_nat_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route.private_nat_gateway.depends_on",
+      "target": "44776348::aws_route.private_nat_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route.private_nat_gateway.destination_cidr_block",
+      "target": "44776348::aws_route.private_nat_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route.private_nat_gateway.nat_gateway_id",
+      "target": "44776348::aws_route.private_nat_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route.private_nat_gateway.route_table_id",
+      "target": "44776348::aws_route.private_nat_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route.public_internet_gateway.__is_block__",
+      "target": "44776348::aws_route.public_internet_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route.public_internet_gateway.destination_cidr_block",
+      "target": "44776348::aws_route.public_internet_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route.public_internet_gateway.gateway_id",
+      "target": "44776348::aws_route.public_internet_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route.public_internet_gateway.route_table_id",
+      "target": "44776348::aws_route.public_internet_gateway",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.private",
+      "target": "44776348::aws_route.private_nat_gateway.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.private",
+      "target": "44776348::aws_route.private_nat_gateway.route_table_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.private",
+      "target": "44776348::aws_route_table_association.private_admin.route_table_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.private",
+      "target": "44776348::aws_route_table_association.private_private_prod.route_table_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.private",
+      "target": "44776348::aws_route_table_association.private_private_working.route_table_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.private",
+      "target": "44776348::aws_vpc_endpoint.s3_endpoint.route_table_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.private",
+      "target": "44776348::output.aws_route_table_private_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.private.__is_block__",
+      "target": "44776348::aws_route_table.private",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.private.count",
+      "target": "44776348::aws_route_table.private",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.private.tags",
+      "target": "44776348::aws_route_table.private",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.private.vpc_id",
+      "target": "44776348::aws_route_table.private",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.public.__is_block__",
+      "target": "44776348::aws_route_table.public",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.public.id",
+      "target": "44776348::aws_route.public_internet_gateway.route_table_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.public.id",
+      "target": "44776348::aws_route_table_association.public_public.route_table_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.public.id",
+      "target": "44776348::output.aws_route_table_public_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.public.tags",
+      "target": "44776348::aws_route_table.public",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table.public.vpc_id",
+      "target": "44776348::aws_route_table.public",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.private_admin.__is_block__",
+      "target": "44776348::aws_route_table_association.private_admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.private_admin.count",
+      "target": "44776348::aws_route_table_association.private_admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.private_admin.route_table_id",
+      "target": "44776348::aws_route_table_association.private_admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.private_admin.subnet_id",
+      "target": "44776348::aws_route_table_association.private_admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.private_private_prod.__is_block__",
+      "target": "44776348::aws_route_table_association.private_private_prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.private_private_prod.count",
+      "target": "44776348::aws_route_table_association.private_private_prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.private_private_prod.route_table_id",
+      "target": "44776348::aws_route_table_association.private_private_prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.private_private_prod.subnet_id",
+      "target": "44776348::aws_route_table_association.private_private_prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.private_private_working.__is_block__",
+      "target": "44776348::aws_route_table_association.private_private_working",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.private_private_working.count",
+      "target": "44776348::aws_route_table_association.private_private_working",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.private_private_working.route_table_id",
+      "target": "44776348::aws_route_table_association.private_private_working",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.private_private_working.subnet_id",
+      "target": "44776348::aws_route_table_association.private_private_working",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.public_public.__is_block__",
+      "target": "44776348::aws_route_table_association.public_public",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.public_public.count",
+      "target": "44776348::aws_route_table_association.public_public",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.public_public.route_table_id",
+      "target": "44776348::aws_route_table_association.public_public",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_route_table_association.public_public.subnet_id",
+      "target": "44776348::aws_route_table_association.public_public",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.admin",
+      "target": "44776348::aws_route_table_association.private_admin.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.admin",
+      "target": "44776348::output.aws_subnet_admin_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.admin.__is_block__",
+      "target": "44776348::aws_subnet.admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.admin.availability_zone",
+      "target": "44776348::aws_subnet.admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.admin.cidr_block",
+      "target": "44776348::aws_subnet.admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.admin.count",
+      "target": "44776348::aws_subnet.admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.admin.tags",
+      "target": "44776348::aws_subnet.admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.admin.vpc_id",
+      "target": "44776348::aws_subnet.admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_prod",
+      "target": "44776348::aws_route_table_association.private_private_prod.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_prod",
+      "target": "44776348::output.aws_subnet_private_prod_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_prod.__is_block__",
+      "target": "44776348::aws_subnet.private_prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_prod.availability_zone",
+      "target": "44776348::aws_subnet.private_prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_prod.cidr_block",
+      "target": "44776348::aws_subnet.private_prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_prod.count",
+      "target": "44776348::aws_subnet.private_prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_prod.tags",
+      "target": "44776348::aws_subnet.private_prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_prod.vpc_id",
+      "target": "44776348::aws_subnet.private_prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_working",
+      "target": "44776348::aws_route_table_association.private_private_working.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_working",
+      "target": "44776348::output.aws_subnet_private_working_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_working.__is_block__",
+      "target": "44776348::aws_subnet.private_working",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_working.availability_zone",
+      "target": "44776348::aws_subnet.private_working",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_working.cidr_block",
+      "target": "44776348::aws_subnet.private_working",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_working.count",
+      "target": "44776348::aws_subnet.private_working",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_working.tags",
+      "target": "44776348::aws_subnet.private_working",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.private_working.vpc_id",
+      "target": "44776348::aws_subnet.private_working",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.public",
+      "target": "44776348::aws_nat_gateway.nat_gateway.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.public",
+      "target": "44776348::aws_nat_gateway.nat_gateway.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.public",
+      "target": "44776348::aws_route_table_association.public_public.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.public",
+      "target": "44776348::output.aws_subnet_public_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.public.__is_block__",
+      "target": "44776348::aws_subnet.public",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.public.availability_zone",
+      "target": "44776348::aws_subnet.public",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.public.cidr_block",
+      "target": "44776348::aws_subnet.public",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.public.count",
+      "target": "44776348::aws_subnet.public",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.public.tags",
+      "target": "44776348::aws_subnet.public",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_subnet.public.vpc_id",
+      "target": "44776348::aws_subnet.public",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.__is_block__",
+      "target": "44776348::aws_vpc.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.cidr_block",
+      "target": "44776348::aws_vpc.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.cidr_block",
+      "target": "44776348::output.aws_vpc_cidr",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.enable_dns_hostnames",
+      "target": "44776348::aws_vpc.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.enable_dns_support",
+      "target": "44776348::aws_vpc.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.id",
+      "target": "44776348::aws_internet_gateway.default.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.id",
+      "target": "44776348::aws_route_table.private.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.id",
+      "target": "44776348::aws_route_table.public.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.id",
+      "target": "44776348::aws_subnet.admin.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.id",
+      "target": "44776348::aws_subnet.private_prod.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.id",
+      "target": "44776348::aws_subnet.private_working.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.id",
+      "target": "44776348::aws_subnet.public.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.id",
+      "target": "44776348::aws_vpc_endpoint.s3_endpoint.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.id",
+      "target": "44776348::output.aws_vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.instance_tenancy",
+      "target": "44776348::aws_vpc.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc.default.tags",
+      "target": "44776348::aws_vpc.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc_endpoint.s3_endpoint.__is_block__",
+      "target": "44776348::aws_vpc_endpoint.s3_endpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc_endpoint.s3_endpoint.count",
+      "target": "44776348::aws_vpc_endpoint.s3_endpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc_endpoint.s3_endpoint.policy",
+      "target": "44776348::aws_vpc_endpoint.s3_endpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc_endpoint.s3_endpoint.route_table_ids",
+      "target": "44776348::aws_vpc_endpoint.s3_endpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc_endpoint.s3_endpoint.service_name",
+      "target": "44776348::aws_vpc_endpoint.s3_endpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::aws_vpc_endpoint.s3_endpoint.vpc_id",
+      "target": "44776348::aws_vpc_endpoint.s3_endpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_nat_gateway.nat_gateway.allocation_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_nat_gateway.nat_gateway.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_route.private_nat_gateway.nat_gateway_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_route.private_nat_gateway.route_table_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_route_table.private.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_route_table_association.private_admin.route_table_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_route_table_association.private_admin.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_route_table_association.private_private_prod.route_table_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_route_table_association.private_private_prod.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_route_table_association.private_private_working.route_table_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_route_table_association.private_private_working.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_route_table_association.public_public.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_subnet.admin.availability_zone",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_subnet.admin.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_subnet.admin.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_subnet.private_prod.availability_zone",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_subnet.private_prod.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_subnet.private_prod.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_subnet.private_working.availability_zone",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_subnet.private_working.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_subnet.private_working.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_subnet.public.availability_zone",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_subnet.public.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::count.index",
+      "target": "44776348::aws_subnet.public.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.admin_subnet_cidrs",
+      "target": "44776348::aws_subnet.admin.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.admin_subnet_tags",
+      "target": "44776348::aws_subnet.admin.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.aws_azs",
+      "target": "44776348::aws_subnet.admin.availability_zone",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.aws_azs",
+      "target": "44776348::aws_subnet.private_prod.availability_zone",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.aws_azs",
+      "target": "44776348::aws_subnet.private_working.availability_zone",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.aws_azs",
+      "target": "44776348::aws_subnet.public.availability_zone",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.aws_region",
+      "target": "44776348::aws_vpc_endpoint.s3_endpoint.service_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.aws_vpc_name",
+      "target": "44776348::aws_internet_gateway.default.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.aws_vpc_name",
+      "target": "44776348::aws_vpc.default.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.az_count",
+      "target": "44776348::aws_eip.mod_nat.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.az_count",
+      "target": "44776348::aws_nat_gateway.nat_gateway.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.az_count",
+      "target": "44776348::aws_route.private_nat_gateway.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.az_count",
+      "target": "44776348::aws_route_table.private.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.az_count",
+      "target": "44776348::aws_route_table_association.private_admin.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.az_count",
+      "target": "44776348::aws_route_table_association.private_private_prod.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.az_count",
+      "target": "44776348::aws_route_table_association.private_private_working.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.az_count",
+      "target": "44776348::aws_route_table_association.public_public.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.az_count",
+      "target": "44776348::aws_subnet.admin.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.az_count",
+      "target": "44776348::aws_subnet.private_prod.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.az_count",
+      "target": "44776348::aws_subnet.private_working.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.az_count",
+      "target": "44776348::aws_subnet.public.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.enable_s3_vpc_endpoint",
+      "target": "44776348::aws_vpc_endpoint.s3_endpoint.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.global_tags",
+      "target": "44776348::aws_eip.mod_nat.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.global_tags",
+      "target": "44776348::aws_internet_gateway.default.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.global_tags",
+      "target": "44776348::aws_nat_gateway.nat_gateway.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.global_tags",
+      "target": "44776348::aws_route_table.private.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.global_tags",
+      "target": "44776348::aws_route_table.public.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.global_tags",
+      "target": "44776348::aws_subnet.admin.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.global_tags",
+      "target": "44776348::aws_subnet.private_prod.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.global_tags",
+      "target": "44776348::aws_subnet.private_working.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.global_tags",
+      "target": "44776348::aws_subnet.public.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.global_tags",
+      "target": "44776348::aws_vpc.default.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.internet_gateway_tags",
+      "target": "44776348::aws_internet_gateway.default.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.multi_az_nat_gateway",
+      "target": "44776348::aws_eip.mod_nat.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.multi_az_nat_gateway",
+      "target": "44776348::aws_nat_gateway.nat_gateway.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.multi_az_nat_gateway",
+      "target": "44776348::aws_route.private_nat_gateway.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.multi_az_nat_gateway",
+      "target": "44776348::aws_route_table.private.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.private_prod_subnet_cidrs",
+      "target": "44776348::aws_subnet.private_prod.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.private_prod_subnet_tags",
+      "target": "44776348::aws_subnet.private_prod.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.private_route_table_tags",
+      "target": "44776348::aws_route_table.private.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.private_working_subnet_cidrs",
+      "target": "44776348::aws_subnet.private_working.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.private_working_subnet_tags",
+      "target": "44776348::aws_subnet.private_working.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.public_route_table_tags",
+      "target": "44776348::aws_route_table.public.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.public_subnet_cidrs",
+      "target": "44776348::aws_subnet.public.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.public_subnet_tags",
+      "target": "44776348::aws_subnet.public.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.s3_vpc_endpoint_policy",
+      "target": "44776348::aws_vpc_endpoint.s3_endpoint.policy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.s3_vpc_endpoint_route_table_ids",
+      "target": "44776348::aws_vpc_endpoint.s3_endpoint.route_table_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.single_nat_gateway",
+      "target": "44776348::aws_eip.mod_nat.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.single_nat_gateway",
+      "target": "44776348::aws_nat_gateway.nat_gateway.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.single_nat_gateway",
+      "target": "44776348::aws_route.private_nat_gateway.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.single_nat_gateway",
+      "target": "44776348::aws_route_table.private.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.vpc_cidr_base",
+      "target": "44776348::aws_subnet.admin.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.vpc_cidr_base",
+      "target": "44776348::aws_subnet.private_prod.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.vpc_cidr_base",
+      "target": "44776348::aws_subnet.private_working.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.vpc_cidr_base",
+      "target": "44776348::aws_subnet.public.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.vpc_cidr_base",
+      "target": "44776348::aws_vpc.default.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.vpc_enable_dns_hostnames",
+      "target": "44776348::aws_vpc.default.enable_dns_hostnames",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.vpc_enable_dns_support",
+      "target": "44776348::aws_vpc.default.enable_dns_support",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "44776348::var.vpc_instance_tenancy",
+      "target": "44776348::aws_vpc.default.instance_tenancy",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "44776348": {
+      "directory": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/eip.tf",
+        "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/internet-gateway.tf",
+        "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/nat-gateway.tf",
+        "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/route-table.tf",
+        "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/subnets.tf",
+        "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/variables.tf",
+        "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/versions.tf",
+        "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc-endpoint.tf",
+        "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/vpc.tf"
+      ],
+      "variables": [
+        "admin_subnet_cidrs",
+        "admin_subnet_parent_cidr",
+        "admin_subnet_tags",
+        "aws_azs",
+        "aws_region",
+        "aws_vpc_name",
+        "az_count",
+        "enable_s3_vpc_endpoint",
+        "global_tags",
+        "internet_gateway_tags",
+        "multi_az_nat_gateway",
+        "private_prod_subnet_cidrs",
+        "private_prod_subnet_parent_cidr",
+        "private_prod_subnet_tags",
+        "private_route_table_tags",
+        "private_working_subnet_cidrs",
+        "private_working_subnet_parent_cidr",
+        "private_working_subnet_tags",
+        "public_route_table_tags",
+        "public_subnet_cidrs",
+        "public_subnet_parent_cidr",
+        "public_subnet_tags",
+        "s3_vpc_endpoint_policy",
+        "s3_vpc_endpoint_route_table_ids",
+        "single_nat_gateway",
+        "vpc_cidr_base",
+        "vpc_enable_dns_hostnames",
+        "vpc_enable_dns_support",
+        "vpc_instance_tenancy"
+      ],
+      "outputs": [
+        "aws_eip_nat_ips",
+        "aws_nat_gateway_count",
+        "aws_nat_gateway_ids",
+        "aws_route_table_private_ids",
+        "aws_route_table_public_ids",
+        "aws_subnet_admin_ids",
+        "aws_subnet_private_prod_ids",
+        "aws_subnet_private_working_ids",
+        "aws_subnet_public_ids",
+        "aws_vpc_cidr",
+        "aws_vpc_id"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    },
+    "44776348.tests": {
+      "directory": "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/tests",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/44776348_extract_e5futitd/44776348/tests/provider.tf"
+      ],
+      "variables": [
+        "aws_access_key",
+        "aws_secret_key"
+      ],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

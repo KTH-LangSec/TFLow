@@ -1,0 +1,8 @@
+{
+  "id": "006",
+  "queryName": "Terraform null_resource triggers/triggers_replace is used (sink candidate)",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects null_resource triggers or triggers_replace usage. Triggers are often used to re-run provisioners based on variable-driven content, which matters for injection analysis in stage-2.",
+  "platform": "Terraform"
+}

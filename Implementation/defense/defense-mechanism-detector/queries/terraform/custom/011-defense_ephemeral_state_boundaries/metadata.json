@@ -1,0 +1,8 @@
+{
+  "id": "D011",
+  "queryName": "Ephemeral state boundaries",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects `ephemeral \"...\" \"...\" { ... }` resource/data blocks (Terraform 1.10+) and write-only resource arguments (`*_wo` / `*_write_only`, Terraform 1.11+) — values that never persist to plan or state.",
+  "platform": "Terraform"
+}

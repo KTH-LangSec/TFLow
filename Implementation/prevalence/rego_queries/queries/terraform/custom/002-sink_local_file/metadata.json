@@ -1,0 +1,8 @@
+{
+  "id": "002",
+  "queryName": "Terraform local_file resource is used (sink candidate)",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects local_file resource usage. Writing attacker-influenced content to disk can become a pivot in CI runners or developer machines.",
+  "platform": "Terraform"
+}

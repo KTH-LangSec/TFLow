@@ -1,0 +1,8 @@
+{
+  "id": "D006",
+  "queryName": "Runtime checks",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects top-level `check \"...\" { ... }` blocks (Terraform 1.5+) used to assert post-apply invariants on the deployed infrastructure.",
+  "platform": "Terraform"
+}

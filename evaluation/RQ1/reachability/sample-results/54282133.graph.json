@@ -1,0 +1,1361 @@
+{
+  "metadata": {
+    "node_count": 93,
+    "edge_count": 88
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "54282133.infrastructure.lambda::__semantic_source__.file.22226ae038bb",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "file"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role.main",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "main"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role.main.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role.main.arn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "aws_iam_role.main.arn"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role.main.assume_role_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "assume_role_policy"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role.main.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "aws_iam_role.main.id"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role.main.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "lambda-invoke"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "role"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role_policy.main",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "main"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role_policy.main.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role_policy.main.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role_policy.main.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_iam_role_policy.main.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "role"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_lambda_function.main",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "main"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_lambda_function.main.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_lambda_function.main.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "description"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_lambda_function.main.filename",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "filename"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_lambda_function.main.function_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "function_name"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_lambda_function.main.handler",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "handler"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_lambda_function.main.memory_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "memory_size"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_lambda_function.main.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "role"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_lambda_function.main.runtime",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "runtime"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_lambda_function.main.source_code_hash",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "source_code_hash"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::aws_lambda_function.main.timeout",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "timeout"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "aws"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::var.app_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "app_name"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::var.app_region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "app_region"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::var.auth_credentials_file",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "auth_credentials_file"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::var.auth_profile",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "auth_profile"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::var.function_description",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "var.function_description"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::var.function_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "var.function_name"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::var.function_timeout",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "var.function_timeout"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::var.handler",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "var.handler"
+    },
+    {
+      "id": "54282133.infrastructure.lambda::var.payload_path",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "var.payload_path"
+    },
+    {
+      "id": "54282133.infrastructure::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "54282133.infrastructure",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.__semantic_source__.file.22226ae038bb",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "file"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.app_name",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
+      "detail": "app_name"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.app_region",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
+      "detail": "app_region"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.auth_credentials_file",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
+      "detail": "auth_credentials_file"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.auth_profile",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
+      "detail": "auth_profile"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role.main",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "main"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role.main.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role.main.arn",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "aws_iam_role.main.arn"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role.main.assume_role_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "assume_role_policy"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role.main.id",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "aws_iam_role.main.id"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role.main.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "lambda-invoke"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "role"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "main"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "role"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_lambda_function.main",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "main"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_lambda_function.main.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_lambda_function.main.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "description"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_lambda_function.main.filename",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "filename"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_lambda_function.main.function_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "function_name"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_lambda_function.main.handler",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "handler"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_lambda_function.main.memory_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "memory_size"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_lambda_function.main.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "role"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_lambda_function.main.runtime",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "runtime"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_lambda_function.main.source_code_hash",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "source_code_hash"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.aws_lambda_function.main.timeout",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "timeout"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.function_description",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
+      "detail": "function_description"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.function_name",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
+      "detail": "function_name"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.function_timeout",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
+      "detail": "function_timeout"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.handler",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
+      "detail": "handler"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.payload_path",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
+      "detail": "payload_path"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "aws"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.source",
+      "kind": "module_source",
+      "semantic_role": "artifact",
+      "module_path": "54282133.infrastructure",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
+      "detail": "lambda"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.var.app_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "app_name"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.var.app_region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "app_region"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.var.auth_credentials_file",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "auth_credentials_file"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.var.auth_profile",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "auth_profile"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.var.function_description",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "var.function_description"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.var.function_name",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "var.function_name"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.var.function_timeout",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "var.function_timeout"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.var.handler",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "var.handler"
+    },
+    {
+      "id": "54282133.infrastructure::module.lambda.var.payload_path",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "54282133.infrastructure::module.lambda",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "detail": "var.payload_path"
+    },
+    {
+      "id": "54282133.infrastructure::var.account_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/auth.variables.sample.tf",
+      "detail": "account_id"
+    },
+    {
+      "id": "54282133.infrastructure::var.app_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/app.variables.sample.tf",
+      "detail": "app_name"
+    },
+    {
+      "id": "54282133.infrastructure::var.app_region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/app.variables.sample.tf",
+      "detail": "app_region"
+    },
+    {
+      "id": "54282133.infrastructure::var.auth_credentials_file",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/auth.variables.sample.tf",
+      "detail": "auth_credentials_file"
+    },
+    {
+      "id": "54282133.infrastructure::var.auth_profile",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "54282133.infrastructure",
+      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/auth.variables.sample.tf",
+      "detail": "auth_profile"
+    }
+  ],
+  "edges": [
+    {
+      "source": "54282133.infrastructure.lambda::__semantic_source__.file.22226ae038bb",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main.source_code_hash",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role.main.__is_block__",
+      "target": "54282133.infrastructure.lambda::aws_iam_role.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role.main.arn",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role.main.assume_role_policy",
+      "target": "54282133.infrastructure.lambda::aws_iam_role.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role.main.id",
+      "target": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role.main.id",
+      "target": "54282133.infrastructure.lambda::aws_iam_role_policy.main.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role.main.name",
+      "target": "54282133.infrastructure.lambda::aws_iam_role.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke.__is_block__",
+      "target": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke.name",
+      "target": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke.policy",
+      "target": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke.role",
+      "target": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role_policy.main.__is_block__",
+      "target": "54282133.infrastructure.lambda::aws_iam_role_policy.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role_policy.main.name",
+      "target": "54282133.infrastructure.lambda::aws_iam_role_policy.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role_policy.main.policy",
+      "target": "54282133.infrastructure.lambda::aws_iam_role_policy.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_iam_role_policy.main.role",
+      "target": "54282133.infrastructure.lambda::aws_iam_role_policy.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_lambda_function.main.__is_block__",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_lambda_function.main.description",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_lambda_function.main.filename",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_lambda_function.main.function_name",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_lambda_function.main.handler",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_lambda_function.main.memory_size",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_lambda_function.main.role",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_lambda_function.main.runtime",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_lambda_function.main.source_code_hash",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::aws_lambda_function.main.timeout",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::var.app_region",
+      "target": "54282133.infrastructure.lambda::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::var.auth_credentials_file",
+      "target": "54282133.infrastructure.lambda::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::var.auth_profile",
+      "target": "54282133.infrastructure.lambda::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::var.function_description",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main.description",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::var.function_name",
+      "target": "54282133.infrastructure.lambda::aws_iam_role.main.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::var.function_name",
+      "target": "54282133.infrastructure.lambda::aws_iam_role_policy.lambda-invoke.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::var.function_name",
+      "target": "54282133.infrastructure.lambda::aws_iam_role_policy.main.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::var.function_name",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main.function_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::var.function_timeout",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main.timeout",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::var.handler",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main.handler",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::var.payload_path",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main.filename",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure.lambda::var.payload_path",
+      "target": "54282133.infrastructure.lambda::aws_lambda_function.main.source_code_hash",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.__semantic_source__.file.22226ae038bb",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main.source_code_hash",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.app_name",
+      "target": "54282133.infrastructure::module.lambda.var.app_name",
+      "kind": "module-input",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.app_region",
+      "target": "54282133.infrastructure::module.lambda.var.app_region",
+      "kind": "module-input",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.auth_credentials_file",
+      "target": "54282133.infrastructure::module.lambda.var.auth_credentials_file",
+      "kind": "module-input",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.auth_profile",
+      "target": "54282133.infrastructure::module.lambda.var.auth_profile",
+      "kind": "module-input",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role.main.__is_block__",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role.main.arn",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role.main.assume_role_policy",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role.main.id",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role.main.id",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role.main.name",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke.__is_block__",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke.name",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke.policy",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke.role",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main.__is_block__",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main.name",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main.policy",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main.role",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_lambda_function.main.__is_block__",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_lambda_function.main.description",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_lambda_function.main.filename",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_lambda_function.main.function_name",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_lambda_function.main.handler",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_lambda_function.main.memory_size",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_lambda_function.main.role",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_lambda_function.main.runtime",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_lambda_function.main.source_code_hash",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.aws_lambda_function.main.timeout",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.function_description",
+      "target": "54282133.infrastructure::module.lambda.var.function_description",
+      "kind": "module-input",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.function_name",
+      "target": "54282133.infrastructure::module.lambda.var.function_name",
+      "kind": "module-input",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.function_timeout",
+      "target": "54282133.infrastructure::module.lambda.var.function_timeout",
+      "kind": "module-input",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.handler",
+      "target": "54282133.infrastructure::module.lambda.var.handler",
+      "kind": "module-input",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.payload_path",
+      "target": "54282133.infrastructure::module.lambda.var.payload_path",
+      "kind": "module-input",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.source",
+      "target": "54282133.infrastructure::module.lambda",
+      "kind": "module-source",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.var.app_region",
+      "target": "54282133.infrastructure::module.lambda.provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.var.auth_credentials_file",
+      "target": "54282133.infrastructure::module.lambda.provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.var.auth_profile",
+      "target": "54282133.infrastructure::module.lambda.provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.var.function_description",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main.description",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.var.function_name",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role.main.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.var.function_name",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role_policy.lambda-invoke.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.var.function_name",
+      "target": "54282133.infrastructure::module.lambda.aws_iam_role_policy.main.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.var.function_name",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main.function_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.var.function_timeout",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main.timeout",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.var.handler",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main.handler",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.var.payload_path",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main.filename",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::module.lambda.var.payload_path",
+      "target": "54282133.infrastructure::module.lambda.aws_lambda_function.main.source_code_hash",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::var.app_name",
+      "target": "54282133.infrastructure::module.lambda.app_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::var.app_region",
+      "target": "54282133.infrastructure::module.lambda.app_region",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::var.auth_credentials_file",
+      "target": "54282133.infrastructure::module.lambda.auth_credentials_file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "54282133.infrastructure::var.auth_profile",
+      "target": "54282133.infrastructure::module.lambda.auth_profile",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "54282133.infrastructure": {
+      "directory": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/app.variables.sample.tf",
+        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/auth.variables.sample.tf",
+        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf"
+      ],
+      "variables": [
+        "account_id",
+        "app_name",
+        "app_region",
+        "auth_credentials_file",
+        "auth_profile"
+      ],
+      "outputs": [],
+      "module_calls": [
+        {
+          "label": "lambda",
+          "source": "./lambda",
+          "args": [
+            "app_name",
+            "app_region",
+            "auth_credentials_file",
+            "auth_profile"
+          ],
+          "module_path": "module.lambda",
+          "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf"
+        }
+      ],
+      "parse_errors": []
+    },
+    "54282133.infrastructure.lambda": {
+      "directory": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf"
+      ],
+      "variables": [
+        "app_name",
+        "app_region",
+        "auth_credentials_file",
+        "auth_profile",
+        "function_description",
+        "function_name",
+        "function_timeout",
+        "handler",
+        "payload_path"
+      ],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": []
+    },
+    "54282133.infrastructure::module.lambda": {
+      "directory": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf"
+      ],
+      "variables": [
+        "app_name",
+        "app_region",
+        "auth_credentials_file",
+        "auth_profile",
+        "function_description",
+        "function_name",
+        "function_timeout",
+        "handler",
+        "payload_path"
+      ],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

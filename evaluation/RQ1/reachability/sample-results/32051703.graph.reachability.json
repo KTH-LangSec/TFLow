@@ -1,0 +1,3338 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-22T13:06:29.377564+00:00",
+    "node_count": 709,
+    "edge_count": 619
+  },
+  "config_path": "/home/moazen/IaC/dfanalysis/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 68,
+      "sink_node_count": 72,
+      "reachable": true,
+      "path_count": 109,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 93,
+          "file_input": 16
+        },
+        "sink": {
+          "resource": 109
+        }
+      },
+      "paths": [
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.ci_cert",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.ci_cert",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.ci_cert",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.ci_cert",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci.depends_on",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.ci_cert_chain",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.ci_cert_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.ci_cert_chain",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.ci_cert_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci.depends_on",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.ci_cert_key",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.ci_cert_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.ci_cert_key",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.ci_cert_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci.depends_on",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.cluster_name",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_security_group.elb_ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_security_group.elb_ci.tags.Name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_security_group.elb_ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.cluster_name",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_security_group.elb_ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_security_group.elb_ci.description",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_security_group.elb_ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.cluster_name",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci.tags.Name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.cluster_name",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.cluster_name",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_security_group.elb_ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_security_group.elb_ci.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_security_group.elb_ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.elb_subnet_0_id",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.elb_subnet_0_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci.subnets",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.elb_subnet_1_id",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.elb_subnet_1_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci.subnets",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.elb_subnet_2_id",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.elb_subnet_2_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci.subnets",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.app_domain",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.app_domain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.app_domain",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.app_domain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci.depends_on",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.139d357bd082",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.139d357bd082",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.139d357bd082",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.139d357bd082",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci.depends_on",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.d97e23941c07",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.d97e23941c07",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.d97e23941c07",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.d97e23941c07",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci.depends_on",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.ad32438e2e7f",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.ad32438e2e7f",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.ad32438e2e7f",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.ad32438e2e7f",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci.depends_on",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_elb.ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.cluster_vpc_id",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_security_group.elb_ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.cluster_vpc_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_security_group.elb_ci.vpc_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_security_group.elb_ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.route53_private_zone_id",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_route53_record.private-ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.route53_private_zone_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_route53_record.private-ci.zone_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_route53_record.private-ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.route53_public_zone_id",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_route53_record.public-ci",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.route53_public_zone_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_route53_record.public-ci.zone_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_route53_record.public-ci",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.iam::var.cluster_name",
+          "sink": "32051703.resources.terraforms.iam::aws_iam_access_key.deployment",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.iam::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user.deployment.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_access_key.deployment.user",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_access_key.deployment",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.iam::var.cluster_name",
+          "sink": "32051703.resources.terraforms.iam::aws_iam_policy_attachment.efs-readonly",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.iam::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user.deployment.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_policy_attachment.efs-readonly.users",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_policy_attachment.efs-readonly",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.iam::var.cluster_name",
+          "sink": "32051703.resources.terraforms.iam::aws_iam_user_policy.deployment",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.iam::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user.deployment.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user_policy.deployment.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user_policy.deployment",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.iam::var.cluster_name",
+          "sink": "32051703.resources.terraforms.iam::aws_iam_user_policy.deployment",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.iam::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user.deployment.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user_policy.deployment.user",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user_policy.deployment",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.iam::var.cluster_name",
+          "sink": "32051703.resources.terraforms.iam::aws_iam_user.deployment",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.iam::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user.deployment.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user.deployment",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.iam::__semantic_source__.file.35aa16b6c2dc",
+          "sink": "32051703.resources.terraforms.iam::aws_iam_user_policy.deployment",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.iam::__semantic_source__.file.35aa16b6c2dc",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user_policy.deployment.policy",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user_policy.deployment",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.iam::var.s3_config_bucket",
+          "sink": "32051703.resources.terraforms.iam::aws_s3_bucket_object.aws_deployment_id",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.iam::var.s3_config_bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_s3_bucket_object.aws_deployment_id.bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_s3_bucket_object.aws_deployment_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.iam::var.s3_config_bucket",
+          "sink": "32051703.resources.terraforms.iam::aws_s3_bucket_object.aws_deployment_key",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.iam::var.s3_config_bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_s3_bucket_object.aws_deployment_key.bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_s3_bucket_object.aws_deployment_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.route53::var.app_domain",
+          "sink": "32051703.resources.terraforms.route53::aws_route53_zone.public",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.route53::var.app_domain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/route53/route53.tf",
+              "module_path": "32051703.resources.terraforms.route53"
+            },
+            {
+              "id": "32051703.resources.terraforms.route53::aws_route53_zone.public.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/route53/route53.tf",
+              "module_path": "32051703.resources.terraforms.route53"
+            },
+            {
+              "id": "32051703.resources.terraforms.route53::aws_route53_zone.public",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/route53/route53.tf",
+              "module_path": "32051703.resources.terraforms.route53"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.route53::var.app_domain",
+          "sink": "32051703.resources.terraforms.route53::aws_route53_zone.public",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.route53::var.app_domain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/route53/route53.tf",
+              "module_path": "32051703.resources.terraforms.route53"
+            },
+            {
+              "id": "32051703.resources.terraforms.route53::aws_route53_zone.public.tags.Name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/route53/route53.tf",
+              "module_path": "32051703.resources.terraforms.route53"
+            },
+            {
+              "id": "32051703.resources.terraforms.route53::aws_route53_zone.public",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/route53/route53.tf",
+              "module_path": "32051703.resources.terraforms.route53"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.route53::var.cluster_vpc_id",
+          "sink": "32051703.resources.terraforms.route53::aws_route53_zone.private",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.route53::var.cluster_vpc_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/route53/route53.tf",
+              "module_path": "32051703.resources.terraforms.route53"
+            },
+            {
+              "id": "32051703.resources.terraforms.route53::aws_route53_zone.private.vpc_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/route53/route53.tf",
+              "module_path": "32051703.resources.terraforms.route53"
+            },
+            {
+              "id": "32051703.resources.terraforms.route53::aws_route53_zone.private",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/route53/route53.tf",
+              "module_path": "32051703.resources.terraforms.route53"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.efs::var.cluster_name",
+          "sink": "32051703.resources.terraforms.efs::aws_efs_file_system.efs",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.efs::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_efs_file_system.efs.tags.Billing",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_efs_file_system.efs",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.efs::var.cluster_name",
+          "sink": "32051703.resources.terraforms.efs::aws_security_group.efs",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.efs::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_security_group.efs.tags.Name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_security_group.efs",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.efs::var.cluster_name",
+          "sink": "32051703.resources.terraforms.efs::aws_security_group.efs",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.efs::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_security_group.efs.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_security_group.efs",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.efs::var.cluster_name",
+          "sink": "32051703.resources.terraforms.efs::aws_efs_file_system.efs",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.efs::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_efs_file_system.efs.reference_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_efs_file_system.efs",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.efs::var.cluster_name",
+          "sink": "32051703.resources.terraforms.efs::aws_efs_file_system.efs",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.efs::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_efs_file_system.efs.tags.Name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_efs_file_system.efs",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.efs::var.cluster_vpc_id",
+          "sink": "32051703.resources.terraforms.efs::aws_security_group.efs",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.efs::var.cluster_vpc_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_security_group.efs.vpc_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_security_group.efs",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.efs::var.cluster_vpc_cidr",
+          "sink": "32051703.resources.terraforms.efs::aws_security_group.efs",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.efs::var.cluster_vpc_cidr",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_security_group.efs.ingress.cidr_blocks",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            },
+            {
+              "id": "32051703.resources.terraforms.efs::aws_security_group.efs",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/efs/efs.tf",
+              "module_path": "32051703.resources.terraforms.efs"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.s3::var.aws_account",
+          "sink": "32051703.resources.terraforms.s3::aws_s3_bucket.logs",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.s3::var.aws_account",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.logs.bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.logs",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.s3::var.aws_account",
+          "sink": "32051703.resources.terraforms.s3::aws_s3_bucket.config",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.s3::var.aws_account",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.config.bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.config",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.s3::var.aws_account",
+          "sink": "32051703.resources.terraforms.s3::aws_s3_bucket.jenkins",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.s3::var.aws_account",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.jenkins.bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.jenkins",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.s3::var.aws_account",
+          "sink": "32051703.resources.terraforms.s3::aws_s3_bucket.dockerhub",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.s3::var.aws_account",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.dockerhub.bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.dockerhub",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.s3::var.aws_account",
+          "sink": "32051703.resources.terraforms.s3::aws_s3_bucket.cloudinit",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.s3::var.aws_account",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.cloudinit.bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.cloudinit",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.s3::var.cluster_name",
+          "sink": "32051703.resources.terraforms.s3::aws_s3_bucket.logs",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.s3::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.logs.bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.logs",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.s3::var.cluster_name",
+          "sink": "32051703.resources.terraforms.s3::aws_s3_bucket.config",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.s3::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.config.bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.config",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.s3::var.cluster_name",
+          "sink": "32051703.resources.terraforms.s3::aws_s3_bucket.jenkins",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.s3::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.jenkins.bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.jenkins",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.s3::var.cluster_name",
+          "sink": "32051703.resources.terraforms.s3::aws_s3_bucket.dockerhub",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.s3::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.dockerhub.bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.dockerhub",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.s3::var.cluster_name",
+          "sink": "32051703.resources.terraforms.s3::aws_s3_bucket.cloudinit",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.s3::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.cloudinit.bucket",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            },
+            {
+              "id": "32051703.resources.terraforms.s3::aws_s3_bucket.cloudinit",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/s3/s3.tf",
+              "module_path": "32051703.resources.terraforms.s3"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vpc::var.cluster_name",
+          "sink": "32051703.resources.terraforms.vpc::aws_route_table.cluster_vpc",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vpc::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc-subnet-admiral.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            },
+            {
+              "id": "32051703.resources.terraforms.vpc::aws_route_table.cluster_vpc.tags.Name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            },
+            {
+              "id": "32051703.resources.terraforms.vpc::aws_route_table.cluster_vpc",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vpc::var.cluster_name",
+          "sink": "32051703.resources.terraforms.vpc::aws_internet_gateway.cluster_vpc",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vpc::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc-subnet-admiral.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            },
+            {
+              "id": "32051703.resources.terraforms.vpc::aws_internet_gateway.cluster_vpc.tags.Name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            },
+            {
+              "id": "32051703.resources.terraforms.vpc::aws_internet_gateway.cluster_vpc",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vpc::var.cluster_name",
+          "sink": "32051703.resources.terraforms.vpc::aws_vpc.cluster_vpc",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vpc::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc-subnet-admiral.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            },
+            {
+              "id": "32051703.resources.terraforms.vpc::aws_vpc.cluster_vpc.tags.Name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            },
+            {
+              "id": "32051703.resources.terraforms.vpc::aws_vpc.cluster_vpc",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vpc::var.timestamp",
+          "sink": "32051703.resources.terraforms.vpc::aws_vpc.cluster_vpc",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vpc::var.timestamp",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            },
+            {
+              "id": "32051703.resources.terraforms.vpc::aws_vpc.cluster_vpc.tags.Created",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            },
+            {
+              "id": "32051703.resources.terraforms.vpc::aws_vpc.cluster_vpc",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vpc::var.iamuser",
+          "sink": "32051703.resources.terraforms.vpc::aws_vpc.cluster_vpc",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vpc::var.iamuser",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            },
+            {
+              "id": "32051703.resources.terraforms.vpc::aws_vpc.cluster_vpc.tags.Created",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            },
+            {
+              "id": "32051703.resources.terraforms.vpc::aws_vpc.cluster_vpc",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vpc::var.aws_account",
+          "sink": "32051703.resources.terraforms.vpc::aws_vpc_endpoint.s3",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vpc::var.aws_account",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            },
+            {
+              "id": "32051703.resources.terraforms.vpc::aws_vpc_endpoint.s3.service_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            },
+            {
+              "id": "32051703.resources.terraforms.vpc::aws_vpc_endpoint.s3",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vpc/vpc.tf",
+              "module_path": "32051703.resources.terraforms.vpc"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub.depends_on",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert_chain",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert_chain",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub.depends_on",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert_key",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert_key",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub.depends_on",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::var.elb_subnet_0_id",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::var.elb_subnet_0_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub.subnets",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::var.elb_subnet_1_id",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::var.elb_subnet_1_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub.subnets",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::var.elb_subnet_2_id",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::var.elb_subnet_2_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub.subnets",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.ac8227986009",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.ac8227986009",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.ac8227986009",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.ac8227986009",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub.depends_on",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.9dd994044028",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.9dd994044028",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.9dd994044028",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.9dd994044028",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub.depends_on",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.2f763acdbb2d",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.2f763acdbb2d",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.2f763acdbb2d",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.2f763acdbb2d",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub.depends_on",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_elb.dockerhub",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.vault_cert",
+          "sink": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.vault_cert",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::__semantic_source__.file.6376904d3dd9",
+          "sink": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::__semantic_source__.file.6376904d3dd9",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.vault_cert_chain",
+          "sink": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.vault_cert_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::__semantic_source__.file.3163fccce94d",
+          "sink": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::__semantic_source__.file.3163fccce94d",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.vault_cert_key",
+          "sink": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.vault_cert_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::__semantic_source__.file.cdd2b282eba1",
+          "sink": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::__semantic_source__.file.cdd2b282eba1",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.cluster_name",
+          "sink": "32051703.resources.terraforms.vault::aws_security_group.elb_vault",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_security_group.elb_vault.description",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_security_group.elb_vault",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.cluster_name",
+          "sink": "32051703.resources.terraforms.vault::aws_security_group.elb_vault",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_security_group.elb_vault.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_security_group.elb_vault",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.cluster_name",
+          "sink": "32051703.resources.terraforms.vault::aws_elb.vault",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_elb.vault.tags.Name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_elb.vault",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.cluster_name",
+          "sink": "32051703.resources.terraforms.vault::aws_security_group.elb_vault",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_security_group.elb_vault.tags.Name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_security_group.elb_vault",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.cluster_vpc_id",
+          "sink": "32051703.resources.terraforms.vault::aws_security_group.elb",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.cluster_vpc_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_security_group.elb.vpc_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_security_group.elb",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.cluster_vpc_id",
+          "sink": "32051703.resources.terraforms.vault::aws_security_group.elb_vault",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.cluster_vpc_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_security_group.elb_vault.vpc_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_security_group.elb_vault",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.elb_subnet_0_id",
+          "sink": "32051703.resources.terraforms.vault::aws_elb.vault",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.elb_subnet_0_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_elb.vault.subnets",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_elb.vault",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.elb_subnet_1_id",
+          "sink": "32051703.resources.terraforms.vault::aws_elb.vault",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.elb_subnet_1_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_elb.vault.subnets",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_elb.vault",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.elb-health-check",
+          "sink": "32051703.resources.terraforms.vault::aws_elb.vault",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.elb-health-check",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_elb.vault.health_check.target",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_elb.vault",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.mysql_db_user",
+          "sink": "32051703.resources.terraforms.rds::aws_db_instance.cluster-mysql",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.mysql_db_user",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-mysql.username",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-mysql",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.mysql_db_password",
+          "sink": "32051703.resources.terraforms.rds::aws_db_instance.cluster-mysql",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.mysql_db_password",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-mysql.password",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-mysql",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.cluster_name",
+          "sink": "32051703.resources.terraforms.rds::aws_db_instance.cluster-postgres",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-postgres.identifier",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-postgres",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.cluster_name",
+          "sink": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.cluster_name",
+          "sink": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db.description",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.cluster_name",
+          "sink": "32051703.resources.terraforms.rds::aws_db_instance.cluster-mysql",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-mysql.identifier",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-mysql",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.rds_subnet_0_az",
+          "sink": "32051703.resources.terraforms.rds::aws_db_instance.cluster-postgres",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.rds_subnet_0_az",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-postgres.availability_zone",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-postgres",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.rds_subnet_0_az",
+          "sink": "32051703.resources.terraforms.rds::aws_db_instance.cluster-mysql",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.rds_subnet_0_az",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-mysql.availability_zone",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-mysql",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.route53_public_zone_id",
+          "sink": "32051703.resources.terraforms.rds::aws_route53_record.mysqldb",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.route53_public_zone_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_route53_record.mysqldb.zone_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_route53_record.mysqldb",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.route53_public_zone_id",
+          "sink": "32051703.resources.terraforms.rds::aws_route53_record.postgresdb",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.route53_public_zone_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_route53_record.postgresdb.zone_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_route53_record.postgresdb",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.app_domain",
+          "sink": "32051703.resources.terraforms.rds::aws_route53_record.postgresdb",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.app_domain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_route53_record.postgresdb.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_route53_record.postgresdb",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.app_domain",
+          "sink": "32051703.resources.terraforms.rds::aws_route53_record.mysqldb",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.app_domain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_route53_record.mysqldb.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_route53_record.mysqldb",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.postgres_db_user",
+          "sink": "32051703.resources.terraforms.rds::aws_db_instance.cluster-postgres",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.postgres_db_user",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-postgres.username",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-postgres",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.postgres_db_password",
+          "sink": "32051703.resources.terraforms.rds::aws_db_instance.cluster-postgres",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.postgres_db_password",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-postgres.password",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-postgres",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.rds_subnet_0_id",
+          "sink": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.rds_subnet_0_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db.subnet_ids",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.rds_subnet_1_id",
+          "sink": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.rds_subnet_1_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db.subnet_ids",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.rds_subnet_2_id",
+          "sink": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.rds_subnet_2_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db.subnet_ids",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_subnet_group.cluster_db",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.cluster_vpc_id",
+          "sink": "32051703.resources.terraforms.rds::aws_security_group.rds",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.cluster_vpc_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_security_group.rds.vpc_id",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_security_group.rds",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.cluster_vpc_cidr",
+          "sink": "32051703.resources.terraforms.rds::aws_security_group.rds",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.cluster_vpc_cidr",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_security_group.rds.ingress.cidr_blocks",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_security_group.rds",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.allow_ssh_cidr",
+          "sink": "32051703.resources.terraforms.rds::aws_security_group.rds",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.allow_ssh_cidr",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_security_group.rds.ingress.cidr_blocks",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_security_group.rds",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/security-group.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        }
+      ],
+      "source_node_count": 72,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "policy_artifact"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 1,
+      "sink_node_count": 72,
+      "reachable": true,
+      "path_count": 1,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "policy_artifact": 1
+        },
+        "sink": {
+          "resource": 1
+        }
+      },
+      "paths": [
+        {
+          "source": "32051703.resources.terraforms.iam::aws_iam_user_policy.deployment.policy",
+          "sink": "32051703.resources.terraforms.iam::aws_iam_user_policy.deployment",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user_policy.deployment.policy",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user_policy.deployment",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 108,
+      "sink_node_count": 3,
+      "reachable": true,
+      "path_count": 19,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 10,
+          "file_input": 9
+        },
+        "sink": {
+          "local_exec": 19
+        }
+      },
+      "paths": [
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.ci_cert",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.ci_cert",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.ci_cert_chain",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.ci_cert_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.ci_cert_key",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.ci_cert_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::var.app_domain",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::var.app_domain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.139d357bd082",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.139d357bd082",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.d97e23941c07",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.d97e23941c07",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.ad32438e2e7f",
+          "sink": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-ci::__semantic_source__.file.ad32438e2e7f",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-ci::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-ci/ci.tf",
+              "module_path": "32051703.resources.terraforms.elb-ci"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert_chain",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert_key",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::var.dockerhub_cert_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.ac8227986009",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.ac8227986009",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.9dd994044028",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.9dd994044028",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.2f763acdbb2d",
+          "sink": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::__semantic_source__.file.2f763acdbb2d",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            },
+            {
+              "id": "32051703.resources.terraforms.elb-dockerhub::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/elb-dockerhub/dockerhub.tf",
+              "module_path": "32051703.resources.terraforms.elb-dockerhub"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.vault_cert",
+          "sink": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.vault_cert",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::__semantic_source__.file.6376904d3dd9",
+          "sink": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::__semantic_source__.file.6376904d3dd9",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.certificate_body",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.vault_cert_chain",
+          "sink": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.vault_cert_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::__semantic_source__.file.3163fccce94d",
+          "sink": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::__semantic_source__.file.3163fccce94d",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.certificate_chain",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::var.vault_cert_key",
+          "sink": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::var.vault_cert_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.vault::__semantic_source__.file.cdd2b282eba1",
+          "sink": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.vault::__semantic_source__.file.cdd2b282eba1",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.private_key",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            },
+            {
+              "id": "32051703.resources.terraforms.vault::aws_iam_server_certificate.wildcard.provisioner.local-exec",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/vault/elb.tf",
+              "module_path": "32051703.resources.terraforms.vault"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 108,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "module_output"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "depends_on"
+        }
+      ],
+      "source_node_count": 36,
+      "sink_node_count": 2,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        },
+        {
+          "kind": "log_artifact"
+        }
+      ],
+      "source_node_count": 72,
+      "sink_node_count": 65,
+      "reachable": true,
+      "path_count": 5,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 5
+        },
+        "sink": {
+          "output": 5
+        }
+      },
+      "paths": [
+        {
+          "source": "32051703.resources.terraforms.iam::var.cluster_name",
+          "sink": "32051703.resources.terraforms.iam::output.deployment_user",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.iam::var.cluster_name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::aws_iam_user.deployment.name",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            },
+            {
+              "id": "32051703.resources.terraforms.iam::output.deployment_user",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/iam/iam.tf",
+              "module_path": "32051703.resources.terraforms.iam"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.mysql_db_user",
+          "sink": "32051703.resources.terraforms.rds::output.db_instance_cluster_mysql_username",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.mysql_db_user",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-mysql.username",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::output.db_instance_cluster_mysql_username",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.mysql_db_password",
+          "sink": "32051703.resources.terraforms.rds::output.mysql_db_password",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.mysql_db_password",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::output.mysql_db_password",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/mysql.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.postgres_db_user",
+          "sink": "32051703.resources.terraforms.rds::output.db_instance_cluster_postgres_username",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.postgres_db_user",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::aws_db_instance.cluster-postgres.username",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::output.db_instance_cluster_postgres_username",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        },
+        {
+          "source": "32051703.resources.terraforms.rds::var.postgres_db_password",
+          "sink": "32051703.resources.terraforms.rds::output.postgres_db_password",
+          "nodes": [
+            {
+              "id": "32051703.resources.terraforms.rds::var.postgres_db_password",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            },
+            {
+              "id": "32051703.resources.terraforms.rds::output.postgres_db_password",
+              "source_file": "32051703_extract_mopvlmwd/32051703/resources/terraforms/rds/postgres.tf",
+              "module_path": "32051703.resources.terraforms.rds"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "sources": [
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 72,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "2.3",
+    "3.1",
+    "4.1"
+  ]
+}

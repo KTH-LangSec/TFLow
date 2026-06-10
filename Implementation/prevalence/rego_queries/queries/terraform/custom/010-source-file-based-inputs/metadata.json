@@ -1,0 +1,10 @@
+{
+  "id": "010",
+  "queryName": "Terraform file-based input usage",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects file-based input functions such as file, templatefile, and jsondecode in Terraform expressions",
+  "platform": "Terraform",
+  "descriptionUrl": "https://github.com/Checkmarx/kics",
+  "descriptionID": "KICS-010"
+}

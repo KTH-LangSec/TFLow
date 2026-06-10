@@ -1,0 +1,874 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-22T12:10:54.463210+00:00",
+    "node_count": 174,
+    "edge_count": 164
+  },
+  "config_path": "/home/moazen/IaC/dfanalysis/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 18,
+      "sink_node_count": 37,
+      "reachable": true,
+      "path_count": 24,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 18,
+          "file_input": 6
+        },
+        "sink": {
+          "resource": 24
+        }
+      },
+      "paths": [
+        {
+          "source": "41561471::var.key_name",
+          "sink": "41561471::aws_key_pair.ecs",
+          "nodes": [
+            {
+              "id": "41561471::var.key_name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_key_pair.ecs.key_name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_key_pair.ecs",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.key_name",
+          "sink": "41561471::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "41561471::var.key_name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_key_pair.ecs.key_name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_launch_configuration.ecs.key_name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_launch_configuration.ecs",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.key_file",
+          "sink": "41561471::aws_key_pair.ecs",
+          "nodes": [
+            {
+              "id": "41561471::var.key_file",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_key_pair.ecs.public_key",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_key_pair.ecs",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::__semantic_source__.file.0e51d27a3163",
+          "sink": "41561471::aws_key_pair.ecs",
+          "nodes": [
+            {
+              "id": "41561471::__semantic_source__.file.0e51d27a3163",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_key_pair.ecs.public_key",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_key_pair.ecs",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.region",
+          "sink": "41561471::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "41561471::var.region",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_launch_configuration.ecs.image_id",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_launch_configuration.ecs",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.amis",
+          "sink": "41561471::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "41561471::var.amis",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_launch_configuration.ecs.image_id",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_launch_configuration.ecs",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.instance_type",
+          "sink": "41561471::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "41561471::var.instance_type",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_launch_configuration.ecs.instance_type",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_launch_configuration.ecs",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.availability_zones",
+          "sink": "41561471::aws_elb.s3-registry-elb",
+          "nodes": [
+            {
+              "id": "41561471::var.availability_zones",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_elb.s3-registry-elb.availability_zones",
+              "source_file": "41561471_extract_m40r7gcq/41561471/registry.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_elb.s3-registry-elb",
+              "source_file": "41561471_extract_m40r7gcq/41561471/registry.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.availability_zones",
+          "sink": "41561471::aws_autoscaling_group.ecs",
+          "nodes": [
+            {
+              "id": "41561471::var.availability_zones",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_autoscaling_group.ecs.availability_zones",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_autoscaling_group.ecs",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.ecs_cluster_name",
+          "sink": "41561471::aws_ecs_cluster.default.name",
+          "nodes": [
+            {
+              "id": "41561471::var.ecs_cluster_name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_ecs_cluster.default.name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.ecs_cluster_name",
+          "sink": "41561471::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "41561471::var.ecs_cluster_name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_ecs_cluster.default.name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_launch_configuration.ecs.user_data",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_launch_configuration.ecs",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.ecs_cluster_name",
+          "sink": "41561471::aws_ecs_cluster.default",
+          "nodes": [
+            {
+              "id": "41561471::var.ecs_cluster_name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_ecs_cluster.default.name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_ecs_cluster.default",
+              "source_file": "41561471_extract_m40r7gcq/41561471/ecs.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.registry_username",
+          "sink": "41561471::aws_iam_access_key.registry",
+          "nodes": [
+            {
+              "id": "41561471::var.registry_username",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_user.registry.name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_access_key.registry.user",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_access_key.registry",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.registry_username",
+          "sink": "41561471::aws_iam_policy_attachment.registry-attach",
+          "nodes": [
+            {
+              "id": "41561471::var.registry_username",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_user.registry.name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_policy_attachment.registry-attach.users",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_policy_attachment.registry-attach",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.registry_username",
+          "sink": "41561471::aws_iam_user.registry",
+          "nodes": [
+            {
+              "id": "41561471::var.registry_username",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_user.registry.name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_user.registry",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::__semantic_source__.file.fca39ade9b9b",
+          "sink": "41561471::aws_iam_role.ecs_role",
+          "nodes": [
+            {
+              "id": "41561471::__semantic_source__.file.fca39ade9b9b",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_role.ecs_role.assume_role_policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_role.ecs_role",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::__semantic_source__.file.eef3f358e0b9",
+          "sink": "41561471::aws_iam_role_policy.ecs_instance_role_policy",
+          "nodes": [
+            {
+              "id": "41561471::__semantic_source__.file.eef3f358e0b9",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_role_policy.ecs_instance_role_policy.policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_role_policy.ecs_instance_role_policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.s3_bucket_name",
+          "sink": "41561471::template_file.registry_policy",
+          "nodes": [
+            {
+              "id": "41561471::var.s3_bucket_name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/registry.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::template_file.registry_policy.vars.s3_bucket_name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::template_file.registry_policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.s3_bucket_name",
+          "sink": "41561471::aws_s3_bucket.registry",
+          "nodes": [
+            {
+              "id": "41561471::var.s3_bucket_name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/registry.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_s3_bucket.registry.bucket",
+              "source_file": "41561471_extract_m40r7gcq/41561471/registry.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_s3_bucket.registry",
+              "source_file": "41561471_extract_m40r7gcq/41561471/registry.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.s3_bucket_name",
+          "sink": "41561471::template_file.ecs_service_role_policy",
+          "nodes": [
+            {
+              "id": "41561471::var.s3_bucket_name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/registry.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::template_file.ecs_service_role_policy.vars.s3_bucket_name",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::template_file.ecs_service_role_policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::__semantic_source__.file.f32c2f7bb0e0",
+          "sink": "41561471::template_file.registry_policy",
+          "nodes": [
+            {
+              "id": "41561471::__semantic_source__.file.f32c2f7bb0e0",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::template_file.registry_policy.template",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::template_file.registry_policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::__semantic_source__.file.458bbb6b89f2",
+          "sink": "41561471::template_file.ecs_service_role_policy",
+          "nodes": [
+            {
+              "id": "41561471::__semantic_source__.file.458bbb6b89f2",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::template_file.ecs_service_role_policy.template",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::template_file.ecs_service_role_policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::__semantic_source__.file.1c05fdd8f258",
+          "sink": "41561471::template_file.registry_task",
+          "nodes": [
+            {
+              "id": "41561471::__semantic_source__.file.1c05fdd8f258",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::template_file.registry_task.template",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::template_file.registry_task",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::var.registry_docker_image",
+          "sink": "41561471::template_file.registry_task",
+          "nodes": [
+            {
+              "id": "41561471::var.registry_docker_image",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::template_file.registry_task.vars.registry_docker_image",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::template_file.registry_task",
+              "source_file": "41561471_extract_m40r7gcq/41561471/templates.tf",
+              "module_path": "41561471"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        }
+      ],
+      "source_node_count": 18,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "policy_artifact"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 3,
+      "sink_node_count": 37,
+      "reachable": true,
+      "path_count": 4,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "policy_artifact": 4
+        },
+        "sink": {
+          "resource": 4
+        }
+      },
+      "paths": [
+        {
+          "source": "41561471::aws_iam_policy.registry.policy",
+          "sink": "41561471::aws_iam_policy.registry",
+          "nodes": [
+            {
+              "id": "41561471::aws_iam_policy.registry.policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_policy.registry",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::aws_iam_role_policy.ecs_service_role_policy.policy",
+          "sink": "41561471::aws_iam_role_policy.ecs_service_role_policy",
+          "nodes": [
+            {
+              "id": "41561471::aws_iam_role_policy.ecs_service_role_policy.policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_role_policy.ecs_service_role_policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::aws_iam_role_policy.ecs_service_role_policy.policy",
+          "sink": "41561471::aws_ecs_service.s3-registry-elb",
+          "nodes": [
+            {
+              "id": "41561471::aws_iam_role_policy.ecs_service_role_policy.policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_role_policy.ecs_service_role_policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_ecs_service.s3-registry-elb.depends_on",
+              "source_file": "41561471_extract_m40r7gcq/41561471/registry.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_ecs_service.s3-registry-elb",
+              "source_file": "41561471_extract_m40r7gcq/41561471/registry.tf",
+              "module_path": "41561471"
+            }
+          ]
+        },
+        {
+          "source": "41561471::aws_iam_role_policy.ecs_instance_role_policy.policy",
+          "sink": "41561471::aws_iam_role_policy.ecs_instance_role_policy",
+          "nodes": [
+            {
+              "id": "41561471::aws_iam_role_policy.ecs_instance_role_policy.policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            },
+            {
+              "id": "41561471::aws_iam_role_policy.ecs_instance_role_policy",
+              "source_file": "41561471_extract_m40r7gcq/41561471/iam.tf",
+              "module_path": "41561471"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 18,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 18,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "module_output"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "depends_on"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 1,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        },
+        {
+          "kind": "log_artifact"
+        }
+      ],
+      "source_node_count": 18,
+      "sink_node_count": 1,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "5.2",
+      "sources": [
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 37,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "2.3"
+  ]
+}

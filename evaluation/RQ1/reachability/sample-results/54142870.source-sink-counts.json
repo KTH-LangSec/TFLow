@@ -1,0 +1,116 @@
+{
+  "app_id": "54142870",
+  "reachability_summary": "/home/moazen/IaC/dfanalysis/results/54142870.graph.reachability.json",
+  "totals": {
+    "source_node_count": 7416,
+    "sink_node_count": 1217
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 368,
+      "sink_node_count": 266,
+      "reachable": true,
+      "path_count": 1110,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 1107,
+          "file_input": 3
+        },
+        "sink": {
+          "resource": 1110
+        }
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 456,
+      "sink_node_count": 2,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 0,
+      "sink_node_count": 266,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 2192,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 2192,
+      "sink_node_count": 1,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 1736,
+      "sink_node_count": 56,
+      "reachable": true,
+      "path_count": 10966,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "module_output": 10966
+        },
+        "sink": {
+          "depends_on": 10966
+        }
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 464,
+      "sink_node_count": 360,
+      "reachable": true,
+      "path_count": 283,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 235,
+          "tfstate_input": 48
+        },
+        "sink": {
+          "output": 283
+        }
+      }
+    },
+    {
+      "id": "5.2",
+      "source_node_count": 8,
+      "sink_node_count": 266,
+      "reachable": true,
+      "path_count": 444,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "tfstate_input": 444
+        },
+        "sink": {
+          "resource": 444
+        }
+      }
+    }
+  ]
+}

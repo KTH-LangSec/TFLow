@@ -1,0 +1,462 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-22T16:46:20.472541+00:00",
+    "node_count": 28,
+    "edge_count": 25
+  },
+  "config_path": "/home/moazen/IaC/dfanalysis/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 7,
+      "sink_node_count": 2,
+      "reachable": true,
+      "path_count": 7,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "file_input": 1,
+          "variable": 6
+        },
+        "sink": {
+          "resource": 7
+        }
+      },
+      "paths": [
+        {
+          "source": "55243124::__semantic_source__.file.24a41d468d42",
+          "sink": "55243124::aws_cloudformation_stack.sns-topic",
+          "nodes": [
+            {
+              "id": "55243124::__semantic_source__.file.24a41d468d42",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::data.template_file.cloudformation_sns_stack.template",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::data.template_file.cloudformation_sns_stack.rendered",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic.template_body",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            }
+          ]
+        },
+        {
+          "source": "55243124::var.display_name",
+          "sink": "55243124::aws_cloudformation_stack.sns-topic",
+          "nodes": [
+            {
+              "id": "55243124::var.display_name",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::data.template_file.cloudformation_sns_stack.vars.display_name",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::data.template_file.cloudformation_sns_stack.rendered",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic.template_body",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            }
+          ]
+        },
+        {
+          "source": "55243124::var.email_address",
+          "sink": "55243124::aws_cloudformation_stack.sns-topic",
+          "nodes": [
+            {
+              "id": "55243124::var.email_address",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::data.template_file.cloudformation_sns_stack.vars.email_address",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::data.template_file.cloudformation_sns_stack.rendered",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic.template_body",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            }
+          ]
+        },
+        {
+          "source": "55243124::var.protocol",
+          "sink": "55243124::aws_cloudformation_stack.sns-topic",
+          "nodes": [
+            {
+              "id": "55243124::var.protocol",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::data.template_file.cloudformation_sns_stack.vars.protocol",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::data.template_file.cloudformation_sns_stack.rendered",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic.template_body",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            }
+          ]
+        },
+        {
+          "source": "55243124::var.stack_name",
+          "sink": "55243124::aws_cloudformation_stack.sns-topic",
+          "nodes": [
+            {
+              "id": "55243124::var.stack_name",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic.name",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            }
+          ]
+        },
+        {
+          "source": "55243124::var.stack_name",
+          "sink": "55243124::aws_cloudformation_stack.sns-topic",
+          "nodes": [
+            {
+              "id": "55243124::var.stack_name",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic.tags",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            }
+          ]
+        },
+        {
+          "source": "55243124::var.additional_tags",
+          "sink": "55243124::aws_cloudformation_stack.sns-topic",
+          "nodes": [
+            {
+              "id": "55243124::var.additional_tags",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic.tags",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            },
+            {
+              "id": "55243124::aws_cloudformation_stack.sns-topic",
+              "source_file": "55243124_extract_07e84blb/55243124/main.tf",
+              "module_path": "55243124"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        }
+      ],
+      "source_node_count": 8,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "policy_artifact"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 2,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 8,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 8,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "module_output"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "depends_on"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        },
+        {
+          "kind": "log_artifact"
+        }
+      ],
+      "source_node_count": 8,
+      "sink_node_count": 1,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "5.2",
+      "sources": [
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 2,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1"
+  ]
+}

@@ -1,0 +1,354 @@
+{
+  "metadata": {
+    "node_count": 29,
+    "edge_count": 13
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/.terraform/modules/modules.json",
+    "Failed to parse /home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/preview.tf: Unexpected token Token('COMMA', ',') at line 10, column 20.\nExpected one of: \n\t* IF\n\t* ENDIF\n\t* IN\n\t* RBRACE\n\t* NAME\n\t* FOR_EACH\n\t* TRUE\n\t* ELSE\n\t* ENDFOR\n\t* FOR\n\t* NL_OR_COMMENT\n\t* FALSE\n\t* NULL\n",
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/.terraform/modules/modules.json",
+    "Failed to parse /home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_scope.tf: Unexpected token Token('NL_OR_COMMENT', '\\n') at line 90, column 9.\nExpected one of: \n\t* EQ\n"
+  ],
+  "nodes": [
+    {
+      "id": "36006506.tests::aws_instance.example",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "aws_instance.example"
+    },
+    {
+      "id": "36006506.tests::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "36006506.tests",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "36006506.tests::google_service_account.minecraft",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "minecraft"
+    },
+    {
+      "id": "36006506.tests::google_service_account.minecraft.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "__comments__"
+    },
+    {
+      "id": "36006506.tests::google_service_account.minecraft.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "value"
+    },
+    {
+      "id": "36006506.tests::google_service_account.minecraft.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "36006506.tests::google_service_account.minecraft.account_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "account_id"
+    },
+    {
+      "id": "36006506.tests::google_service_account.minecraft.display_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "display_name"
+    },
+    {
+      "id": "36006506.tests::google_service_account.minecraft.test",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "test"
+    },
+    {
+      "id": "36006506.tests::google_service_account.minecraft.x",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "x"
+    },
+    {
+      "id": "36006506.tests::local.project",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "local.project"
+    },
+    {
+      "id": "36006506.tests::local.region",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "local.region"
+    },
+    {
+      "id": "36006506.tests::provider.google",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "google"
+    },
+    {
+      "id": "36006506.tests::provider.google.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "value"
+    },
+    {
+      "id": "36006506.tests::provider.name",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_reindent.tf",
+      "detail": "name"
+    },
+    {
+      "id": "36006506.tests::provider.name.key1",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_reindent.tf",
+      "detail": "key1"
+    },
+    {
+      "id": "36006506.tests::provider.name.key1.key11",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_reindent.tf",
+      "detail": "key11"
+    },
+    {
+      "id": "36006506.tests::provider.name.key1.key11.key111",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_reindent.tf",
+      "detail": "key111"
+    },
+    {
+      "id": "36006506.tests::provider.name.key1.key11.key112",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_reindent.tf",
+      "detail": "key112"
+    },
+    {
+      "id": "36006506.tests::provider.name.key1.key12",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_reindent.tf",
+      "detail": "key12"
+    },
+    {
+      "id": "36006506.tests::provider.name.key1.key13",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_reindent.tf",
+      "detail": "key13"
+    },
+    {
+      "id": "36006506.tests::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "terraform"
+    },
+    {
+      "id": "36006506.tests::terraform.backend.gcs",
+      "kind": "backend_config",
+      "semantic_role": "control_plane",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "gcs"
+    },
+    {
+      "id": "36006506.tests::terraform.backend.gcs.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "value"
+    },
+    {
+      "id": "36006506.tests::terraform.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "value"
+    },
+    {
+      "id": "36006506.tests::var.member",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_reindent.tf",
+      "detail": "var.member"
+    },
+    {
+      "id": "36006506.tests::var.name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf",
+      "detail": "var.name"
+    },
+    {
+      "id": "36006506.tests::var.other",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "36006506.tests",
+      "source_file": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_reindent.tf",
+      "detail": "var.other"
+    },
+    {
+      "id": "36006506::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "36006506",
+      "source_file": null,
+      "detail": "root"
+    }
+  ],
+  "edges": [
+    {
+      "source": "36006506.tests::aws_instance.example",
+      "target": "36006506.tests::google_service_account.minecraft.x",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36006506.tests::google_service_account.minecraft.__comments__",
+      "target": "36006506.tests::google_service_account.minecraft",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36006506.tests::google_service_account.minecraft.__comments__.value",
+      "target": "36006506.tests::google_service_account.minecraft",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36006506.tests::google_service_account.minecraft.__is_block__",
+      "target": "36006506.tests::google_service_account.minecraft",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36006506.tests::google_service_account.minecraft.account_id",
+      "target": "36006506.tests::google_service_account.minecraft",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36006506.tests::google_service_account.minecraft.display_name",
+      "target": "36006506.tests::google_service_account.minecraft",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36006506.tests::google_service_account.minecraft.test",
+      "target": "36006506.tests::google_service_account.minecraft",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36006506.tests::google_service_account.minecraft.x",
+      "target": "36006506.tests::google_service_account.minecraft",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "36006506.tests::local.project",
+      "target": "36006506.tests::provider.google",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36006506.tests::local.region",
+      "target": "36006506.tests::provider.google",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36006506.tests::var.member",
+      "target": "36006506.tests::provider.name.key1.key13",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36006506.tests::var.name",
+      "target": "36006506.tests::google_service_account.minecraft.test",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "36006506.tests::var.other",
+      "target": "36006506.tests::provider.name.key1.key13",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "36006506": {
+      "directory": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/preview.tf"
+      ],
+      "variables": [],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": [
+        "Failed to parse /home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/preview.tf: Unexpected token Token('COMMA', ',') at line 10, column 20.\nExpected one of: \n\t* IF\n\t* ENDIF\n\t* IN\n\t* RBRACE\n\t* NAME\n\t* FOR_EACH\n\t* TRUE\n\t* ELSE\n\t* ENDFOR\n\t* FOR\n\t* NL_OR_COMMENT\n\t* FALSE\n\t* NULL\n"
+      ]
+    },
+    "36006506.tests": {
+      "directory": "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_reindent.tf",
+        "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_scope.tf",
+        "/home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_symbol.tf"
+      ],
+      "variables": [],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": [
+        "Failed to parse /home/moazen/IaC/TerraDS/36006506_extract_ly470ryv/36006506/tests/syntax_test_scope.tf: Unexpected token Token('NL_OR_COMMENT', '\\n') at line 90, column 9.\nExpected one of: \n\t* EQ\n"
+      ]
+    }
+  }
+}

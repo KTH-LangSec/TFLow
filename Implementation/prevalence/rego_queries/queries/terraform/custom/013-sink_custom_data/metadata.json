@@ -1,0 +1,8 @@
+{
+  "id": "013",
+  "queryName": "Azure custom_data (bootstrapping sink)",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects custom_data in Azure virtual machines. Custom data scripts execute at provisioning time and can be compromised.",
+  "platform": "Terraform"
+}

@@ -1,0 +1,1579 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-22T11:37:02.212325+00:00",
+    "node_count": 264,
+    "edge_count": 262
+  },
+  "config_path": "/home/moazen/IaC/dfanalysis/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 43,
+      "sink_node_count": 27,
+      "reachable": true,
+      "path_count": 54,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 50,
+          "file_input": 4
+        },
+        "sink": {
+          "resource": 54
+        }
+      },
+      "paths": [
+        {
+          "source": "60642382.r53-alias::var.route53_zone_id",
+          "sink": "60642382.r53-alias::aws_route53_record.cdn-alias",
+          "nodes": [
+            {
+              "id": "60642382.r53-alias::var.route53_zone_id",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+              "module_path": "60642382.r53-alias"
+            },
+            {
+              "id": "60642382.r53-alias::aws_route53_record.cdn-alias.zone_id",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+              "module_path": "60642382.r53-alias"
+            },
+            {
+              "id": "60642382.r53-alias::aws_route53_record.cdn-alias",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+              "module_path": "60642382.r53-alias"
+            }
+          ]
+        },
+        {
+          "source": "60642382.r53-alias::var.domain",
+          "sink": "60642382.r53-alias::aws_route53_record.cdn-alias",
+          "nodes": [
+            {
+              "id": "60642382.r53-alias::var.domain",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+              "module_path": "60642382.r53-alias"
+            },
+            {
+              "id": "60642382.r53-alias::aws_route53_record.cdn-alias.name",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+              "module_path": "60642382.r53-alias"
+            },
+            {
+              "id": "60642382.r53-alias::aws_route53_record.cdn-alias",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+              "module_path": "60642382.r53-alias"
+            }
+          ]
+        },
+        {
+          "source": "60642382.r53-alias::var.target",
+          "sink": "60642382.r53-alias::aws_route53_record.cdn-alias",
+          "nodes": [
+            {
+              "id": "60642382.r53-alias::var.target",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+              "module_path": "60642382.r53-alias"
+            },
+            {
+              "id": "60642382.r53-alias::aws_route53_record.cdn-alias.alias.name",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+              "module_path": "60642382.r53-alias"
+            },
+            {
+              "id": "60642382.r53-alias::aws_route53_record.cdn-alias",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+              "module_path": "60642382.r53-alias"
+            }
+          ]
+        },
+        {
+          "source": "60642382.r53-alias::var.cdn_hosted_zone_id",
+          "sink": "60642382.r53-alias::aws_route53_record.cdn-alias",
+          "nodes": [
+            {
+              "id": "60642382.r53-alias::var.cdn_hosted_zone_id",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+              "module_path": "60642382.r53-alias"
+            },
+            {
+              "id": "60642382.r53-alias::aws_route53_record.cdn-alias.alias.zone_id",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+              "module_path": "60642382.r53-alias"
+            },
+            {
+              "id": "60642382.r53-alias::aws_route53_record.cdn-alias",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+              "module_path": "60642382.r53-alias"
+            }
+          ]
+        },
+        {
+          "source": "60642382.r53-cname::var.route53_zone_id",
+          "sink": "60642382.r53-cname::aws_route53_record.cdn-cname",
+          "nodes": [
+            {
+              "id": "60642382.r53-cname::var.route53_zone_id",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+              "module_path": "60642382.r53-cname"
+            },
+            {
+              "id": "60642382.r53-cname::aws_route53_record.cdn-cname.zone_id",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+              "module_path": "60642382.r53-cname"
+            },
+            {
+              "id": "60642382.r53-cname::aws_route53_record.cdn-cname",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+              "module_path": "60642382.r53-cname"
+            }
+          ]
+        },
+        {
+          "source": "60642382.r53-cname::var.domain",
+          "sink": "60642382.r53-cname::aws_route53_record.cdn-cname",
+          "nodes": [
+            {
+              "id": "60642382.r53-cname::var.domain",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+              "module_path": "60642382.r53-cname"
+            },
+            {
+              "id": "60642382.r53-cname::aws_route53_record.cdn-cname.name",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+              "module_path": "60642382.r53-cname"
+            },
+            {
+              "id": "60642382.r53-cname::aws_route53_record.cdn-cname",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+              "module_path": "60642382.r53-cname"
+            }
+          ]
+        },
+        {
+          "source": "60642382.r53-cname::var.target",
+          "sink": "60642382.r53-cname::aws_route53_record.cdn-cname",
+          "nodes": [
+            {
+              "id": "60642382.r53-cname::var.target",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+              "module_path": "60642382.r53-cname"
+            },
+            {
+              "id": "60642382.r53-cname::aws_route53_record.cdn-cname.records",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+              "module_path": "60642382.r53-cname"
+            },
+            {
+              "id": "60642382.r53-cname::aws_route53_record.cdn-cname",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+              "module_path": "60642382.r53-cname"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::__semantic_source__.file.7c429be0cb55",
+          "sink": "60642382.site-main::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-main::__semantic_source__.file.7c429be0cb55",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::data.template_file.bucket_policy.template",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::data.template_file.bucket_policy.rendered",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.bucket_name",
+          "sink": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.bucket_name",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy.site_deployer_policy.name",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.bucket_name",
+          "sink": "60642382.site-main::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.bucket_name",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket.bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.bucket_name",
+          "sink": "60642382.site-main::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.bucket_name",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::data.template_file.bucket_policy.vars.bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::data.template_file.bucket_policy.rendered",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.bucket_name",
+          "sink": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.bucket_name",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.name",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.bucket_name",
+          "sink": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.bucket_name",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::data.template_file.deployer_role_policy_file.vars.bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::data.template_file.deployer_role_policy_file.rendered",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy.site_deployer_policy.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.duplicate-content-penalty-secret",
+          "sink": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.duplicate-content-penalty-secret",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_header.value",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.duplicate-content-penalty-secret",
+          "sink": "60642382.site-main::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.duplicate-content-penalty-secret",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::data.template_file.bucket_policy.vars.secret",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::data.template_file.bucket_policy.rendered",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::__semantic_source__.file.fff86bd4b3e2",
+          "sink": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+          "nodes": [
+            {
+              "id": "60642382.site-main::__semantic_source__.file.fff86bd4b3e2",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::data.template_file.deployer_role_policy_file.template",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::data.template_file.deployer_role_policy_file.rendered",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy.site_deployer_policy.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.force_destroy",
+          "sink": "60642382.site-main::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.force_destroy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket.force_destroy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.routing_rules",
+          "sink": "60642382.site-main::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.routing_rules",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket.website.routing_rules",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.log_bucket",
+          "sink": "60642382.site-main::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.log_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket.__comments__.value",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.log_bucket_prefix",
+          "sink": "60642382.site-main::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.log_bucket_prefix",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket.__comments__.value",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.deployer",
+          "sink": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.deployer",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.count",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.deployer",
+          "sink": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.deployer",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.users",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.deployer",
+          "sink": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.deployer",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy.site_deployer_policy.count",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.ipv6",
+          "sink": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.ipv6",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.is_ipv6_enabled",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.price_class",
+          "sink": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.price_class",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.price_class",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.default-root-object",
+          "sink": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.default-root-object",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_root_object",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.not-found-response-code",
+          "sink": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.not-found-response-code",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response.response_code",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.not-found-response-path",
+          "sink": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.not-found-response-path",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response.response_page_path",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.forward-query-string",
+          "sink": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.forward-query-string",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.query_string",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.trusted_signers",
+          "sink": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.trusted_signers",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.trusted_signers",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.acm-certificate-arn",
+          "sink": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.acm-certificate-arn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.viewer_certificate.acm_certificate_arn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.minimum_client_tls_protocol_version",
+          "sink": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.minimum_client_tls_protocol_version",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.viewer_certificate.minimum_protocol_version",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::var.domain",
+          "sink": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-main::var.domain",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.aliases",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::__semantic_source__.file.5fceb5e0a131",
+          "sink": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::__semantic_source__.file.5fceb5e0a131",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::data.template_file.bucket_policy.template",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::data.template_file.bucket_policy.rendered",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.domain",
+          "sink": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.domain",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.aliases",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.domain",
+          "sink": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.domain",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.name",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.domain",
+          "sink": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.domain",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::data.template_file.deployer_role_policy_file.vars.bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::data.template_file.deployer_role_policy_file.rendered",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.domain",
+          "sink": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.domain",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.name",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.domain",
+          "sink": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.domain",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::data.template_file.bucket_policy.vars.bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::data.template_file.bucket_policy.rendered",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.domain",
+          "sink": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.domain",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.duplicate-content-penalty-secret",
+          "sink": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.duplicate-content-penalty-secret",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::data.template_file.bucket_policy.vars.secret",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::data.template_file.bucket_policy.rendered",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.duplicate-content-penalty-secret",
+          "sink": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.duplicate-content-penalty-secret",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_header.value",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::__semantic_source__.file.fff86bd4b3e2",
+          "sink": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::__semantic_source__.file.fff86bd4b3e2",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::data.template_file.deployer_role_policy_file.template",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::data.template_file.deployer_role_policy_file.rendered",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.target",
+          "sink": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.target",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.website.redirect_all_requests_to",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.log_bucket",
+          "sink": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.log_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.__comments__.value",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.log_bucket_prefix",
+          "sink": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.log_bucket_prefix",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.__comments__.value",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.deployer",
+          "sink": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.deployer",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.count",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.deployer",
+          "sink": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.deployer",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.count",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.deployer",
+          "sink": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.deployer",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.users",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.ipv6",
+          "sink": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.ipv6",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.is_ipv6_enabled",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.price_class",
+          "sink": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.price_class",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.price_class",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.default_root_object",
+          "sink": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.default_root_object",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_root_object",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.acm-certificate-arn",
+          "sink": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.acm-certificate-arn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.viewer_certificate.acm_certificate_arn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::var.minimum_client_tls_protocol_version",
+          "sink": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::var.minimum_client_tls_protocol_version",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.viewer_certificate.minimum_protocol_version",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        }
+      ],
+      "source_node_count": 47,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "policy_artifact"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 4,
+      "sink_node_count": 27,
+      "reachable": true,
+      "path_count": 4,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "policy_artifact": 4
+        },
+        "sink": {
+          "resource": 4
+        }
+      },
+      "paths": [
+        {
+          "source": "60642382.site-main::aws_s3_bucket.website_bucket.policy",
+          "sink": "60642382.site-main::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-main::aws_iam_policy.site_deployer_policy.policy",
+          "sink": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+          "nodes": [
+            {
+              "id": "60642382.site-main::aws_iam_policy.site_deployer_policy.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            },
+            {
+              "id": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+              "module_path": "60642382.site-main"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::aws_s3_bucket.website_bucket.policy",
+          "sink": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        },
+        {
+          "source": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.policy",
+          "sink": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+          "nodes": [
+            {
+              "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            },
+            {
+              "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+              "source_file": "60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+              "module_path": "60642382.site-redirect"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 47,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 47,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "module_output"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "depends_on"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        },
+        {
+          "kind": "log_artifact"
+        }
+      ],
+      "source_node_count": 47,
+      "sink_node_count": 8,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "5.2",
+      "sources": [
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 27,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "2.3"
+  ]
+}

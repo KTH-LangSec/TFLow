@@ -1,0 +1,8 @@
+{
+  "id": "004",
+  "queryName": "Terraform remote-exec provisioner is used (sink candidate)",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects remote-exec provisioner usage. remote-exec runs commands on provisioned hosts and is an injection sink when command strings are built from variables/outputs.",
+  "platform": "Terraform"
+}

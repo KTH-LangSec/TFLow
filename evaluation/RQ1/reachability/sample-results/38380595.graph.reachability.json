@@ -1,0 +1,894 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-22T15:23:16.444864+00:00",
+    "node_count": 60,
+    "edge_count": 55
+  },
+  "config_path": "/home/moazen/IaC/dfanalysis/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 17,
+      "sink_node_count": 7,
+      "reachable": true,
+      "path_count": 21,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 21
+        },
+        "sink": {
+          "resource": 21
+        }
+      },
+      "paths": [
+        {
+          "source": "38380595::var.availability_zones",
+          "sink": "38380595::aws_autoscaling_group.ecs-cluster",
+          "nodes": [
+            {
+              "id": "38380595::var.availability_zones",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.availability_zones",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.subnet_ids",
+          "sink": "38380595::aws_autoscaling_group.ecs-cluster",
+          "nodes": [
+            {
+              "id": "38380595::var.subnet_ids",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.vpc_zone_identifier",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.cluster_name",
+          "sink": "38380595::aws_launch_configuration.ecs.name",
+          "nodes": [
+            {
+              "id": "38380595::var.cluster_name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs.name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.cluster_name",
+          "sink": "38380595::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "38380595::var.cluster_name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs.name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.cluster_name",
+          "sink": "38380595::aws_autoscaling_group.ecs-cluster",
+          "nodes": [
+            {
+              "id": "38380595::var.cluster_name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs.name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.launch_configuration",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.cluster_name",
+          "sink": "38380595::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "38380595::var.cluster_name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs.user_data",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.cluster_name",
+          "sink": "38380595::aws_autoscaling_group.ecs-cluster",
+          "nodes": [
+            {
+              "id": "38380595::var.cluster_name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.cluster_name",
+          "sink": "38380595::aws_autoscaling_group.ecs-cluster",
+          "nodes": [
+            {
+              "id": "38380595::var.cluster_name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.tag.value",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.min_size",
+          "sink": "38380595::aws_autoscaling_group.ecs-cluster",
+          "nodes": [
+            {
+              "id": "38380595::var.min_size",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.min_size",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.max_size",
+          "sink": "38380595::aws_autoscaling_group.ecs-cluster",
+          "nodes": [
+            {
+              "id": "38380595::var.max_size",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.max_size",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.desired_capacity",
+          "sink": "38380595::aws_autoscaling_group.ecs-cluster",
+          "nodes": [
+            {
+              "id": "38380595::var.desired_capacity",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.desired_capacity",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.health_check_grace_period",
+          "sink": "38380595::aws_autoscaling_group.ecs-cluster",
+          "nodes": [
+            {
+              "id": "38380595::var.health_check_grace_period",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.health_check_grace_period",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.environment_name",
+          "sink": "38380595::aws_autoscaling_group.ecs-cluster",
+          "nodes": [
+            {
+              "id": "38380595::var.environment_name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.tag.value",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.ami",
+          "sink": "38380595::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "38380595::var.ami",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs.image_id",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.instance_type",
+          "sink": "38380595::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "38380595::var.instance_type",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs.instance_type",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.iam_instance_profile",
+          "sink": "38380595::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "38380595::var.iam_instance_profile",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs.iam_instance_profile",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.key_name",
+          "sink": "38380595::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "38380595::var.key_name",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs.key_name",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.security_group_ids",
+          "sink": "38380595::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "38380595::var.security_group_ids",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs.security_groups",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.registry_url",
+          "sink": "38380595::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "38380595::var.registry_url",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs.user_data",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.registry_email",
+          "sink": "38380595::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "38380595::var.registry_email",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs.user_data",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.registry_auth",
+          "sink": "38380595::aws_launch_configuration.ecs",
+          "nodes": [
+            {
+              "id": "38380595::var.registry_auth",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs.user_data",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs",
+              "source_file": "38380595_extract_m_cyagob/38380595/launch-configuration.tf",
+              "module_path": "38380595"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        }
+      ],
+      "source_node_count": 17,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "policy_artifact"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 7,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 17,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 17,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "module_output"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "depends_on"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        },
+        {
+          "kind": "log_artifact"
+        }
+      ],
+      "source_node_count": 17,
+      "sink_node_count": 13,
+      "reachable": true,
+      "path_count": 8,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 8
+        },
+        "sink": {
+          "output": 8
+        }
+      },
+      "paths": [
+        {
+          "source": "38380595::var.availability_zones",
+          "sink": "38380595::output.autoscaling.availability_zones",
+          "nodes": [
+            {
+              "id": "38380595::var.availability_zones",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.availability_zones",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::output.autoscaling.availability_zones",
+              "source_file": "38380595_extract_m_cyagob/38380595/outputs.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.subnet_ids",
+          "sink": "38380595::output.autoscaling.vpc_zone_identifier",
+          "nodes": [
+            {
+              "id": "38380595::var.subnet_ids",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.vpc_zone_identifier",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::output.autoscaling.vpc_zone_identifier",
+              "source_file": "38380595_extract_m_cyagob/38380595/outputs.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.cluster_name",
+          "sink": "38380595::output.autoscaling.launch_configuration",
+          "nodes": [
+            {
+              "id": "38380595::var.cluster_name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_launch_configuration.ecs.name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.launch_configuration",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::output.autoscaling.launch_configuration",
+              "source_file": "38380595_extract_m_cyagob/38380595/outputs.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.cluster_name",
+          "sink": "38380595::output.autoscaling.name",
+          "nodes": [
+            {
+              "id": "38380595::var.cluster_name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.name",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::output.autoscaling.name",
+              "source_file": "38380595_extract_m_cyagob/38380595/outputs.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.min_size",
+          "sink": "38380595::output.autoscaling.min_size",
+          "nodes": [
+            {
+              "id": "38380595::var.min_size",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.min_size",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::output.autoscaling.min_size",
+              "source_file": "38380595_extract_m_cyagob/38380595/outputs.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.max_size",
+          "sink": "38380595::output.autoscaling.max_size",
+          "nodes": [
+            {
+              "id": "38380595::var.max_size",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.max_size",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::output.autoscaling.max_size",
+              "source_file": "38380595_extract_m_cyagob/38380595/outputs.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.desired_capacity",
+          "sink": "38380595::output.autoscaling.desired_capacity",
+          "nodes": [
+            {
+              "id": "38380595::var.desired_capacity",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.desired_capacity",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::output.autoscaling.desired_capacity",
+              "source_file": "38380595_extract_m_cyagob/38380595/outputs.tf",
+              "module_path": "38380595"
+            }
+          ]
+        },
+        {
+          "source": "38380595::var.health_check_grace_period",
+          "sink": "38380595::output.autoscaling.health_check_grace_period",
+          "nodes": [
+            {
+              "id": "38380595::var.health_check_grace_period",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::aws_autoscaling_group.ecs-cluster.health_check_grace_period",
+              "source_file": "38380595_extract_m_cyagob/38380595/ecs-autoscaling.tf",
+              "module_path": "38380595"
+            },
+            {
+              "id": "38380595::output.autoscaling.health_check_grace_period",
+              "source_file": "38380595_extract_m_cyagob/38380595/outputs.tf",
+              "module_path": "38380595"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "sources": [
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 7,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "4.1"
+  ]
+}

@@ -1,0 +1,822 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-22T17:07:02.171384+00:00",
+    "node_count": 116,
+    "edge_count": 105
+  },
+  "config_path": "/home/moazen/IaC/dfanalysis/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 12,
+      "sink_node_count": 14,
+      "reachable": true,
+      "path_count": 25,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "file_input": 1,
+          "variable": 24
+        },
+        "sink": {
+          "resource": 25
+        }
+      },
+      "paths": [
+        {
+          "source": "45051404::__semantic_source__.file.a13703df2b68",
+          "sink": "45051404::template_file.user_data",
+          "nodes": [
+            {
+              "id": "45051404::__semantic_source__.file.a13703df2b68",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data.template",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_name",
+          "sink": "45051404::aws_iam_role_policy.lifecycle_role_policy",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_name",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_iam_role_policy.lifecycle_role_policy.name",
+              "source_file": "45051404_extract_lt83svqp/45051404/iam.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_iam_role_policy.lifecycle_role_policy",
+              "source_file": "45051404_extract_lt83svqp/45051404/iam.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_name",
+          "sink": "45051404::template_file.user_data",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_name",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data.vars.cluster_name",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_name",
+          "sink": "45051404::aws_iam_role.lifecycle_role",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_name",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_iam_role.lifecycle_role.name",
+              "source_file": "45051404_extract_lt83svqp/45051404/iam.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_iam_role.lifecycle_role",
+              "source_file": "45051404_extract_lt83svqp/45051404/iam.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_instance_labels",
+          "sink": "45051404::template_file.user_data",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_instance_labels",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data.vars.cluster_instance_labels",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.environment_id",
+          "sink": "45051404::template_file.user_data",
+          "nodes": [
+            {
+              "id": "45051404::var.environment_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data.vars.environment_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.environment_access_key",
+          "sink": "45051404::template_file.user_data",
+          "nodes": [
+            {
+              "id": "45051404::var.environment_access_key",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data.vars.environment_access_key",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.environment_secret_key",
+          "sink": "45051404::template_file.user_data",
+          "nodes": [
+            {
+              "id": "45051404::var.environment_secret_key",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data.vars.environment_secret_key",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.server_hostname",
+          "sink": "45051404::template_file.user_data",
+          "nodes": [
+            {
+              "id": "45051404::var.server_hostname",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data.vars.server_hostname",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.docker_daemon_options",
+          "sink": "45051404::template_file.user_data",
+          "nodes": [
+            {
+              "id": "45051404::var.docker_daemon_options",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data.vars.docker_daemon_options",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::template_file.user_data",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_autoscaling_group_name",
+          "sink": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_autoscaling_group_name",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.autoscaling_group_name",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.lifecycle_hooks_sqs_queue_arn",
+          "sink": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+          "nodes": [
+            {
+              "id": "45051404::var.lifecycle_hooks_sqs_queue_arn",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.notification_target_arn",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.lifecycle_hooks_sqs_queue_arn",
+          "sink": "45051404::aws_iam_role_policy.lifecycle_role_policy",
+          "nodes": [
+            {
+              "id": "45051404::var.lifecycle_hooks_sqs_queue_arn",
+              "source_file": "45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_iam_role_policy.lifecycle_role_policy.policy",
+              "source_file": "45051404_extract_lt83svqp/45051404/iam.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_iam_role_policy.lifecycle_role_policy",
+              "source_file": "45051404_extract_lt83svqp/45051404/iam.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.server_security_group_id",
+          "sink": "45051404::aws_security_group_rule.ssh_ingress",
+          "nodes": [
+            {
+              "id": "45051404::var.server_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/main.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ssh_ingress.source_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ssh_ingress",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_instance_security_group_id",
+          "sink": "45051404::aws_security_group_rule.ipsec_ingress_2",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_instance_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/main.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_ingress_2.source_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_ingress_2",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_instance_security_group_id",
+          "sink": "45051404::aws_security_group_rule.ipsec_egress_2",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_instance_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/main.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_egress_2.security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_egress_2",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_instance_security_group_id",
+          "sink": "45051404::aws_security_group_rule.ipsec_ingress_1",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_instance_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/main.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_ingress_1.security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_ingress_1",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_instance_security_group_id",
+          "sink": "45051404::aws_security_group_rule.http_egress",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_instance_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/main.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.http_egress.security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.http_egress",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_instance_security_group_id",
+          "sink": "45051404::aws_security_group_rule.ipsec_egress_1",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_instance_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/main.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_egress_1.security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_egress_1",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_instance_security_group_id",
+          "sink": "45051404::aws_security_group_rule.ipsec_ingress_2",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_instance_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/main.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_ingress_2.security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_ingress_2",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_instance_security_group_id",
+          "sink": "45051404::aws_security_group_rule.ipsec_egress_1",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_instance_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/main.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_egress_1.source_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_egress_1",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_instance_security_group_id",
+          "sink": "45051404::aws_security_group_rule.ssh_ingress",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_instance_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/main.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ssh_ingress.security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ssh_ingress",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_instance_security_group_id",
+          "sink": "45051404::aws_security_group_rule.ipsec_egress_2",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_instance_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/main.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_egress_2.source_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_egress_2",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_instance_security_group_id",
+          "sink": "45051404::aws_security_group_rule.https_egress",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_instance_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/main.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.https_egress.security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.https_egress",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            }
+          ]
+        },
+        {
+          "source": "45051404::var.cluster_instance_security_group_id",
+          "sink": "45051404::aws_security_group_rule.ipsec_ingress_1",
+          "nodes": [
+            {
+              "id": "45051404::var.cluster_instance_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/main.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_ingress_1.source_security_group_id",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_security_group_rule.ipsec_ingress_1",
+              "source_file": "45051404_extract_lt83svqp/45051404/security-groups.tf",
+              "module_path": "45051404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        }
+      ],
+      "source_node_count": 12,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "policy_artifact"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 1,
+      "sink_node_count": 14,
+      "reachable": true,
+      "path_count": 1,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "policy_artifact": 1
+        },
+        "sink": {
+          "resource": 1
+        }
+      },
+      "paths": [
+        {
+          "source": "45051404::aws_iam_role_policy.lifecycle_role_policy.policy",
+          "sink": "45051404::aws_iam_role_policy.lifecycle_role_policy",
+          "nodes": [
+            {
+              "id": "45051404::aws_iam_role_policy.lifecycle_role_policy.policy",
+              "source_file": "45051404_extract_lt83svqp/45051404/iam.tf",
+              "module_path": "45051404"
+            },
+            {
+              "id": "45051404::aws_iam_role_policy.lifecycle_role_policy",
+              "source_file": "45051404_extract_lt83svqp/45051404/iam.tf",
+              "module_path": "45051404"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 12,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 12,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "module_output"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "depends_on"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        },
+        {
+          "kind": "log_artifact"
+        }
+      ],
+      "source_node_count": 12,
+      "sink_node_count": 1,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "5.2",
+      "sources": [
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 14,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "2.3"
+  ]
+}

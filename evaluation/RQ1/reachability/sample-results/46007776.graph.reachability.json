@@ -1,0 +1,1692 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-22T14:27:31.279906+00:00",
+    "node_count": 191,
+    "edge_count": 204
+  },
+  "config_path": "/home/moazen/IaC/dfanalysis/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 37,
+      "sink_node_count": 15,
+      "reachable": true,
+      "path_count": 66,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 66
+        },
+        "sink": {
+          "resource": 66
+        }
+      },
+      "paths": [
+        {
+          "source": "46007776::var.environment",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.environment",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.tags",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.environment",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+          "nodes": [
+            {
+              "id": "46007776::var.environment",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.alarm_name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.environment",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+          "nodes": [
+            {
+              "id": "46007776::var.environment",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.alarm_name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.environment",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+          "nodes": [
+            {
+              "id": "46007776::var.environment",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.alarm_name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.environment",
+          "sink": "46007776::aws_iam_role.enhanced_monitoring",
+          "nodes": [
+            {
+              "id": "46007776::var.environment",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_iam_role.enhanced_monitoring.name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_iam_role.enhanced_monitoring",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.environment",
+          "sink": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring",
+          "nodes": [
+            {
+              "id": "46007776::var.environment",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_iam_role.enhanced_monitoring.name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring.role",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.environment",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+          "nodes": [
+            {
+              "id": "46007776::var.environment",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.alarm_name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.environment",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+          "nodes": [
+            {
+              "id": "46007776::var.environment",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.alarm_name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.environment",
+          "sink": "46007776::aws_security_group.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.environment",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_security_group.postgresql.tags",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_security_group.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.vpc_id",
+          "sink": "46007776::aws_security_group.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.vpc_id",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_security_group.postgresql.vpc_id",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_security_group.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.project",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.project",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.tags",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.project",
+          "sink": "46007776::aws_security_group.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.project",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_security_group.postgresql.tags",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_security_group.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.tags",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.tags",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.tags",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.tags",
+          "sink": "46007776::aws_security_group.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.tags",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_security_group.postgresql.tags",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_security_group.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.allocated_storage",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.allocated_storage",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.allocated_storage",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.engine_version",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.engine_version",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.engine_version",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.database_identifier",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+          "nodes": [
+            {
+              "id": "46007776::var.database_identifier",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.alarm_name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.database_identifier",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+          "nodes": [
+            {
+              "id": "46007776::var.database_identifier",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.alarm_name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.database_identifier",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+          "nodes": [
+            {
+              "id": "46007776::var.database_identifier",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.alarm_name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.database_identifier",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+          "nodes": [
+            {
+              "id": "46007776::var.database_identifier",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.alarm_name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.database_identifier",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+          "nodes": [
+            {
+              "id": "46007776::var.database_identifier",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.alarm_name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.database_identifier",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.database_identifier",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.identifier",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.snapshot_identifier",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.snapshot_identifier",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.snapshot_identifier",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.instance_type",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.instance_type",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.instance_class",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.instance_type",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+          "nodes": [
+            {
+              "id": "46007776::var.instance_type",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.count",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.storage_type",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.storage_type",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.storage_type",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.iops",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.iops",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.iops",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.database_name",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.database_name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.database_password",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.database_password",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.password",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.database_username",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.database_username",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.username",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.backup_retention_period",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.backup_retention_period",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.backup_retention_period",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.backup_window",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.backup_window",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.backup_window",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.maintenance_window",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.maintenance_window",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.maintenance_window",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.auto_minor_version_upgrade",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.auto_minor_version_upgrade",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.auto_minor_version_upgrade",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.final_snapshot_identifier",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.final_snapshot_identifier",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.final_snapshot_identifier",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.skip_final_snapshot",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.skip_final_snapshot",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.skip_final_snapshot",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.copy_tags_to_snapshot",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.copy_tags_to_snapshot",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.copy_tags_to_snapshot",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.multi_availability_zone",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.multi_availability_zone",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.multi_az",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.database_port",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.database_port",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.port",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.subnet_group",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.subnet_group",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.db_subnet_group_name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.parameter_group",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.parameter_group",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.parameter_group_name",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.storage_encrypted",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.storage_encrypted",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.storage_encrypted",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.monitoring_interval",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.monitoring_interval",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.monitoring_role_arn",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.monitoring_interval",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.monitoring_interval",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.monitoring_interval",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.deletion_protection",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.deletion_protection",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.deletion_protection",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.cloudwatch_logs_exports",
+          "sink": "46007776::aws_db_instance.postgresql",
+          "nodes": [
+            {
+              "id": "46007776::var.cloudwatch_logs_exports",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.enabled_cloudwatch_logs_exports",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.alarm_cpu_threshold",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+          "nodes": [
+            {
+              "id": "46007776::var.alarm_cpu_threshold",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.threshold",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.alarm_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+          "nodes": [
+            {
+              "id": "46007776::var.alarm_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.alarm_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.alarm_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+          "nodes": [
+            {
+              "id": "46007776::var.alarm_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.alarm_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.alarm_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+          "nodes": [
+            {
+              "id": "46007776::var.alarm_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.alarm_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.alarm_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+          "nodes": [
+            {
+              "id": "46007776::var.alarm_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.alarm_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.alarm_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+          "nodes": [
+            {
+              "id": "46007776::var.alarm_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.alarm_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.ok_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+          "nodes": [
+            {
+              "id": "46007776::var.ok_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.ok_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.ok_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+          "nodes": [
+            {
+              "id": "46007776::var.ok_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.ok_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.ok_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+          "nodes": [
+            {
+              "id": "46007776::var.ok_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.ok_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.ok_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+          "nodes": [
+            {
+              "id": "46007776::var.ok_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.ok_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.ok_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+          "nodes": [
+            {
+              "id": "46007776::var.ok_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.ok_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.insufficient_data_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+          "nodes": [
+            {
+              "id": "46007776::var.insufficient_data_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.insufficient_data_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.insufficient_data_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+          "nodes": [
+            {
+              "id": "46007776::var.insufficient_data_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.insufficient_data_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.insufficient_data_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+          "nodes": [
+            {
+              "id": "46007776::var.insufficient_data_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.insufficient_data_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.insufficient_data_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+          "nodes": [
+            {
+              "id": "46007776::var.insufficient_data_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.insufficient_data_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.insufficient_data_actions",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+          "nodes": [
+            {
+              "id": "46007776::var.insufficient_data_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.insufficient_data_actions",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.alarm_disk_queue_threshold",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+          "nodes": [
+            {
+              "id": "46007776::var.alarm_disk_queue_threshold",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.threshold",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.alarm_free_disk_threshold",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+          "nodes": [
+            {
+              "id": "46007776::var.alarm_free_disk_threshold",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.threshold",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.alarm_free_memory_threshold",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+          "nodes": [
+            {
+              "id": "46007776::var.alarm_free_memory_threshold",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.threshold",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        },
+        {
+          "source": "46007776::var.alarm_cpu_credit_balance_threshold",
+          "sink": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+          "nodes": [
+            {
+              "id": "46007776::var.alarm_cpu_credit_balance_threshold",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.threshold",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        }
+      ],
+      "source_node_count": 39,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "policy_artifact"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 15,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 39,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 39,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "module_output"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "depends_on"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        },
+        {
+          "kind": "log_artifact"
+        }
+      ],
+      "source_node_count": 39,
+      "sink_node_count": 6,
+      "reachable": true,
+      "path_count": 1,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 1
+        },
+        "sink": {
+          "output": 1
+        }
+      },
+      "paths": [
+        {
+          "source": "46007776::var.database_port",
+          "sink": "46007776::output.port",
+          "nodes": [
+            {
+              "id": "46007776::var.database_port",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::aws_db_instance.postgresql.port",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/main.tf",
+              "module_path": "46007776"
+            },
+            {
+              "id": "46007776::output.port",
+              "source_file": "46007776_extract_j4hxbr_n/46007776/outputs.tf",
+              "module_path": "46007776"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "sources": [
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 15,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "4.1"
+  ]
+}

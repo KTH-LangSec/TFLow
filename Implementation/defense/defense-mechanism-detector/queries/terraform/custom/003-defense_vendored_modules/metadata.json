@@ -1,0 +1,8 @@
+{
+  "id": "D003",
+  "queryName": "Vendored modules",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects `module` blocks whose `source` points to a local path (./..., ../..., '.', or '..'), i.e. modules vendored inside the repository instead of fetched from a remote registry.",
+  "platform": "Terraform"
+}

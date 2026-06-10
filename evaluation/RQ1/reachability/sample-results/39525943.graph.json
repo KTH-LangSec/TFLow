@@ -1,0 +1,3383 @@
+{
+  "metadata": {
+    "node_count": 247,
+    "edge_count": 213
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "39525943.aws-asg-chef::asg_user_data.tpl",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "asg_user_data.tpl"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "example"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.availability_zones",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "availability_zones"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.default_cooldown",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "default_cooldown"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.desired_capability",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "desired_capability"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.force_delete",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "force_delete"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.health_check_grace_period",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "health_check_grace_period"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.health_check_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "health_check_type"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.launch_configuration",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "launch_configuration"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.max_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "max_size"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.min_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "min_size"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.tag",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "tag"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.tag.key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "key"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.tag.propagate_at_launch",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "propagate_at_launch"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.tag.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_autoscaling_group.example.vpc_zone_identifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "vpc_zone_identifier"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_launch_configuration.example",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "example"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_launch_configuration.example.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_launch_configuration.example.iam_instance_profile",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "iam_instance_profile"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_launch_configuration.example.image_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "image_id"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_launch_configuration.example.instance_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "instance_type"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_launch_configuration.example.key_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "key_name"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_launch_configuration.example.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_launch_configuration.example.root_block_device",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "root_block_device"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_launch_configuration.example.root_block_device.volume_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "volume_size"
+    },
+    {
+      "id": "39525943.aws-asg-chef::aws_launch_configuration.example.user_data",
+      "kind": "user_data",
+      "semantic_role": "sink",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "user_data"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "amazon_windows_2012R2"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.filter",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "filter"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.filter.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.filter.values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "values"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.image_id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "data.aws_ami.amazon_windows_2012R2.image_id"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.most_recent",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "most_recent"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.owners",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "owners"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.template_file.asg_user_data",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "asg_user_data"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.template_file.asg_user_data.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.template_file.asg_user_data.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.template_file.asg_user_data.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "template"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.template_file.asg_user_data.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.template_file.asg_user_data.vars.environment",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "environment"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.template_file.asg_user_data.vars.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "39525943.aws-asg-chef::data.template_file.asg_user_data.vars.run_list",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "run_list"
+    },
+    {
+      "id": "39525943.aws-asg-chef::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "39525943.aws-asg-chef::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "aws"
+    },
+    {
+      "id": "39525943.aws-asg-chef::var.aws_region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "detail": "var.aws_region"
+    },
+    {
+      "id": "39525943.aws-asg-chef::var.key_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-asg-chef",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/variables.tf",
+      "detail": "key_name"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "detail": "ebs"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.availability_zone",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "detail": "availability_zone"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
+      "detail": "aws_ebs_volume.ebs.id"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "detail": "0"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "detail": "size"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.tags.Name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "detail": "Name"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "detail": "type"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::output.availability_zone",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
+      "detail": "availability_zone"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::output.id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
+      "detail": "id"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::output.size",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
+      "detail": "size"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "detail": "aws"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::var.availability_zone",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "detail": "var.availability_zone"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::var.aws_region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "detail": "var.aws_region"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::var.ebs_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "detail": "var.ebs_name"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.ebs::var.ebs_size",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.ebs",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "detail": "var.ebs_size"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "ebs_example"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "__comments__"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.ami",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "ami"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.connection[0]",
+      "kind": "connection",
+      "semantic_role": "sink",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "0"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "aws_instance.ebs_example.id"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.instance_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "instance_type"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.key_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "key_name"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.private_ip",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
+      "detail": "aws_instance.ebs_example.private_ip"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.user_data",
+      "kind": "user_data",
+      "semantic_role": "sink",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "user_data"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "ebs_att"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att.device_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "device_name"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att.instance_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "instance_id"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "0"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att.skip_destroy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "skip_destroy"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att.volume_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "volume_id"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "amazon_windows_2012R2"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.filter",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "filter"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.filter.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.filter.values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "values"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
+      "detail": "data.aws_ami.amazon_windows_2012R2.id"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.image_id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "data.aws_ami.amazon_windows_2012R2.image_id"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.most_recent",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "most_recent"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.owners",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "owners"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "ebs_volume"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume.filter",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "filter"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume.filter.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume.filter.values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "values"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume.most_recent",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "most_recent"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume.volume_id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "data.aws_ebs_volume.ebs_volume.volume_id"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::output.image_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
+      "detail": "image_id"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::output.private_ip",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
+      "detail": "private_ip"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "aws"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::var.admin_password",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "var.admin_password"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::var.aws_region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "var.aws_region"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::var.ebs_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "var.ebs_name"
+    },
+    {
+      "id": "39525943.aws-ebs-mount.instance::var.key_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-ebs-mount.instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "detail": "var.key_name"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::asg_user_data.tpl",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "asg_user_data.tpl"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_instance.winrm",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "winrm"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_instance.winrm.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "__comments__"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_instance.winrm.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_instance.winrm.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_instance.winrm.ami",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "ami"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_instance.winrm.connection[0]",
+      "kind": "connection",
+      "semantic_role": "sink",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "0"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_instance.winrm.connection[0].value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_instance.winrm.instance_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "instance_type"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_instance.winrm.key_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "key_name"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_instance.winrm.private_ip",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
+      "detail": "aws_instance.winrm.private_ip"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_instance.winrm.security_groups",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "security_groups"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_instance.winrm.user_data",
+      "kind": "user_data",
+      "semantic_role": "sink",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "user_data"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "default"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "__comments__"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "description"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.egress",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "egress"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.egress.cidr_blocks",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "cidr_blocks"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.egress.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.egress.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.egress.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.ingress",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "ingress"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.ingress.cidr_blocks",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "cidr_blocks"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.ingress.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.ingress.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.ingress.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::aws_security_group.default.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "amazon_windows_2012R2"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.filter",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "filter"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.filter.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.filter.values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "values"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
+      "detail": "data.aws_ami.amazon_windows_2012R2.id"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.image_id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "data.aws_ami.amazon_windows_2012R2.image_id"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.most_recent",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "most_recent"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.owners",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "owners"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::output.image_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
+      "detail": "image_id"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::output.private_ip",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
+      "detail": "private_ip"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "aws"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::var.admin_password",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "var.admin_password"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::var.aws_region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "var.aws_region"
+    },
+    {
+      "id": "39525943.aws-winrm-instance::var.key_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.aws-winrm-instance",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "detail": "var.key_name"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::asg_user_data.tpl",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "asg_user_data.tpl"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "winrm"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "__comments__"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm.ami",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "ami"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm.connection[0]",
+      "kind": "connection",
+      "semantic_role": "sink",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "0"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm.connection[0].value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm.instance_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "instance_type"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm.key_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "key_name"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm.private_ip",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
+      "detail": "aws_instance.winrm.private_ip"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm.security_groups",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "security_groups"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm.user_data",
+      "kind": "user_data",
+      "semantic_role": "sink",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "user_data"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "default"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "__comments__"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "description"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.egress",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "egress"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.egress.cidr_blocks",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "cidr_blocks"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.egress.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.egress.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.egress.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.ingress",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "ingress"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.ingress.cidr_blocks",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "cidr_blocks"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.ingress.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.ingress.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.ingress.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::aws_security_group.default.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2012R2.id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
+      "detail": "data.aws_ami.amazon_windows_2012R2.id"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "amazon_windows_2016"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.filter",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "filter"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.filter.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.filter.values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "values"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.image_id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "data.aws_ami.amazon_windows_2016.image_id"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.most_recent",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "most_recent"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.owners",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "owners"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::output.image_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
+      "detail": "image_id"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::output.private_ip",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
+      "detail": "private_ip"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "aws"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::var.admin_password",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "var.admin_password"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::var.aws_region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "var.aws_region"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.hub::var.key_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.hub",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "detail": "var.key_name"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::asg_user_data.tpl",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "asg_user_data.tpl"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "example"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.availability_zones",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "availability_zones"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.default_cooldown",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "default_cooldown"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.desired_capability",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "desired_capability"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.force_delete",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "force_delete"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.health_check_grace_period",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "health_check_grace_period"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.health_check_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "health_check_type"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.launch_configuration",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "launch_configuration"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.max_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "max_size"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.min_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "min_size"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.tag",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "tag"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.tag.key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "key"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.tag.propagate_at_launch",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "propagate_at_launch"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.tag.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.vpc_zone_identifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "vpc_zone_identifier"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "example"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.iam_instance_profile",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "iam_instance_profile"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.image_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "image_id"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.instance_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "instance_type"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.key_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "key_name"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.root_block_device",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "root_block_device"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.root_block_device.volume_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "volume_size"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.user_data",
+      "kind": "user_data",
+      "semantic_role": "sink",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "user_data"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "amazon_windows_2016"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.filter",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "filter"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.filter.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.filter.values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "values"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.image_id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "data.aws_ami.amazon_windows_2016.image_id"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.most_recent",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "most_recent"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.owners",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "owners"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "asg_user_data"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "template"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.vars.hub_url",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "hub_url"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.vars.password",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "password"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "aws"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::var.admin_password",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "var.admin_password"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::var.aws_region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "var.aws_region"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::var.hub_url",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "detail": "var.hub_url"
+    },
+    {
+      "id": "39525943.choco-selenium-grid.nodes::var.key_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "39525943.choco-selenium-grid.nodes",
+      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/variables.tf",
+      "detail": "key_name"
+    }
+  ],
+  "edges": [
+    {
+      "source": "39525943.aws-asg-chef::asg_user_data.tpl",
+      "target": "39525943.aws-asg-chef::data.template_file.asg_user_data.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.__is_block__",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.availability_zones",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.default_cooldown",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.desired_capability",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.force_delete",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.health_check_grace_period",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.health_check_type",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.launch_configuration",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.max_size",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.min_size",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.name",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.tag",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.tag.key",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.tag.propagate_at_launch",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.tag.value",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_autoscaling_group.example.vpc_zone_identifier",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_launch_configuration.example.__is_block__",
+      "target": "39525943.aws-asg-chef::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_launch_configuration.example.iam_instance_profile",
+      "target": "39525943.aws-asg-chef::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_launch_configuration.example.image_id",
+      "target": "39525943.aws-asg-chef::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_launch_configuration.example.instance_type",
+      "target": "39525943.aws-asg-chef::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_launch_configuration.example.key_name",
+      "target": "39525943.aws-asg-chef::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_launch_configuration.example.name",
+      "target": "39525943.aws-asg-chef::aws_autoscaling_group.example.launch_configuration",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_launch_configuration.example.name",
+      "target": "39525943.aws-asg-chef::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_launch_configuration.example.root_block_device",
+      "target": "39525943.aws-asg-chef::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_launch_configuration.example.root_block_device.volume_size",
+      "target": "39525943.aws-asg-chef::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::aws_launch_configuration.example.user_data",
+      "target": "39525943.aws-asg-chef::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.__is_block__",
+      "target": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.filter",
+      "target": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.filter.name",
+      "target": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.filter.values",
+      "target": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.image_id",
+      "target": "39525943.aws-asg-chef::aws_launch_configuration.example.image_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.most_recent",
+      "target": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2.owners",
+      "target": "39525943.aws-asg-chef::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.template_file.asg_user_data.__is_block__",
+      "target": "39525943.aws-asg-chef::data.template_file.asg_user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.template_file.asg_user_data.rendered",
+      "target": "39525943.aws-asg-chef::aws_launch_configuration.example.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.template_file.asg_user_data.template",
+      "target": "39525943.aws-asg-chef::data.template_file.asg_user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.template_file.asg_user_data.template",
+      "target": "39525943.aws-asg-chef::data.template_file.asg_user_data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.template_file.asg_user_data.vars",
+      "target": "39525943.aws-asg-chef::data.template_file.asg_user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.template_file.asg_user_data.vars",
+      "target": "39525943.aws-asg-chef::data.template_file.asg_user_data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.template_file.asg_user_data.vars.environment",
+      "target": "39525943.aws-asg-chef::data.template_file.asg_user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.template_file.asg_user_data.vars.name",
+      "target": "39525943.aws-asg-chef::data.template_file.asg_user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::data.template_file.asg_user_data.vars.run_list",
+      "target": "39525943.aws-asg-chef::data.template_file.asg_user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-asg-chef::var.aws_region",
+      "target": "39525943.aws-asg-chef::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.__is_block__",
+      "target": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.availability_zone",
+      "target": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.availability_zone",
+      "target": "39525943.aws-ebs-mount.ebs::output.availability_zone",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.id",
+      "target": "39525943.aws-ebs-mount.ebs::output.id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.size",
+      "target": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.size",
+      "target": "39525943.aws-ebs-mount.ebs::output.size",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.tags",
+      "target": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.tags.Name",
+      "target": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.type",
+      "target": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.ebs::var.availability_zone",
+      "target": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.availability_zone",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.ebs::var.aws_region",
+      "target": "39525943.aws-ebs-mount.ebs::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.ebs::var.ebs_name",
+      "target": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.tags.Name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.ebs::var.ebs_size",
+      "target": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.size",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.__comments__",
+      "target": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.__comments__.value",
+      "target": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.__is_block__",
+      "target": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.ami",
+      "target": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.id",
+      "target": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att.instance_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.instance_type",
+      "target": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.key_name",
+      "target": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.private_ip",
+      "target": "39525943.aws-ebs-mount.instance::output.private_ip",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.user_data",
+      "target": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att.__is_block__",
+      "target": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att.device_name",
+      "target": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att.instance_id",
+      "target": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att.skip_destroy",
+      "target": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att.volume_id",
+      "target": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.__is_block__",
+      "target": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.filter",
+      "target": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.filter.name",
+      "target": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.filter.values",
+      "target": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.id",
+      "target": "39525943.aws-ebs-mount.instance::output.image_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.image_id",
+      "target": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.ami",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.most_recent",
+      "target": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.owners",
+      "target": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume.__is_block__",
+      "target": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume.filter",
+      "target": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume.filter.name",
+      "target": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume.filter.values",
+      "target": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume.most_recent",
+      "target": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume.volume_id",
+      "target": "39525943.aws-ebs-mount.instance::aws_volume_attachment.ebs_att.volume_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::var.admin_password",
+      "target": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.connection[0]",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::var.admin_password",
+      "target": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::var.aws_region",
+      "target": "39525943.aws-ebs-mount.instance::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::var.ebs_name",
+      "target": "39525943.aws-ebs-mount.instance::data.aws_ebs_volume.ebs_volume.filter.values",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-ebs-mount.instance::var.key_name",
+      "target": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.key_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::asg_user_data.tpl",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm.__comments__.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_instance.winrm.__comments__",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_instance.winrm.__comments__.value",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_instance.winrm.__is_block__",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_instance.winrm.ami",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_instance.winrm.connection[0].value",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_instance.winrm.instance_type",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_instance.winrm.key_name",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_instance.winrm.private_ip",
+      "target": "39525943.aws-winrm-instance::output.private_ip",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_instance.winrm.security_groups",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_instance.winrm.user_data",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.__comments__",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.__comments__.value",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.__is_block__",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.description",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.egress",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.egress.cidr_blocks",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.egress.from_port",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.egress.protocol",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.egress.to_port",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.ingress",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.ingress.cidr_blocks",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.ingress.from_port",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.ingress.protocol",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.ingress.to_port",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.name",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm.security_groups",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::aws_security_group.default.name",
+      "target": "39525943.aws-winrm-instance::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.__is_block__",
+      "target": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.filter",
+      "target": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.filter.name",
+      "target": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.filter.values",
+      "target": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.id",
+      "target": "39525943.aws-winrm-instance::output.image_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.image_id",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm.ami",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.most_recent",
+      "target": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.owners",
+      "target": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::var.admin_password",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm.connection[0]",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::var.admin_password",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::var.aws_region",
+      "target": "39525943.aws-winrm-instance::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.aws-winrm-instance::var.key_name",
+      "target": "39525943.aws-winrm-instance::aws_instance.winrm.key_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::asg_user_data.tpl",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm.__comments__.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_instance.winrm.__comments__",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_instance.winrm.__comments__.value",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_instance.winrm.__is_block__",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_instance.winrm.ami",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_instance.winrm.connection[0].value",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_instance.winrm.instance_type",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_instance.winrm.key_name",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_instance.winrm.private_ip",
+      "target": "39525943.choco-selenium-grid.hub::output.private_ip",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_instance.winrm.security_groups",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_instance.winrm.user_data",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.__comments__",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.__comments__.value",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.__is_block__",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.description",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.egress",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.egress.cidr_blocks",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.egress.from_port",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.egress.protocol",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.egress.to_port",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.ingress",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.ingress.cidr_blocks",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.ingress.from_port",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.ingress.protocol",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.ingress.to_port",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.name",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm.security_groups",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::aws_security_group.default.name",
+      "target": "39525943.choco-selenium-grid.hub::aws_security_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2012R2.id",
+      "target": "39525943.choco-selenium-grid.hub::output.image_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.__is_block__",
+      "target": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.filter",
+      "target": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.filter.name",
+      "target": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.filter.values",
+      "target": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.image_id",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm.ami",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.most_recent",
+      "target": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016.owners",
+      "target": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2016",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::var.admin_password",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm.connection[0]",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::var.admin_password",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::var.aws_region",
+      "target": "39525943.choco-selenium-grid.hub::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.hub::var.key_name",
+      "target": "39525943.choco-selenium-grid.hub::aws_instance.winrm.key_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::asg_user_data.tpl",
+      "target": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.__is_block__",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.availability_zones",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.default_cooldown",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.desired_capability",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.force_delete",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.health_check_grace_period",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.health_check_type",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.launch_configuration",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.max_size",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.min_size",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.name",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.tag",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.tag.key",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.tag.propagate_at_launch",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.tag.value",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.vpc_zone_identifier",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.__is_block__",
+      "target": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.iam_instance_profile",
+      "target": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.image_id",
+      "target": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.instance_type",
+      "target": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.key_name",
+      "target": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.name",
+      "target": "39525943.choco-selenium-grid.nodes::aws_autoscaling_group.example.launch_configuration",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.name",
+      "target": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.root_block_device",
+      "target": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.root_block_device.volume_size",
+      "target": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.user_data",
+      "target": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.__is_block__",
+      "target": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.filter",
+      "target": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.filter.name",
+      "target": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.filter.values",
+      "target": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.image_id",
+      "target": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.image_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.most_recent",
+      "target": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016.owners",
+      "target": "39525943.choco-selenium-grid.nodes::data.aws_ami.amazon_windows_2016",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.__is_block__",
+      "target": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.rendered",
+      "target": "39525943.choco-selenium-grid.nodes::aws_launch_configuration.example.user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.template",
+      "target": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.template",
+      "target": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.vars",
+      "target": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.vars",
+      "target": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.vars.hub_url",
+      "target": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.vars.password",
+      "target": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::var.admin_password",
+      "target": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.vars.password",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::var.aws_region",
+      "target": "39525943.choco-selenium-grid.nodes::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "39525943.choco-selenium-grid.nodes::var.hub_url",
+      "target": "39525943.choco-selenium-grid.nodes::data.template_file.asg_user_data.vars.hub_url",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "39525943.aws-asg-chef": {
+      "directory": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/variables.tf"
+      ],
+      "variables": [
+        "aws_region",
+        "key_name"
+      ],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": []
+    },
+    "39525943.aws-ebs-mount.ebs": {
+      "directory": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/vars.tf"
+      ],
+      "variables": [
+        "availability_zone",
+        "aws_region",
+        "ebs_name",
+        "ebs_size"
+      ],
+      "outputs": [
+        "availability_zone",
+        "id",
+        "size"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    },
+    "39525943.aws-ebs-mount.instance": {
+      "directory": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/vars.tf"
+      ],
+      "variables": [
+        "admin_password",
+        "aws_region",
+        "ebs_name",
+        "key_name"
+      ],
+      "outputs": [
+        "image_id",
+        "private_ip"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    },
+    "39525943.aws-winrm-instance": {
+      "directory": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/variables.tf"
+      ],
+      "variables": [
+        "admin_password",
+        "aws_region",
+        "key_name"
+      ],
+      "outputs": [
+        "image_id",
+        "private_ip"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    },
+    "39525943.choco-selenium-grid.hub": {
+      "directory": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/variables.tf"
+      ],
+      "variables": [
+        "admin_password",
+        "aws_region",
+        "key_name"
+      ],
+      "outputs": [
+        "image_id",
+        "private_ip"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    },
+    "39525943.choco-selenium-grid.nodes": {
+      "directory": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/variables.tf"
+      ],
+      "variables": [
+        "admin_password",
+        "aws_region",
+        "hub_url",
+        "key_name"
+      ],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

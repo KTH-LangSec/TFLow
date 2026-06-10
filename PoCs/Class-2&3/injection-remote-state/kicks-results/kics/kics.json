@@ -1,0 +1,55 @@
+{
+	"kics_version": "v2.1.19",
+	"files_scanned": 3,
+	"lines_scanned": 28,
+	"files_parsed": 3,
+	"lines_parsed": 27,
+	"lines_ignored": 1,
+	"files_failed_to_scan": 0,
+	"queries_total": 6,
+	"queries_failed_to_execute": 0,
+	"queries_failed_to_compute_similarity_id": 0,
+	"scan_id": "console",
+	"severity_counters": {
+		"CRITICAL": 0,
+		"HIGH": 0,
+		"INFO": 1,
+		"LOW": 0,
+		"MEDIUM": 0,
+		"TRACE": 0
+	},
+	"total_counter": 1,
+	"total_bom_resources": 0,
+	"start": "2026-02-03T13:58:40.229613661Z",
+	"end": "2026-02-03T13:58:40.294154473Z",
+	"paths": [
+		"/repo",
+		"/kics-custom"
+	],
+	"queries": [
+		{
+			"query_name": "Terraform local-exec provisioner is used (sink candidate)",
+			"query_id": "003",
+			"query_url": "https://github.com/Checkmarx/kics/",
+			"severity": "INFO",
+			"platform": "Terraform",
+			"category": "INFO",
+			"experimental": false,
+			"description": "Detects local-exec provisioner usage. local-exec runs commands on the machine executing Terraform; it is a primary injection sink when command strings include variable/resource outputs.",
+			"description_id": "Undefined",
+			"files": [
+				{
+					"file_name": "../../repo/modules/vulnerable/main.tf",
+					"similarity_id": "fc294e29a95c64ee9e331763914fd3b1e11be9066e1ea429c7d7746a79147b26",
+					"line": 9,
+					"issue_type": "IncorrectValue",
+					"search_key": "resource.null_resource[exec].provisioner.local-exec",
+					"search_line": -1,
+					"search_value": "",
+					"expected_value": "",
+					"actual_value": "local-exec provisioner present"
+				}
+			]
+		}
+	]
+}

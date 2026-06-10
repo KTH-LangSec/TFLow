@@ -1,0 +1,8 @@
+{
+  "id": "D001",
+  "queryName": "Provider pinning",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects exact version constraints in `required_providers` (Terraform supply-chain hardening). A constraint is exact when it has no range operator (no '>=', '>', '<=', '<', '~>', '!=') and no wildcard.",
+  "platform": "Terraform"
+}

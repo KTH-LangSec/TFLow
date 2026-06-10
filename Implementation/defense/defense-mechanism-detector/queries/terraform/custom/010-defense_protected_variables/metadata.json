@@ -1,0 +1,8 @@
+{
+  "id": "D010",
+  "queryName": "Protected variables",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects `variable` blocks marked with `sensitive = true` or `ephemeral = true` (Terraform 1.10+ for ephemeral).",
+  "platform": "Terraform"
+}

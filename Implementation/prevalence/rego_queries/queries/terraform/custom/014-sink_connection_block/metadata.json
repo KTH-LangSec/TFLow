@@ -1,0 +1,8 @@
+{
+  "id": "014",
+  "queryName": "Terraform connection block (credential exposure sink)",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects connection blocks in resources and provisioners. Connection blocks contain credentials (passwords, SSH keys) that may be logged in state.",
+  "platform": "Terraform"
+}

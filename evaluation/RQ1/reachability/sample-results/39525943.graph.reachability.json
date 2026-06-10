@@ -1,0 +1,560 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-22T14:35:58.780517+00:00",
+    "node_count": 247,
+    "edge_count": 213
+  },
+  "config_path": "/home/moazen/IaC/dfanalysis/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 20,
+      "sink_node_count": 20,
+      "reachable": true,
+      "path_count": 9,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 9
+        },
+        "sink": {
+          "resource": 9
+        }
+      },
+      "paths": [
+        {
+          "source": "39525943.aws-ebs-mount.ebs::var.availability_zone",
+          "sink": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs",
+          "nodes": [
+            {
+              "id": "39525943.aws-ebs-mount.ebs::var.availability_zone",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.availability_zone",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            }
+          ]
+        },
+        {
+          "source": "39525943.aws-ebs-mount.ebs::var.ebs_size",
+          "sink": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs",
+          "nodes": [
+            {
+              "id": "39525943.aws-ebs-mount.ebs::var.ebs_size",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.size",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            }
+          ]
+        },
+        {
+          "source": "39525943.aws-ebs-mount.ebs::var.ebs_name",
+          "sink": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs",
+          "nodes": [
+            {
+              "id": "39525943.aws-ebs-mount.ebs::var.ebs_name",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.tags.Name",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            }
+          ]
+        },
+        {
+          "source": "39525943.aws-ebs-mount.instance::var.admin_password",
+          "sink": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example",
+          "nodes": [
+            {
+              "id": "39525943.aws-ebs-mount.instance::var.admin_password",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+              "module_path": "39525943.aws-ebs-mount.instance"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.user_data",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+              "module_path": "39525943.aws-ebs-mount.instance"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+              "module_path": "39525943.aws-ebs-mount.instance"
+            }
+          ]
+        },
+        {
+          "source": "39525943.aws-ebs-mount.instance::var.key_name",
+          "sink": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example",
+          "nodes": [
+            {
+              "id": "39525943.aws-ebs-mount.instance::var.key_name",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+              "module_path": "39525943.aws-ebs-mount.instance"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example.key_name",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+              "module_path": "39525943.aws-ebs-mount.instance"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.instance::aws_instance.ebs_example",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+              "module_path": "39525943.aws-ebs-mount.instance"
+            }
+          ]
+        },
+        {
+          "source": "39525943.aws-winrm-instance::var.admin_password",
+          "sink": "39525943.aws-winrm-instance::aws_instance.winrm",
+          "nodes": [
+            {
+              "id": "39525943.aws-winrm-instance::var.admin_password",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+              "module_path": "39525943.aws-winrm-instance"
+            },
+            {
+              "id": "39525943.aws-winrm-instance::aws_instance.winrm.user_data",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+              "module_path": "39525943.aws-winrm-instance"
+            },
+            {
+              "id": "39525943.aws-winrm-instance::aws_instance.winrm",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+              "module_path": "39525943.aws-winrm-instance"
+            }
+          ]
+        },
+        {
+          "source": "39525943.aws-winrm-instance::var.key_name",
+          "sink": "39525943.aws-winrm-instance::aws_instance.winrm",
+          "nodes": [
+            {
+              "id": "39525943.aws-winrm-instance::var.key_name",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+              "module_path": "39525943.aws-winrm-instance"
+            },
+            {
+              "id": "39525943.aws-winrm-instance::aws_instance.winrm.key_name",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+              "module_path": "39525943.aws-winrm-instance"
+            },
+            {
+              "id": "39525943.aws-winrm-instance::aws_instance.winrm",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+              "module_path": "39525943.aws-winrm-instance"
+            }
+          ]
+        },
+        {
+          "source": "39525943.choco-selenium-grid.hub::var.admin_password",
+          "sink": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+          "nodes": [
+            {
+              "id": "39525943.choco-selenium-grid.hub::var.admin_password",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+              "module_path": "39525943.choco-selenium-grid.hub"
+            },
+            {
+              "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm.user_data",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+              "module_path": "39525943.choco-selenium-grid.hub"
+            },
+            {
+              "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+              "module_path": "39525943.choco-selenium-grid.hub"
+            }
+          ]
+        },
+        {
+          "source": "39525943.choco-selenium-grid.hub::var.key_name",
+          "sink": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+          "nodes": [
+            {
+              "id": "39525943.choco-selenium-grid.hub::var.key_name",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+              "module_path": "39525943.choco-selenium-grid.hub"
+            },
+            {
+              "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm.key_name",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+              "module_path": "39525943.choco-selenium-grid.hub"
+            },
+            {
+              "id": "39525943.choco-selenium-grid.hub::aws_instance.winrm",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+              "module_path": "39525943.choco-selenium-grid.hub"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        }
+      ],
+      "source_node_count": 37,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "policy_artifact"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 20,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 37,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 37,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "module_output"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "depends_on"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        },
+        {
+          "kind": "log_artifact"
+        }
+      ],
+      "source_node_count": 37,
+      "sink_node_count": 9,
+      "reachable": true,
+      "path_count": 5,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 2,
+          "data": 3
+        },
+        "sink": {
+          "output": 5
+        }
+      },
+      "paths": [
+        {
+          "source": "39525943.aws-ebs-mount.ebs::var.availability_zone",
+          "sink": "39525943.aws-ebs-mount.ebs::output.availability_zone",
+          "nodes": [
+            {
+              "id": "39525943.aws-ebs-mount.ebs::var.availability_zone",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.availability_zone",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.ebs::output.availability_zone",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            }
+          ]
+        },
+        {
+          "source": "39525943.aws-ebs-mount.ebs::var.ebs_size",
+          "sink": "39525943.aws-ebs-mount.ebs::output.size",
+          "nodes": [
+            {
+              "id": "39525943.aws-ebs-mount.ebs::var.ebs_size",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.ebs::aws_ebs_volume.ebs.size",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.ebs::output.size",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
+              "module_path": "39525943.aws-ebs-mount.ebs"
+            }
+          ]
+        },
+        {
+          "source": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.id",
+          "sink": "39525943.aws-ebs-mount.instance::output.image_id",
+          "nodes": [
+            {
+              "id": "39525943.aws-ebs-mount.instance::data.aws_ami.amazon_windows_2012R2.id",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
+              "module_path": "39525943.aws-ebs-mount.instance"
+            },
+            {
+              "id": "39525943.aws-ebs-mount.instance::output.image_id",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
+              "module_path": "39525943.aws-ebs-mount.instance"
+            }
+          ]
+        },
+        {
+          "source": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.id",
+          "sink": "39525943.aws-winrm-instance::output.image_id",
+          "nodes": [
+            {
+              "id": "39525943.aws-winrm-instance::data.aws_ami.amazon_windows_2012R2.id",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
+              "module_path": "39525943.aws-winrm-instance"
+            },
+            {
+              "id": "39525943.aws-winrm-instance::output.image_id",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
+              "module_path": "39525943.aws-winrm-instance"
+            }
+          ]
+        },
+        {
+          "source": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2012R2.id",
+          "sink": "39525943.choco-selenium-grid.hub::output.image_id",
+          "nodes": [
+            {
+              "id": "39525943.choco-selenium-grid.hub::data.aws_ami.amazon_windows_2012R2.id",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
+              "module_path": "39525943.choco-selenium-grid.hub"
+            },
+            {
+              "id": "39525943.choco-selenium-grid.hub::output.image_id",
+              "source_file": "39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
+              "module_path": "39525943.choco-selenium-grid.hub"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5.2",
+      "sources": [
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 20,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "4.1"
+  ]
+}

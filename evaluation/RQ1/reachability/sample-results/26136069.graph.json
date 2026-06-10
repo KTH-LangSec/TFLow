@@ -1,0 +1,487 @@
+{
+  "metadata": {
+    "node_count": 35,
+    "edge_count": 30
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "26136069::aws_instance.example",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "aws_instance.example"
+    },
+    {
+      "id": "26136069::aws_s3_bucket.prod",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "prod"
+    },
+    {
+      "id": "26136069::aws_s3_bucket.prod.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "26136069::aws_s3_bucket.prod.acl",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "acl"
+    },
+    {
+      "id": "26136069::aws_s3_bucket.prod.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "bucket"
+    },
+    {
+      "id": "26136069::aws_s3_bucket.prod.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "aws_s3_bucket.prod.id"
+    },
+    {
+      "id": "26136069::aws_s3_bucket.prod.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "26136069::aws_s3_bucket.prod.provider",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "provider"
+    },
+    {
+      "id": "26136069::aws_s3_bucket_object.prod",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "prod"
+    },
+    {
+      "id": "26136069::aws_s3_bucket_object.prod.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "26136069::aws_s3_bucket_object.prod.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "bucket"
+    },
+    {
+      "id": "26136069::aws_s3_bucket_object.prod.key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "key"
+    },
+    {
+      "id": "26136069::aws_s3_bucket_object.prod.provider",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "provider"
+    },
+    {
+      "id": "26136069::aws_s3_bucket_object.prod.source",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "source"
+    },
+    {
+      "id": "26136069::aws_subnet.example",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "example"
+    },
+    {
+      "id": "26136069::aws_subnet.example.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "26136069::aws_subnet.example.availability_zone",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "availability_zone"
+    },
+    {
+      "id": "26136069::aws_subnet.example.cidr_block",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "cidr_block"
+    },
+    {
+      "id": "26136069::aws_subnet.example.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "for_each"
+    },
+    {
+      "id": "26136069::aws_subnet.example.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "26136069::aws_vpc.example.cidr_block",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "aws_vpc.example.cidr_block"
+    },
+    {
+      "id": "26136069::aws_vpc.example.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "aws_vpc.example.id"
+    },
+    {
+      "id": "26136069::each.key",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "each.key"
+    },
+    {
+      "id": "26136069::each.value",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "each.value"
+    },
+    {
+      "id": "26136069::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "26136069",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "26136069::output.instance_public_ip_addresses",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "instance_public_ip_addresses"
+    },
+    {
+      "id": "26136069::path.module",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "path.module"
+    },
+    {
+      "id": "26136069::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "aws"
+    },
+    {
+      "id": "26136069::var.bucket_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "var.bucket_name"
+    },
+    {
+      "id": "26136069::var.foo",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "var.foo"
+    },
+    {
+      "id": "26136069::var.prod_access_key",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "var.prod_access_key"
+    },
+    {
+      "id": "26136069::var.prod_secret_key",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "var.prod_secret_key"
+    },
+    {
+      "id": "26136069::var.subnet_numbers",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "var.subnet_numbers"
+    },
+    {
+      "id": "26136069::var.test_account_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "var.test_account_id"
+    },
+    {
+      "id": "26136069::var.test_secret_key",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "26136069",
+      "source_file": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf",
+      "detail": "var.test_secret_key"
+    }
+  ],
+  "edges": [
+    {
+      "source": "26136069::aws_instance.example",
+      "target": "26136069::output.instance_public_ip_addresses",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_s3_bucket.prod.__is_block__",
+      "target": "26136069::aws_s3_bucket.prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_s3_bucket.prod.acl",
+      "target": "26136069::aws_s3_bucket.prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_s3_bucket.prod.bucket",
+      "target": "26136069::aws_s3_bucket.prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_s3_bucket.prod.id",
+      "target": "26136069::aws_s3_bucket_object.prod.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_s3_bucket.prod.policy",
+      "target": "26136069::aws_s3_bucket.prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_s3_bucket.prod.provider",
+      "target": "26136069::aws_s3_bucket.prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_s3_bucket_object.prod.__is_block__",
+      "target": "26136069::aws_s3_bucket_object.prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_s3_bucket_object.prod.bucket",
+      "target": "26136069::aws_s3_bucket_object.prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_s3_bucket_object.prod.key",
+      "target": "26136069::aws_s3_bucket_object.prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_s3_bucket_object.prod.provider",
+      "target": "26136069::aws_s3_bucket_object.prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_s3_bucket_object.prod.source",
+      "target": "26136069::aws_s3_bucket_object.prod",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_subnet.example.__is_block__",
+      "target": "26136069::aws_subnet.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_subnet.example.availability_zone",
+      "target": "26136069::aws_subnet.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_subnet.example.cidr_block",
+      "target": "26136069::aws_subnet.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_subnet.example.for_each",
+      "target": "26136069::aws_subnet.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_subnet.example.vpc_id",
+      "target": "26136069::aws_subnet.example",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_vpc.example.cidr_block",
+      "target": "26136069::aws_subnet.example.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::aws_vpc.example.id",
+      "target": "26136069::aws_subnet.example.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::each.key",
+      "target": "26136069::aws_subnet.example.availability_zone",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::each.value",
+      "target": "26136069::aws_subnet.example.cidr_block",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::path.module",
+      "target": "26136069::aws_s3_bucket_object.prod.source",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::var.bucket_name",
+      "target": "26136069::aws_s3_bucket.prod.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::var.bucket_name",
+      "target": "26136069::aws_s3_bucket.prod.policy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::var.foo",
+      "target": "26136069::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::var.prod_access_key",
+      "target": "26136069::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::var.prod_secret_key",
+      "target": "26136069::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::var.subnet_numbers",
+      "target": "26136069::aws_subnet.example.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::var.test_account_id",
+      "target": "26136069::aws_s3_bucket.prod.policy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "26136069::var.test_secret_key",
+      "target": "26136069::provider.aws",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "26136069": {
+      "directory": "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/26136069_extract_bkcuyj6z/26136069/example.tf"
+      ],
+      "variables": [],
+      "outputs": [
+        "instance_public_ip_addresses"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

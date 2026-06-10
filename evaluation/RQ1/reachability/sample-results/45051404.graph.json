@@ -1,0 +1,1600 @@
+{
+  "metadata": {
+    "node_count": 116,
+    "edge_count": 105
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "45051404::__semantic_source__.file.a13703df2b68",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "file"
+    },
+    {
+      "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "cluster_instance_terminating_hook"
+    },
+    {
+      "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "__comments__"
+    },
+    {
+      "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "value"
+    },
+    {
+      "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.autoscaling_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "autoscaling_group_name"
+    },
+    {
+      "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.default_result",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "default_result"
+    },
+    {
+      "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.heartbeat_timeout",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "heartbeat_timeout"
+    },
+    {
+      "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "0"
+    },
+    {
+      "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.lifecycle_transition",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "lifecycle_transition"
+    },
+    {
+      "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "name"
+    },
+    {
+      "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.notification_target_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "notification_target_arn"
+    },
+    {
+      "id": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.role_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "role_arn"
+    },
+    {
+      "id": "45051404::aws_iam_role.lifecycle_role",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/iam.tf",
+      "detail": "lifecycle_role"
+    },
+    {
+      "id": "45051404::aws_iam_role.lifecycle_role.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/iam.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "45051404::aws_iam_role.lifecycle_role.arn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "aws_iam_role.lifecycle_role.arn"
+    },
+    {
+      "id": "45051404::aws_iam_role.lifecycle_role.assume_role_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/iam.tf",
+      "detail": "assume_role_policy"
+    },
+    {
+      "id": "45051404::aws_iam_role.lifecycle_role.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/iam.tf",
+      "detail": "aws_iam_role.lifecycle_role.id"
+    },
+    {
+      "id": "45051404::aws_iam_role.lifecycle_role.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/iam.tf",
+      "detail": "0"
+    },
+    {
+      "id": "45051404::aws_iam_role.lifecycle_role.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/iam.tf",
+      "detail": "name"
+    },
+    {
+      "id": "45051404::aws_iam_role_policy.lifecycle_role_policy",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/iam.tf",
+      "detail": "lifecycle_role_policy"
+    },
+    {
+      "id": "45051404::aws_iam_role_policy.lifecycle_role_policy.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/iam.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "45051404::aws_iam_role_policy.lifecycle_role_policy.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/iam.tf",
+      "detail": "0"
+    },
+    {
+      "id": "45051404::aws_iam_role_policy.lifecycle_role_policy.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/iam.tf",
+      "detail": "name"
+    },
+    {
+      "id": "45051404::aws_iam_role_policy.lifecycle_role_policy.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/iam.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "45051404::aws_iam_role_policy.lifecycle_role_policy.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/iam.tf",
+      "detail": "role"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.http_egress",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "http_egress"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.http_egress.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.http_egress.cidr_blocks",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "cidr_blocks"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.http_egress.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.http_egress.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "0"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.http_egress.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.http_egress.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.http_egress.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.http_egress.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "type"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.https_egress",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "https_egress"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.https_egress.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.https_egress.cidr_blocks",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "cidr_blocks"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.https_egress.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.https_egress.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "0"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.https_egress.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.https_egress.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.https_egress.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.https_egress.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "type"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_1",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "ipsec_egress_1"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_1.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_1.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_1.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "0"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_1.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_1.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_1.source_security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "source_security_group_id"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_1.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_1.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "type"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_2",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "ipsec_egress_2"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_2.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_2.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_2.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "0"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_2.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_2.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_2.source_security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "source_security_group_id"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_2.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_egress_2.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "type"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_1",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "ipsec_ingress_1"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_1.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_1.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_1.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "0"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_1.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_1.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_1.source_security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "source_security_group_id"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_1.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_1.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "type"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_2",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "ipsec_ingress_2"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_2.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_2.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_2.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "0"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_2.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_2.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_2.source_security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "source_security_group_id"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_2.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ipsec_ingress_2.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "type"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ssh_ingress",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "ssh_ingress"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ssh_ingress.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ssh_ingress.from_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "from_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ssh_ingress.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "0"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ssh_ingress.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "protocol"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ssh_ingress.security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "security_group_id"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ssh_ingress.source_security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "source_security_group_id"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ssh_ingress.to_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "to_port"
+    },
+    {
+      "id": "45051404::aws_security_group_rule.ssh_ingress.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf",
+      "detail": "type"
+    },
+    {
+      "id": "45051404::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "45051404",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "45051404::output.host_user_data",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "host_user_data"
+    },
+    {
+      "id": "45051404::path.module",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "path.module"
+    },
+    {
+      "id": "45051404::template_file.user_data",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "user_data"
+    },
+    {
+      "id": "45051404::template_file.user_data.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "45051404::template_file.user_data.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "0"
+    },
+    {
+      "id": "45051404::template_file.user_data.rendered",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "template_file.user_data.rendered"
+    },
+    {
+      "id": "45051404::template_file.user_data.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "template"
+    },
+    {
+      "id": "45051404::template_file.user_data.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "45051404::template_file.user_data.vars.cluster_instance_labels",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "cluster_instance_labels"
+    },
+    {
+      "id": "45051404::template_file.user_data.vars.cluster_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "cluster_name"
+    },
+    {
+      "id": "45051404::template_file.user_data.vars.docker_daemon_options",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "docker_daemon_options"
+    },
+    {
+      "id": "45051404::template_file.user_data.vars.environment_access_key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "environment_access_key"
+    },
+    {
+      "id": "45051404::template_file.user_data.vars.environment_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "environment_id"
+    },
+    {
+      "id": "45051404::template_file.user_data.vars.environment_secret_key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "environment_secret_key"
+    },
+    {
+      "id": "45051404::template_file.user_data.vars.server_hostname",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "server_hostname"
+    },
+    {
+      "id": "45051404::var.cluster_autoscaling_group_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "var.cluster_autoscaling_group_name"
+    },
+    {
+      "id": "45051404::var.cluster_instance_labels",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "var.cluster_instance_labels"
+    },
+    {
+      "id": "45051404::var.cluster_instance_security_group_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/main.tf",
+      "detail": "cluster_instance_security_group_id"
+    },
+    {
+      "id": "45051404::var.cluster_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "var.cluster_name"
+    },
+    {
+      "id": "45051404::var.docker_daemon_options",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "var.docker_daemon_options"
+    },
+    {
+      "id": "45051404::var.environment_access_key",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "var.environment_access_key"
+    },
+    {
+      "id": "45051404::var.environment_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "var.environment_id"
+    },
+    {
+      "id": "45051404::var.environment_secret_key",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "var.environment_secret_key"
+    },
+    {
+      "id": "45051404::var.lifecycle_hooks_sqs_queue_arn",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "var.lifecycle_hooks_sqs_queue_arn"
+    },
+    {
+      "id": "45051404::var.server_hostname",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+      "detail": "var.server_hostname"
+    },
+    {
+      "id": "45051404::var.server_security_group_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "45051404",
+      "source_file": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/main.tf",
+      "detail": "server_security_group_id"
+    }
+  ],
+  "edges": [
+    {
+      "source": "45051404::__semantic_source__.file.a13703df2b68",
+      "target": "45051404::template_file.user_data.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.__comments__",
+      "target": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.__comments__.value",
+      "target": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.__is_block__",
+      "target": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.autoscaling_group_name",
+      "target": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.default_result",
+      "target": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.heartbeat_timeout",
+      "target": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.lifecycle_transition",
+      "target": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.name",
+      "target": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.notification_target_arn",
+      "target": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.role_arn",
+      "target": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_iam_role.lifecycle_role.__is_block__",
+      "target": "45051404::aws_iam_role.lifecycle_role",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_iam_role.lifecycle_role.arn",
+      "target": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.role_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_iam_role.lifecycle_role.assume_role_policy",
+      "target": "45051404::aws_iam_role.lifecycle_role",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_iam_role.lifecycle_role.id",
+      "target": "45051404::aws_iam_role_policy.lifecycle_role_policy.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_iam_role.lifecycle_role.name",
+      "target": "45051404::aws_iam_role.lifecycle_role",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_iam_role_policy.lifecycle_role_policy.__is_block__",
+      "target": "45051404::aws_iam_role_policy.lifecycle_role_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_iam_role_policy.lifecycle_role_policy.name",
+      "target": "45051404::aws_iam_role_policy.lifecycle_role_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_iam_role_policy.lifecycle_role_policy.policy",
+      "target": "45051404::aws_iam_role_policy.lifecycle_role_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_iam_role_policy.lifecycle_role_policy.role",
+      "target": "45051404::aws_iam_role_policy.lifecycle_role_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.http_egress.__is_block__",
+      "target": "45051404::aws_security_group_rule.http_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.http_egress.cidr_blocks",
+      "target": "45051404::aws_security_group_rule.http_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.http_egress.from_port",
+      "target": "45051404::aws_security_group_rule.http_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.http_egress.protocol",
+      "target": "45051404::aws_security_group_rule.http_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.http_egress.security_group_id",
+      "target": "45051404::aws_security_group_rule.http_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.http_egress.to_port",
+      "target": "45051404::aws_security_group_rule.http_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.http_egress.type",
+      "target": "45051404::aws_security_group_rule.http_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.https_egress.__is_block__",
+      "target": "45051404::aws_security_group_rule.https_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.https_egress.cidr_blocks",
+      "target": "45051404::aws_security_group_rule.https_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.https_egress.from_port",
+      "target": "45051404::aws_security_group_rule.https_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.https_egress.protocol",
+      "target": "45051404::aws_security_group_rule.https_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.https_egress.security_group_id",
+      "target": "45051404::aws_security_group_rule.https_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.https_egress.to_port",
+      "target": "45051404::aws_security_group_rule.https_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.https_egress.type",
+      "target": "45051404::aws_security_group_rule.https_egress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_1.__is_block__",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_1.from_port",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_1.protocol",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_1.security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_1.source_security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_1.to_port",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_1.type",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_2.__is_block__",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_2.from_port",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_2.protocol",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_2.security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_2.source_security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_2.to_port",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_egress_2.type",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_1.__is_block__",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_1.from_port",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_1.protocol",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_1.security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_1.source_security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_1.to_port",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_1.type",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_2.__is_block__",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_2.from_port",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_2.protocol",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_2.security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_2.source_security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_2.to_port",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ipsec_ingress_2.type",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ssh_ingress.__is_block__",
+      "target": "45051404::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ssh_ingress.from_port",
+      "target": "45051404::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ssh_ingress.protocol",
+      "target": "45051404::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ssh_ingress.security_group_id",
+      "target": "45051404::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ssh_ingress.source_security_group_id",
+      "target": "45051404::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ssh_ingress.to_port",
+      "target": "45051404::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::aws_security_group_rule.ssh_ingress.type",
+      "target": "45051404::aws_security_group_rule.ssh_ingress",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::path.module",
+      "target": "45051404::template_file.user_data.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::template_file.user_data.__is_block__",
+      "target": "45051404::template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::template_file.user_data.rendered",
+      "target": "45051404::output.host_user_data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::template_file.user_data.template",
+      "target": "45051404::template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::template_file.user_data.vars",
+      "target": "45051404::template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::template_file.user_data.vars.cluster_instance_labels",
+      "target": "45051404::template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::template_file.user_data.vars.cluster_name",
+      "target": "45051404::template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::template_file.user_data.vars.docker_daemon_options",
+      "target": "45051404::template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::template_file.user_data.vars.environment_access_key",
+      "target": "45051404::template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::template_file.user_data.vars.environment_id",
+      "target": "45051404::template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::template_file.user_data.vars.environment_secret_key",
+      "target": "45051404::template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::template_file.user_data.vars.server_hostname",
+      "target": "45051404::template_file.user_data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_autoscaling_group_name",
+      "target": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.autoscaling_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_instance_labels",
+      "target": "45051404::template_file.user_data.vars.cluster_instance_labels",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_instance_security_group_id",
+      "target": "45051404::aws_security_group_rule.http_egress.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_instance_security_group_id",
+      "target": "45051404::aws_security_group_rule.https_egress.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_instance_security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_1.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_instance_security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_1.source_security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_instance_security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_2.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_instance_security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_egress_2.source_security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_instance_security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_1.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_instance_security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_1.source_security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_instance_security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_2.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_instance_security_group_id",
+      "target": "45051404::aws_security_group_rule.ipsec_ingress_2.source_security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_instance_security_group_id",
+      "target": "45051404::aws_security_group_rule.ssh_ingress.security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_name",
+      "target": "45051404::aws_iam_role.lifecycle_role.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_name",
+      "target": "45051404::aws_iam_role_policy.lifecycle_role_policy.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.cluster_name",
+      "target": "45051404::template_file.user_data.vars.cluster_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.docker_daemon_options",
+      "target": "45051404::template_file.user_data.vars.docker_daemon_options",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.environment_access_key",
+      "target": "45051404::template_file.user_data.vars.environment_access_key",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.environment_id",
+      "target": "45051404::template_file.user_data.vars.environment_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.environment_secret_key",
+      "target": "45051404::template_file.user_data.vars.environment_secret_key",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.lifecycle_hooks_sqs_queue_arn",
+      "target": "45051404::aws_autoscaling_lifecycle_hook.cluster_instance_terminating_hook.notification_target_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.lifecycle_hooks_sqs_queue_arn",
+      "target": "45051404::aws_iam_role_policy.lifecycle_role_policy.policy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.server_hostname",
+      "target": "45051404::template_file.user_data.vars.server_hostname",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "45051404::var.server_security_group_id",
+      "target": "45051404::aws_security_group_rule.ssh_ingress.source_security_group_id",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "45051404": {
+      "directory": "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/auto-scaling.tf",
+        "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/iam.tf",
+        "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/main.tf",
+        "/home/moazen/IaC/TerraDS/45051404_extract_lt83svqp/45051404/security-groups.tf"
+      ],
+      "variables": [
+        "cluster_autoscaling_group_name",
+        "cluster_instance_labels",
+        "cluster_instance_security_group_id",
+        "cluster_name",
+        "docker_daemon_options",
+        "environment_access_key",
+        "environment_id",
+        "environment_secret_key",
+        "lifecycle_hooks_sqs_queue_arn",
+        "server_hostname",
+        "server_security_group_id"
+      ],
+      "outputs": [
+        "host_user_data"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

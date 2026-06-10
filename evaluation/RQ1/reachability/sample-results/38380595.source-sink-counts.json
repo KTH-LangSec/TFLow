@@ -1,0 +1,106 @@
+{
+  "app_id": "38380595",
+  "reachability_summary": "/home/moazen/IaC/dfanalysis/results/38380595.graph.reachability.json",
+  "totals": {
+    "source_node_count": 85,
+    "sink_node_count": 34
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 17,
+      "sink_node_count": 7,
+      "reachable": true,
+      "path_count": 21,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 21
+        },
+        "sink": {
+          "resource": 21
+        }
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 17,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 0,
+      "sink_node_count": 7,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 17,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 17,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 0,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 17,
+      "sink_node_count": 13,
+      "reachable": true,
+      "path_count": 8,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 8
+        },
+        "sink": {
+          "output": 8
+        }
+      }
+    },
+    {
+      "id": "5.2",
+      "source_node_count": 0,
+      "sink_node_count": 7,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    }
+  ]
+}

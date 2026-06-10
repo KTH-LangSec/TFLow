@@ -1,0 +1,2825 @@
+{
+  "metadata": {
+    "node_count": 191,
+    "edge_count": 204
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "database_cpu"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.alarm_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.alarm_description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_description"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.alarm_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_name"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.comparison_operator",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "comparison_operator"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.dimensions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "dimensions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.dimensions.DBInstanceIdentifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "DBInstanceIdentifier"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.evaluation_periods",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "evaluation_periods"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.insufficient_data_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "insufficient_data_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.metric_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "metric_name"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.namespace",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "namespace"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.ok_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "ok_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.period",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "period"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.statistic",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "statistic"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu.threshold",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "threshold"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "database_cpu_credits"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "__comments__"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.alarm_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.alarm_description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_description"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.alarm_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_name"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.comparison_operator",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "comparison_operator"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "count"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.dimensions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "dimensions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.dimensions.DBInstanceIdentifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "DBInstanceIdentifier"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.evaluation_periods",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "evaluation_periods"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.insufficient_data_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "insufficient_data_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.metric_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "metric_name"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.namespace",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "namespace"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.ok_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "ok_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.period",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "period"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.statistic",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "statistic"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.threshold",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "threshold"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "database_disk_free"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.alarm_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.alarm_description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_description"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.alarm_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_name"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.comparison_operator",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "comparison_operator"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.dimensions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "dimensions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.dimensions.DBInstanceIdentifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "DBInstanceIdentifier"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.evaluation_periods",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "evaluation_periods"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.insufficient_data_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "insufficient_data_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.metric_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "metric_name"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.namespace",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "namespace"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.ok_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "ok_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.period",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "period"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.statistic",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "statistic"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.threshold",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "threshold"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "database_disk_queue"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.alarm_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.alarm_description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_description"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.alarm_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_name"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.comparison_operator",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "comparison_operator"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.dimensions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "dimensions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.dimensions.DBInstanceIdentifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "DBInstanceIdentifier"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.evaluation_periods",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "evaluation_periods"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.insufficient_data_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "insufficient_data_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.metric_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "metric_name"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.namespace",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "namespace"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.ok_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "ok_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.period",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "period"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.statistic",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "statistic"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.threshold",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "threshold"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "database_memory_free"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.alarm_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.alarm_description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_description"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.alarm_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "alarm_name"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.comparison_operator",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "comparison_operator"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.dimensions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "dimensions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.dimensions.DBInstanceIdentifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "DBInstanceIdentifier"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.evaluation_periods",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "evaluation_periods"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.insufficient_data_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "insufficient_data_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.metric_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "metric_name"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.namespace",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "namespace"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.ok_actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "ok_actions"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.period",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "period"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.statistic",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "statistic"
+    },
+    {
+      "id": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.threshold",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "threshold"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "postgresql"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.address",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/outputs.tf",
+      "detail": "aws_db_instance.postgresql.address"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.allocated_storage",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "allocated_storage"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.auto_minor_version_upgrade",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "auto_minor_version_upgrade"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.backup_retention_period",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "backup_retention_period"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.backup_window",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "backup_window"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.copy_tags_to_snapshot",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "copy_tags_to_snapshot"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.db_subnet_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "db_subnet_group_name"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.deletion_protection",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "deletion_protection"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.enabled_cloudwatch_logs_exports",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "enabled_cloudwatch_logs_exports"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.endpoint",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/outputs.tf",
+      "detail": "aws_db_instance.postgresql.endpoint"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.engine",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "engine"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.engine_version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "engine_version"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.final_snapshot_identifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "final_snapshot_identifier"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.hosted_zone_id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/outputs.tf",
+      "detail": "aws_db_instance.postgresql.hosted_zone_id"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "aws_db_instance.postgresql.id"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.identifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "identifier"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.instance_class",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "instance_class"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.iops",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "iops"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.maintenance_window",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "maintenance_window"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.monitoring_interval",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "monitoring_interval"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.monitoring_role_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "monitoring_role_arn"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.multi_az",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "multi_az"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.parameter_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "parameter_group_name"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.password",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "password"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "port"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.skip_final_snapshot",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "skip_final_snapshot"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.snapshot_identifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "snapshot_identifier"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.storage_encrypted",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "storage_encrypted"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.storage_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "storage_type"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.username",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "username"
+    },
+    {
+      "id": "46007776::aws_db_instance.postgresql.vpc_security_group_ids",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "vpc_security_group_ids"
+    },
+    {
+      "id": "46007776::aws_iam_role.enhanced_monitoring",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "enhanced_monitoring"
+    },
+    {
+      "id": "46007776::aws_iam_role.enhanced_monitoring.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "46007776::aws_iam_role.enhanced_monitoring.arn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "aws_iam_role.enhanced_monitoring.arn"
+    },
+    {
+      "id": "46007776::aws_iam_role.enhanced_monitoring.assume_role_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "assume_role_policy"
+    },
+    {
+      "id": "46007776::aws_iam_role.enhanced_monitoring.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "enhanced_monitoring"
+    },
+    {
+      "id": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring.policy_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "policy_arn"
+    },
+    {
+      "id": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "role"
+    },
+    {
+      "id": "46007776::aws_security_group.postgresql",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "postgresql"
+    },
+    {
+      "id": "46007776::aws_security_group.postgresql.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "46007776::aws_security_group.postgresql.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "aws_security_group.postgresql.id"
+    },
+    {
+      "id": "46007776::aws_security_group.postgresql.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "46007776::aws_security_group.postgresql.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "vpc_id"
+    },
+    {
+      "id": "46007776::data.aws_iam_policy_document.enhanced_monitoring",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "enhanced_monitoring"
+    },
+    {
+      "id": "46007776::data.aws_iam_policy_document.enhanced_monitoring.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "46007776::data.aws_iam_policy_document.enhanced_monitoring.json",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "data.aws_iam_policy_document.enhanced_monitoring.json"
+    },
+    {
+      "id": "46007776::data.aws_iam_policy_document.enhanced_monitoring.statement",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "statement"
+    },
+    {
+      "id": "46007776::data.aws_iam_policy_document.enhanced_monitoring.statement.actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "actions"
+    },
+    {
+      "id": "46007776::data.aws_iam_policy_document.enhanced_monitoring.statement.effect",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "effect"
+    },
+    {
+      "id": "46007776::data.aws_iam_policy_document.enhanced_monitoring.statement.principals",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "principals"
+    },
+    {
+      "id": "46007776::data.aws_iam_policy_document.enhanced_monitoring.statement.principals.identifiers",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "identifiers"
+    },
+    {
+      "id": "46007776::data.aws_iam_policy_document.enhanced_monitoring.statement.principals.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "type"
+    },
+    {
+      "id": "46007776::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "46007776",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "46007776::output.database_security_group_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/outputs.tf",
+      "detail": "database_security_group_id"
+    },
+    {
+      "id": "46007776::output.endpoint",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/outputs.tf",
+      "detail": "endpoint"
+    },
+    {
+      "id": "46007776::output.hosted_zone_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/outputs.tf",
+      "detail": "hosted_zone_id"
+    },
+    {
+      "id": "46007776::output.hostname",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/outputs.tf",
+      "detail": "hostname"
+    },
+    {
+      "id": "46007776::output.id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/outputs.tf",
+      "detail": "id"
+    },
+    {
+      "id": "46007776::output.port",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/outputs.tf",
+      "detail": "port"
+    },
+    {
+      "id": "46007776::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/versions.tf",
+      "detail": "terraform"
+    },
+    {
+      "id": "46007776::terraform.required_providers.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/versions.tf",
+      "detail": "aws"
+    },
+    {
+      "id": "46007776::var.alarm_actions",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.alarm_actions"
+    },
+    {
+      "id": "46007776::var.alarm_cpu_credit_balance_threshold",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.alarm_cpu_credit_balance_threshold"
+    },
+    {
+      "id": "46007776::var.alarm_cpu_threshold",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.alarm_cpu_threshold"
+    },
+    {
+      "id": "46007776::var.alarm_disk_queue_threshold",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.alarm_disk_queue_threshold"
+    },
+    {
+      "id": "46007776::var.alarm_free_disk_threshold",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.alarm_free_disk_threshold"
+    },
+    {
+      "id": "46007776::var.alarm_free_disk_threshold.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/variables.tf",
+      "detail": "value"
+    },
+    {
+      "id": "46007776::var.alarm_free_memory_threshold",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.alarm_free_memory_threshold"
+    },
+    {
+      "id": "46007776::var.alarm_free_memory_threshold.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/variables.tf",
+      "detail": "value"
+    },
+    {
+      "id": "46007776::var.allocated_storage",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.allocated_storage"
+    },
+    {
+      "id": "46007776::var.auto_minor_version_upgrade",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.auto_minor_version_upgrade"
+    },
+    {
+      "id": "46007776::var.backup_retention_period",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.backup_retention_period"
+    },
+    {
+      "id": "46007776::var.backup_window",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.backup_window"
+    },
+    {
+      "id": "46007776::var.backup_window.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/variables.tf",
+      "detail": "value"
+    },
+    {
+      "id": "46007776::var.cloudwatch_logs_exports",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.cloudwatch_logs_exports"
+    },
+    {
+      "id": "46007776::var.copy_tags_to_snapshot",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.copy_tags_to_snapshot"
+    },
+    {
+      "id": "46007776::var.database_identifier",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.database_identifier"
+    },
+    {
+      "id": "46007776::var.database_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.database_name"
+    },
+    {
+      "id": "46007776::var.database_password",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.database_password"
+    },
+    {
+      "id": "46007776::var.database_port",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.database_port"
+    },
+    {
+      "id": "46007776::var.database_username",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.database_username"
+    },
+    {
+      "id": "46007776::var.deletion_protection",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.deletion_protection"
+    },
+    {
+      "id": "46007776::var.engine_version",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.engine_version"
+    },
+    {
+      "id": "46007776::var.environment",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.environment"
+    },
+    {
+      "id": "46007776::var.final_snapshot_identifier",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.final_snapshot_identifier"
+    },
+    {
+      "id": "46007776::var.instance_type",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.instance_type"
+    },
+    {
+      "id": "46007776::var.insufficient_data_actions",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.insufficient_data_actions"
+    },
+    {
+      "id": "46007776::var.iops",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.iops"
+    },
+    {
+      "id": "46007776::var.maintenance_window",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.maintenance_window"
+    },
+    {
+      "id": "46007776::var.maintenance_window.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/variables.tf",
+      "detail": "value"
+    },
+    {
+      "id": "46007776::var.monitoring_interval",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.monitoring_interval"
+    },
+    {
+      "id": "46007776::var.multi_availability_zone",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.multi_availability_zone"
+    },
+    {
+      "id": "46007776::var.ok_actions",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.ok_actions"
+    },
+    {
+      "id": "46007776::var.parameter_group",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.parameter_group"
+    },
+    {
+      "id": "46007776::var.project",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.project"
+    },
+    {
+      "id": "46007776::var.skip_final_snapshot",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.skip_final_snapshot"
+    },
+    {
+      "id": "46007776::var.snapshot_identifier",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.snapshot_identifier"
+    },
+    {
+      "id": "46007776::var.storage_encrypted",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.storage_encrypted"
+    },
+    {
+      "id": "46007776::var.storage_type",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.storage_type"
+    },
+    {
+      "id": "46007776::var.subnet_group",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.subnet_group"
+    },
+    {
+      "id": "46007776::var.tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.tags"
+    },
+    {
+      "id": "46007776::var.vpc_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "46007776",
+      "source_file": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+      "detail": "var.vpc_id"
+    }
+  ],
+  "edges": [
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.__is_block__",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.alarm_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.alarm_description",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.alarm_name",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.comparison_operator",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.dimensions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.dimensions.DBInstanceIdentifier",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.evaluation_periods",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.insufficient_data_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.metric_name",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.namespace",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.ok_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.period",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.statistic",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu.threshold",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.__comments__",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.__comments__.value",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.__is_block__",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.alarm_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.alarm_description",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.alarm_name",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.comparison_operator",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.count",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.dimensions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.dimensions.DBInstanceIdentifier",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.evaluation_periods",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.insufficient_data_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.metric_name",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.namespace",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.ok_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.period",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.statistic",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.threshold",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.__is_block__",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.alarm_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.alarm_description",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.alarm_name",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.comparison_operator",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.dimensions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.dimensions.DBInstanceIdentifier",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.evaluation_periods",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.insufficient_data_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.metric_name",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.namespace",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.ok_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.period",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.statistic",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.threshold",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.__is_block__",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.alarm_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.alarm_description",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.alarm_name",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.comparison_operator",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.dimensions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.dimensions.DBInstanceIdentifier",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.evaluation_periods",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.insufficient_data_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.metric_name",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.namespace",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.ok_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.period",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.statistic",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.threshold",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.__is_block__",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.alarm_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.alarm_description",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.alarm_name",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.comparison_operator",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.dimensions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.dimensions.DBInstanceIdentifier",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.evaluation_periods",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.insufficient_data_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.metric_name",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.namespace",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.ok_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.period",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.statistic",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.threshold",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.__is_block__",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.address",
+      "target": "46007776::output.hostname",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.allocated_storage",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.auto_minor_version_upgrade",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.backup_retention_period",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.backup_window",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.copy_tags_to_snapshot",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.db_subnet_group_name",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.deletion_protection",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.enabled_cloudwatch_logs_exports",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.endpoint",
+      "target": "46007776::output.endpoint",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.engine",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.engine_version",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.final_snapshot_identifier",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.hosted_zone_id",
+      "target": "46007776::output.hosted_zone_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.id",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu.dimensions.DBInstanceIdentifier",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.id",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.dimensions.DBInstanceIdentifier",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.id",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.dimensions.DBInstanceIdentifier",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.id",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.dimensions.DBInstanceIdentifier",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.id",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.dimensions.DBInstanceIdentifier",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.id",
+      "target": "46007776::output.id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.identifier",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.instance_class",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.iops",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.maintenance_window",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.monitoring_interval",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.monitoring_role_arn",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.multi_az",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.name",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.parameter_group_name",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.password",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.port",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.port",
+      "target": "46007776::output.port",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.skip_final_snapshot",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.snapshot_identifier",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.storage_encrypted",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.storage_type",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.tags",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.username",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_db_instance.postgresql.vpc_security_group_ids",
+      "target": "46007776::aws_db_instance.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_iam_role.enhanced_monitoring.__is_block__",
+      "target": "46007776::aws_iam_role.enhanced_monitoring",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_iam_role.enhanced_monitoring.arn",
+      "target": "46007776::aws_db_instance.postgresql.monitoring_role_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_iam_role.enhanced_monitoring.assume_role_policy",
+      "target": "46007776::aws_iam_role.enhanced_monitoring",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_iam_role.enhanced_monitoring.name",
+      "target": "46007776::aws_iam_role.enhanced_monitoring",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_iam_role.enhanced_monitoring.name",
+      "target": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring.__is_block__",
+      "target": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring.policy_arn",
+      "target": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring.role",
+      "target": "46007776::aws_iam_role_policy_attachment.enhanced_monitoring",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_security_group.postgresql.__is_block__",
+      "target": "46007776::aws_security_group.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_security_group.postgresql.id",
+      "target": "46007776::aws_db_instance.postgresql.vpc_security_group_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_security_group.postgresql.id",
+      "target": "46007776::output.database_security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_security_group.postgresql.tags",
+      "target": "46007776::aws_security_group.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::aws_security_group.postgresql.vpc_id",
+      "target": "46007776::aws_security_group.postgresql",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::data.aws_iam_policy_document.enhanced_monitoring.__is_block__",
+      "target": "46007776::data.aws_iam_policy_document.enhanced_monitoring",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::data.aws_iam_policy_document.enhanced_monitoring.json",
+      "target": "46007776::aws_iam_role.enhanced_monitoring.assume_role_policy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::data.aws_iam_policy_document.enhanced_monitoring.statement",
+      "target": "46007776::data.aws_iam_policy_document.enhanced_monitoring",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::data.aws_iam_policy_document.enhanced_monitoring.statement.actions",
+      "target": "46007776::data.aws_iam_policy_document.enhanced_monitoring",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::data.aws_iam_policy_document.enhanced_monitoring.statement.effect",
+      "target": "46007776::data.aws_iam_policy_document.enhanced_monitoring",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::data.aws_iam_policy_document.enhanced_monitoring.statement.principals",
+      "target": "46007776::data.aws_iam_policy_document.enhanced_monitoring",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::data.aws_iam_policy_document.enhanced_monitoring.statement.principals.identifiers",
+      "target": "46007776::data.aws_iam_policy_document.enhanced_monitoring",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::data.aws_iam_policy_document.enhanced_monitoring.statement.principals.type",
+      "target": "46007776::data.aws_iam_policy_document.enhanced_monitoring",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.alarm_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu.alarm_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.alarm_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.alarm_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.alarm_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.alarm_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.alarm_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.alarm_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.alarm_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.alarm_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.alarm_cpu_credit_balance_threshold",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.threshold",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.alarm_cpu_threshold",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu.threshold",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.alarm_disk_queue_threshold",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.threshold",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.alarm_free_disk_threshold",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.threshold",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.alarm_free_memory_threshold",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.threshold",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.allocated_storage",
+      "target": "46007776::aws_db_instance.postgresql.allocated_storage",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.auto_minor_version_upgrade",
+      "target": "46007776::aws_db_instance.postgresql.auto_minor_version_upgrade",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.backup_retention_period",
+      "target": "46007776::aws_db_instance.postgresql.backup_retention_period",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.backup_window",
+      "target": "46007776::aws_db_instance.postgresql.backup_window",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.cloudwatch_logs_exports",
+      "target": "46007776::aws_db_instance.postgresql.enabled_cloudwatch_logs_exports",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.copy_tags_to_snapshot",
+      "target": "46007776::aws_db_instance.postgresql.copy_tags_to_snapshot",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.database_identifier",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu.alarm_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.database_identifier",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.alarm_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.database_identifier",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.alarm_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.database_identifier",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.alarm_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.database_identifier",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.alarm_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.database_identifier",
+      "target": "46007776::aws_db_instance.postgresql.identifier",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.database_name",
+      "target": "46007776::aws_db_instance.postgresql.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.database_password",
+      "target": "46007776::aws_db_instance.postgresql.password",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.database_port",
+      "target": "46007776::aws_db_instance.postgresql.port",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.database_username",
+      "target": "46007776::aws_db_instance.postgresql.username",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.deletion_protection",
+      "target": "46007776::aws_db_instance.postgresql.deletion_protection",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.engine_version",
+      "target": "46007776::aws_db_instance.postgresql.engine_version",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.environment",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu.alarm_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.environment",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.alarm_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.environment",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.alarm_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.environment",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.alarm_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.environment",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.alarm_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.environment",
+      "target": "46007776::aws_db_instance.postgresql.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.environment",
+      "target": "46007776::aws_iam_role.enhanced_monitoring.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.environment",
+      "target": "46007776::aws_security_group.postgresql.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.final_snapshot_identifier",
+      "target": "46007776::aws_db_instance.postgresql.final_snapshot_identifier",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.instance_type",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.instance_type",
+      "target": "46007776::aws_db_instance.postgresql.instance_class",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.insufficient_data_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu.insufficient_data_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.insufficient_data_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.insufficient_data_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.insufficient_data_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.insufficient_data_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.insufficient_data_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.insufficient_data_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.insufficient_data_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.insufficient_data_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.iops",
+      "target": "46007776::aws_db_instance.postgresql.iops",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.maintenance_window",
+      "target": "46007776::aws_db_instance.postgresql.maintenance_window",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.monitoring_interval",
+      "target": "46007776::aws_db_instance.postgresql.monitoring_interval",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.monitoring_interval",
+      "target": "46007776::aws_db_instance.postgresql.monitoring_role_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.multi_availability_zone",
+      "target": "46007776::aws_db_instance.postgresql.multi_az",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.ok_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu.ok_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.ok_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_cpu_credits.ok_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.ok_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_free.ok_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.ok_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_disk_queue.ok_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.ok_actions",
+      "target": "46007776::aws_cloudwatch_metric_alarm.database_memory_free.ok_actions",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.parameter_group",
+      "target": "46007776::aws_db_instance.postgresql.parameter_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.project",
+      "target": "46007776::aws_db_instance.postgresql.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.project",
+      "target": "46007776::aws_security_group.postgresql.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.skip_final_snapshot",
+      "target": "46007776::aws_db_instance.postgresql.skip_final_snapshot",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.snapshot_identifier",
+      "target": "46007776::aws_db_instance.postgresql.snapshot_identifier",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.storage_encrypted",
+      "target": "46007776::aws_db_instance.postgresql.storage_encrypted",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.storage_type",
+      "target": "46007776::aws_db_instance.postgresql.storage_type",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.subnet_group",
+      "target": "46007776::aws_db_instance.postgresql.db_subnet_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.tags",
+      "target": "46007776::aws_db_instance.postgresql.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.tags",
+      "target": "46007776::aws_security_group.postgresql.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "46007776::var.vpc_id",
+      "target": "46007776::aws_security_group.postgresql.vpc_id",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "46007776": {
+      "directory": "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/main.tf",
+        "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/outputs.tf",
+        "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/variables.tf",
+        "/home/moazen/IaC/TerraDS/46007776_extract_j4hxbr_n/46007776/versions.tf"
+      ],
+      "variables": [
+        "alarm_actions",
+        "alarm_cpu_credit_balance_threshold",
+        "alarm_cpu_threshold",
+        "alarm_disk_queue_threshold",
+        "alarm_free_disk_threshold",
+        "alarm_free_memory_threshold",
+        "allocated_storage",
+        "auto_minor_version_upgrade",
+        "backup_retention_period",
+        "backup_window",
+        "cloudwatch_logs_exports",
+        "copy_tags_to_snapshot",
+        "database_identifier",
+        "database_name",
+        "database_password",
+        "database_port",
+        "database_username",
+        "deletion_protection",
+        "engine_version",
+        "environment",
+        "final_snapshot_identifier",
+        "instance_type",
+        "insufficient_data_actions",
+        "iops",
+        "maintenance_window",
+        "monitoring_interval",
+        "multi_availability_zone",
+        "ok_actions",
+        "parameter_group",
+        "project",
+        "skip_final_snapshot",
+        "snapshot_identifier",
+        "storage_encrypted",
+        "storage_type",
+        "subnet_group",
+        "tags",
+        "vpc_id"
+      ],
+      "outputs": [
+        "database_security_group_id",
+        "endpoint",
+        "hosted_zone_id",
+        "hostname",
+        "id",
+        "port"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

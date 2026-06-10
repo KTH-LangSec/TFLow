@@ -1,0 +1,8 @@
+{
+  "id": "D007",
+  "queryName": "Destruction guards",
+  "severity": "INFO",
+  "category": "INFO",
+  "descriptionText": "Detects `lifecycle { prevent_destroy = true }` on resources. Terraform refuses to apply a plan that would destroy such a resource.",
+  "platform": "Terraform"
+}

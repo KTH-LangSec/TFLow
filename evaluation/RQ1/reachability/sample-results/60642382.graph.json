@@ -1,0 +1,3801 @@
+{
+  "metadata": {
+    "node_count": 264,
+    "edge_count": 262
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "60642382.r53-alias::aws_route53_record.cdn-alias",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+      "detail": "cdn-alias"
+    },
+    {
+      "id": "60642382.r53-alias::aws_route53_record.cdn-alias.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.r53-alias::aws_route53_record.cdn-alias.alias",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+      "detail": "alias"
+    },
+    {
+      "id": "60642382.r53-alias::aws_route53_record.cdn-alias.alias.evaluate_target_health",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+      "detail": "evaluate_target_health"
+    },
+    {
+      "id": "60642382.r53-alias::aws_route53_record.cdn-alias.alias.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "60642382.r53-alias::aws_route53_record.cdn-alias.alias.zone_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+      "detail": "zone_id"
+    },
+    {
+      "id": "60642382.r53-alias::aws_route53_record.cdn-alias.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "60642382.r53-alias::aws_route53_record.cdn-alias.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+      "detail": "type"
+    },
+    {
+      "id": "60642382.r53-alias::aws_route53_record.cdn-alias.zone_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+      "detail": "zone_id"
+    },
+    {
+      "id": "60642382.r53-alias::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "60642382.r53-alias",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "60642382.r53-alias::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/versions.tf",
+      "detail": "terraform"
+    },
+    {
+      "id": "60642382.r53-alias::var.cdn_hosted_zone_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+      "detail": "var.cdn_hosted_zone_id"
+    },
+    {
+      "id": "60642382.r53-alias::var.domain",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+      "detail": "var.domain"
+    },
+    {
+      "id": "60642382.r53-alias::var.route53_zone_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+      "detail": "var.route53_zone_id"
+    },
+    {
+      "id": "60642382.r53-alias::var.target",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-alias",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+      "detail": "var.target"
+    },
+    {
+      "id": "60642382.r53-cname::aws_route53_record.cdn-cname",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-cname",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+      "detail": "cdn-cname"
+    },
+    {
+      "id": "60642382.r53-cname::aws_route53_record.cdn-cname.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-cname",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.r53-cname::aws_route53_record.cdn-cname.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-cname",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "60642382.r53-cname::aws_route53_record.cdn-cname.records",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-cname",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+      "detail": "records"
+    },
+    {
+      "id": "60642382.r53-cname::aws_route53_record.cdn-cname.ttl",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-cname",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+      "detail": "ttl"
+    },
+    {
+      "id": "60642382.r53-cname::aws_route53_record.cdn-cname.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-cname",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+      "detail": "type"
+    },
+    {
+      "id": "60642382.r53-cname::aws_route53_record.cdn-cname.zone_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-cname",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+      "detail": "zone_id"
+    },
+    {
+      "id": "60642382.r53-cname::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "60642382.r53-cname",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "60642382.r53-cname::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "60642382.r53-cname",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/versions.tf",
+      "detail": "terraform"
+    },
+    {
+      "id": "60642382.r53-cname::var.domain",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-cname",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+      "detail": "var.domain"
+    },
+    {
+      "id": "60642382.r53-cname::var.route53_zone_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-cname",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+      "detail": "var.route53_zone_id"
+    },
+    {
+      "id": "60642382.r53-cname::var.target",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.r53-cname",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+      "detail": "var.target"
+    },
+    {
+      "id": "60642382.site-main::__semantic_source__.file.7c429be0cb55",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "file"
+    },
+    {
+      "id": "60642382.site-main::__semantic_source__.file.fff86bd4b3e2",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "file"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "website_cdn"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.aliases",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "aliases"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.arn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/outputs.tf",
+      "detail": "aws_cloudfront_distribution.website_cdn.arn"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "custom_error_response"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response.error_caching_min_ttl",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "error_caching_min_ttl"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response.error_code",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "error_code"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response.response_code",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "response_code"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response.response_page_path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "response_page_path"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "default_cache_behavior"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "__comments__"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.allowed_methods",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "allowed_methods"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.cached_methods",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "cached_methods"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.compress",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "compress"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.default_ttl",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "default_ttl"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "forwarded_values"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.cookies",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "cookies"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.cookies.forward",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "forward"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.query_string",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "query_string"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.max_ttl",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "max_ttl"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.min_ttl",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "min_ttl"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.target_origin_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "target_origin_id"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.trusted_signers",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "trusted_signers"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.viewer_protocol_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "viewer_protocol_policy"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_root_object",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "default_root_object"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.domain_name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/outputs.tf",
+      "detail": "aws_cloudfront_distribution.website_cdn.domain_name"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "enabled"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.hosted_zone_id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/outputs.tf",
+      "detail": "aws_cloudfront_distribution.website_cdn.hosted_zone_id"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.http_version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "http_version"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/outputs.tf",
+      "detail": "aws_cloudfront_distribution.website_cdn.id"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.is_ipv6_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "is_ipv6_enabled"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "origin"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_header",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "custom_header"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_header.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_header.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "custom_origin_config"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.http_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "http_port"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.https_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "https_port"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.origin_protocol_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "origin_protocol_policy"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.origin_ssl_protocols",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "origin_ssl_protocols"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.domain_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "domain_name"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.origin_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "origin_id"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.price_class",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "price_class"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.restrictions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "restrictions"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.restrictions.geo_restriction",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "geo_restriction"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.restrictions.geo_restriction.restriction_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "restriction_type"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.viewer_certificate",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "viewer_certificate"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.viewer_certificate.acm_certificate_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "acm_certificate_arn"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.viewer_certificate.minimum_protocol_version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "minimum_protocol_version"
+    },
+    {
+      "id": "60642382.site-main::aws_cloudfront_distribution.website_cdn.viewer_certificate.ssl_support_method",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "ssl_support_method"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "site_deployer_policy"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy.site_deployer_policy.0.arn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "aws_iam_policy.site_deployer_policy.0.arn"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy.site_deployer_policy.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy.site_deployer_policy.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "count"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy.site_deployer_policy.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "description"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy.site_deployer_policy.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy.site_deployer_policy.path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "path"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy.site_deployer_policy.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "site-deployer-attach-user-policy"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "count"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.policy_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "policy_arn"
+    },
+    {
+      "id": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.users",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "users"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "website_bucket"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "__comments__"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.arn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/outputs.tf",
+      "detail": "aws_s3_bucket.website_bucket.arn"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "bucket"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.force_destroy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "force_destroy"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "aws_s3_bucket.website_bucket.id"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.website",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "website"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.website.error_document",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "error_document"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.website.index_document",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "index_document"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.website.routing_rules",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "routing_rules"
+    },
+    {
+      "id": "60642382.site-main::aws_s3_bucket.website_bucket.website_endpoint",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "aws_s3_bucket.website_bucket.website_endpoint"
+    },
+    {
+      "id": "60642382.site-main::data.template_file.bucket_policy",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "bucket_policy"
+    },
+    {
+      "id": "60642382.site-main::data.template_file.bucket_policy.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.site-main::data.template_file.bucket_policy.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "60642382.site-main::data.template_file.bucket_policy.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "template"
+    },
+    {
+      "id": "60642382.site-main::data.template_file.bucket_policy.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "60642382.site-main::data.template_file.bucket_policy.vars.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "bucket"
+    },
+    {
+      "id": "60642382.site-main::data.template_file.bucket_policy.vars.secret",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "secret"
+    },
+    {
+      "id": "60642382.site-main::data.template_file.deployer_role_policy_file",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "deployer_role_policy_file"
+    },
+    {
+      "id": "60642382.site-main::data.template_file.deployer_role_policy_file.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.site-main::data.template_file.deployer_role_policy_file.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "60642382.site-main::data.template_file.deployer_role_policy_file.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "template"
+    },
+    {
+      "id": "60642382.site-main::data.template_file.deployer_role_policy_file.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "60642382.site-main::data.template_file.deployer_role_policy_file.vars.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "bucket"
+    },
+    {
+      "id": "60642382.site-main::deployer_role_policy.json",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "deployer_role_policy.json"
+    },
+    {
+      "id": "60642382.site-main::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "60642382.site-main",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "60642382.site-main::local.tags",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "local.tags"
+    },
+    {
+      "id": "60642382.site-main::output.website_bucket_arn",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/outputs.tf",
+      "detail": "website_bucket_arn"
+    },
+    {
+      "id": "60642382.site-main::output.website_bucket_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/outputs.tf",
+      "detail": "website_bucket_id"
+    },
+    {
+      "id": "60642382.site-main::output.website_cdn_arn",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/outputs.tf",
+      "detail": "website_cdn_arn"
+    },
+    {
+      "id": "60642382.site-main::output.website_cdn_hostname",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/outputs.tf",
+      "detail": "website_cdn_hostname"
+    },
+    {
+      "id": "60642382.site-main::output.website_cdn_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/outputs.tf",
+      "detail": "website_cdn_id"
+    },
+    {
+      "id": "60642382.site-main::output.website_cdn_zone_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/outputs.tf",
+      "detail": "website_cdn_zone_id"
+    },
+    {
+      "id": "60642382.site-main::path.module",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "path.module"
+    },
+    {
+      "id": "60642382.site-main::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/versions.tf",
+      "detail": "terraform"
+    },
+    {
+      "id": "60642382.site-main::var.acm-certificate-arn",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.acm-certificate-arn"
+    },
+    {
+      "id": "60642382.site-main::var.bucket_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.bucket_name"
+    },
+    {
+      "id": "60642382.site-main::var.default-root-object",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.default-root-object"
+    },
+    {
+      "id": "60642382.site-main::var.deployer",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.deployer"
+    },
+    {
+      "id": "60642382.site-main::var.domain",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.domain"
+    },
+    {
+      "id": "60642382.site-main::var.duplicate-content-penalty-secret",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.duplicate-content-penalty-secret"
+    },
+    {
+      "id": "60642382.site-main::var.force_destroy",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.force_destroy"
+    },
+    {
+      "id": "60642382.site-main::var.forward-query-string",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.forward-query-string"
+    },
+    {
+      "id": "60642382.site-main::var.ipv6",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.ipv6"
+    },
+    {
+      "id": "60642382.site-main::var.log_bucket",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.log_bucket"
+    },
+    {
+      "id": "60642382.site-main::var.log_bucket_prefix",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.log_bucket_prefix"
+    },
+    {
+      "id": "60642382.site-main::var.minimum_client_tls_protocol_version",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.minimum_client_tls_protocol_version"
+    },
+    {
+      "id": "60642382.site-main::var.not-found-response-code",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.not-found-response-code"
+    },
+    {
+      "id": "60642382.site-main::var.not-found-response-path",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.not-found-response-path"
+    },
+    {
+      "id": "60642382.site-main::var.price_class",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.price_class"
+    },
+    {
+      "id": "60642382.site-main::var.region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/variables.tf",
+      "detail": "region"
+    },
+    {
+      "id": "60642382.site-main::var.routing_rules",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.routing_rules"
+    },
+    {
+      "id": "60642382.site-main::var.tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/variables.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "60642382.site-main::var.trusted_signers",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "var.trusted_signers"
+    },
+    {
+      "id": "60642382.site-main::website_bucket_policy.json",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-main",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+      "detail": "website_bucket_policy.json"
+    },
+    {
+      "id": "60642382.site-redirect::__semantic_source__.file.5fceb5e0a131",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "file"
+    },
+    {
+      "id": "60642382.site-redirect::__semantic_source__.file.fff86bd4b3e2",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "file"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "website_cdn"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.aliases",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "aliases"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.custom_error_response",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "custom_error_response"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.custom_error_response.error_caching_min_ttl",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "error_caching_min_ttl"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.custom_error_response.error_code",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "error_code"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.custom_error_response.response_code",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "response_code"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.custom_error_response.response_page_path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "response_page_path"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "default_cache_behavior"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "__comments__"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.allowed_methods",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "allowed_methods"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.cached_methods",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "cached_methods"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.compress",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "compress"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.default_ttl",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "default_ttl"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "forwarded_values"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.cookies",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "cookies"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.cookies.forward",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "forward"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.query_string",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "query_string"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.max_ttl",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "max_ttl"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.min_ttl",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "min_ttl"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.target_origin_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "target_origin_id"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.viewer_protocol_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "viewer_protocol_policy"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_root_object",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "default_root_object"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.domain_name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/outputs.tf",
+      "detail": "aws_cloudfront_distribution.website_cdn.domain_name"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "enabled"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.hosted_zone_id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/outputs.tf",
+      "detail": "aws_cloudfront_distribution.website_cdn.hosted_zone_id"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.http_version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "http_version"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.is_ipv6_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "is_ipv6_enabled"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "origin"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_header",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "custom_header"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_header.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_header.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "custom_origin_config"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.http_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "http_port"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.https_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "https_port"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.origin_protocol_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "origin_protocol_policy"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.origin_ssl_protocols",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "origin_ssl_protocols"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.domain_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "domain_name"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.origin_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "origin_id"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.price_class",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "price_class"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.restrictions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "restrictions"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.restrictions.geo_restriction",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "geo_restriction"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.restrictions.geo_restriction.restriction_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "restriction_type"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.viewer_certificate",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "viewer_certificate"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.viewer_certificate.acm_certificate_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "acm_certificate_arn"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.viewer_certificate.minimum_protocol_version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "minimum_protocol_version"
+    },
+    {
+      "id": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.viewer_certificate.ssl_support_method",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "ssl_support_method"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "site_deployer_policy"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.0.arn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "aws_iam_policy.site_deployer_policy.0.arn"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "count"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "description"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "path"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "staging-site-deployer-attach-user-policy"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "count"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "name"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.policy_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "policy_arn"
+    },
+    {
+      "id": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.users",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "users"
+    },
+    {
+      "id": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "website_bucket"
+    },
+    {
+      "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "__comments__"
+    },
+    {
+      "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "value"
+    },
+    {
+      "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "bucket"
+    },
+    {
+      "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "aws_s3_bucket.website_bucket.id"
+    },
+    {
+      "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "policy"
+    },
+    {
+      "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.website",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "website"
+    },
+    {
+      "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.website.redirect_all_requests_to",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "redirect_all_requests_to"
+    },
+    {
+      "id": "60642382.site-redirect::aws_s3_bucket.website_bucket.website_endpoint",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "aws_s3_bucket.website_bucket.website_endpoint"
+    },
+    {
+      "id": "60642382.site-redirect::data.template_file.bucket_policy",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "bucket_policy"
+    },
+    {
+      "id": "60642382.site-redirect::data.template_file.bucket_policy.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.site-redirect::data.template_file.bucket_policy.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "60642382.site-redirect::data.template_file.bucket_policy.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "template"
+    },
+    {
+      "id": "60642382.site-redirect::data.template_file.bucket_policy.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "60642382.site-redirect::data.template_file.bucket_policy.vars.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "bucket"
+    },
+    {
+      "id": "60642382.site-redirect::data.template_file.bucket_policy.vars.secret",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "secret"
+    },
+    {
+      "id": "60642382.site-redirect::data.template_file.deployer_role_policy_file",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "deployer_role_policy_file"
+    },
+    {
+      "id": "60642382.site-redirect::data.template_file.deployer_role_policy_file.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "60642382.site-redirect::data.template_file.deployer_role_policy_file.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "60642382.site-redirect::data.template_file.deployer_role_policy_file.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "template"
+    },
+    {
+      "id": "60642382.site-redirect::data.template_file.deployer_role_policy_file.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "60642382.site-redirect::data.template_file.deployer_role_policy_file.vars.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "bucket"
+    },
+    {
+      "id": "60642382.site-redirect::deployer_role_policy.json",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "deployer_role_policy.json"
+    },
+    {
+      "id": "60642382.site-redirect::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "60642382.site-redirect",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "60642382.site-redirect::local.tags",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "local.tags"
+    },
+    {
+      "id": "60642382.site-redirect::output.website_cdn_hostname",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/outputs.tf",
+      "detail": "website_cdn_hostname"
+    },
+    {
+      "id": "60642382.site-redirect::output.website_cdn_zone_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/outputs.tf",
+      "detail": "website_cdn_zone_id"
+    },
+    {
+      "id": "60642382.site-redirect::path.module",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "path.module"
+    },
+    {
+      "id": "60642382.site-redirect::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/versions.tf",
+      "detail": "terraform"
+    },
+    {
+      "id": "60642382.site-redirect::var.acm-certificate-arn",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "var.acm-certificate-arn"
+    },
+    {
+      "id": "60642382.site-redirect::var.default_root_object",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "var.default_root_object"
+    },
+    {
+      "id": "60642382.site-redirect::var.deployer",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "var.deployer"
+    },
+    {
+      "id": "60642382.site-redirect::var.domain",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "var.domain"
+    },
+    {
+      "id": "60642382.site-redirect::var.duplicate-content-penalty-secret",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "var.duplicate-content-penalty-secret"
+    },
+    {
+      "id": "60642382.site-redirect::var.ipv6",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "var.ipv6"
+    },
+    {
+      "id": "60642382.site-redirect::var.log_bucket",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "var.log_bucket"
+    },
+    {
+      "id": "60642382.site-redirect::var.log_bucket_prefix",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "var.log_bucket_prefix"
+    },
+    {
+      "id": "60642382.site-redirect::var.minimum_client_tls_protocol_version",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "var.minimum_client_tls_protocol_version"
+    },
+    {
+      "id": "60642382.site-redirect::var.price_class",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "var.price_class"
+    },
+    {
+      "id": "60642382.site-redirect::var.region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/variables.tf",
+      "detail": "region"
+    },
+    {
+      "id": "60642382.site-redirect::var.tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/variables.tf",
+      "detail": "tags"
+    },
+    {
+      "id": "60642382.site-redirect::var.target",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "var.target"
+    },
+    {
+      "id": "60642382.site-redirect::website_redirect_bucket_policy.json",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "60642382.site-redirect",
+      "source_file": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+      "detail": "website_redirect_bucket_policy.json"
+    }
+  ],
+  "edges": [
+    {
+      "source": "60642382.r53-alias::aws_route53_record.cdn-alias.__is_block__",
+      "target": "60642382.r53-alias::aws_route53_record.cdn-alias",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-alias::aws_route53_record.cdn-alias.alias",
+      "target": "60642382.r53-alias::aws_route53_record.cdn-alias",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-alias::aws_route53_record.cdn-alias.alias.evaluate_target_health",
+      "target": "60642382.r53-alias::aws_route53_record.cdn-alias",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-alias::aws_route53_record.cdn-alias.alias.name",
+      "target": "60642382.r53-alias::aws_route53_record.cdn-alias",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-alias::aws_route53_record.cdn-alias.alias.zone_id",
+      "target": "60642382.r53-alias::aws_route53_record.cdn-alias",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-alias::aws_route53_record.cdn-alias.name",
+      "target": "60642382.r53-alias::aws_route53_record.cdn-alias",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-alias::aws_route53_record.cdn-alias.type",
+      "target": "60642382.r53-alias::aws_route53_record.cdn-alias",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-alias::aws_route53_record.cdn-alias.zone_id",
+      "target": "60642382.r53-alias::aws_route53_record.cdn-alias",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-alias::var.cdn_hosted_zone_id",
+      "target": "60642382.r53-alias::aws_route53_record.cdn-alias.alias.zone_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-alias::var.domain",
+      "target": "60642382.r53-alias::aws_route53_record.cdn-alias.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-alias::var.route53_zone_id",
+      "target": "60642382.r53-alias::aws_route53_record.cdn-alias.zone_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-alias::var.target",
+      "target": "60642382.r53-alias::aws_route53_record.cdn-alias.alias.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-cname::aws_route53_record.cdn-cname.__is_block__",
+      "target": "60642382.r53-cname::aws_route53_record.cdn-cname",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-cname::aws_route53_record.cdn-cname.name",
+      "target": "60642382.r53-cname::aws_route53_record.cdn-cname",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-cname::aws_route53_record.cdn-cname.records",
+      "target": "60642382.r53-cname::aws_route53_record.cdn-cname",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-cname::aws_route53_record.cdn-cname.ttl",
+      "target": "60642382.r53-cname::aws_route53_record.cdn-cname",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-cname::aws_route53_record.cdn-cname.type",
+      "target": "60642382.r53-cname::aws_route53_record.cdn-cname",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-cname::aws_route53_record.cdn-cname.zone_id",
+      "target": "60642382.r53-cname::aws_route53_record.cdn-cname",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-cname::var.domain",
+      "target": "60642382.r53-cname::aws_route53_record.cdn-cname.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-cname::var.route53_zone_id",
+      "target": "60642382.r53-cname::aws_route53_record.cdn-cname.zone_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.r53-cname::var.target",
+      "target": "60642382.r53-cname::aws_route53_record.cdn-cname.records",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::__semantic_source__.file.7c429be0cb55",
+      "target": "60642382.site-main::data.template_file.bucket_policy.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::__semantic_source__.file.fff86bd4b3e2",
+      "target": "60642382.site-main::data.template_file.deployer_role_policy_file.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.__is_block__",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.aliases",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.arn",
+      "target": "60642382.site-main::output.website_cdn_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response.error_caching_min_ttl",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response.error_code",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response.response_code",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response.response_page_path",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.__comments__",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.__comments__.value",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.allowed_methods",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.cached_methods",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.compress",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.default_ttl",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.cookies",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.cookies.forward",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.query_string",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.max_ttl",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.min_ttl",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.target_origin_id",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.trusted_signers",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.viewer_protocol_policy",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_root_object",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.domain_name",
+      "target": "60642382.site-main::output.website_cdn_hostname",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.enabled",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.hosted_zone_id",
+      "target": "60642382.site-main::output.website_cdn_zone_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.http_version",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.id",
+      "target": "60642382.site-main::output.website_cdn_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.is_ipv6_enabled",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_header",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_header.name",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_header.value",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.http_port",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.https_port",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.origin_protocol_policy",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.origin_ssl_protocols",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.domain_name",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.origin_id",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.price_class",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.restrictions",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.restrictions.geo_restriction",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.restrictions.geo_restriction.restriction_type",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.tags",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.viewer_certificate",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.viewer_certificate.acm_certificate_arn",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.viewer_certificate.minimum_protocol_version",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_cloudfront_distribution.website_cdn.viewer_certificate.ssl_support_method",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_iam_policy.site_deployer_policy.0.arn",
+      "target": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.policy_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_iam_policy.site_deployer_policy.__is_block__",
+      "target": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_iam_policy.site_deployer_policy.count",
+      "target": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_iam_policy.site_deployer_policy.description",
+      "target": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_iam_policy.site_deployer_policy.name",
+      "target": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_iam_policy.site_deployer_policy.path",
+      "target": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_iam_policy.site_deployer_policy.policy",
+      "target": "60642382.site-main::aws_iam_policy.site_deployer_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.__is_block__",
+      "target": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.count",
+      "target": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.name",
+      "target": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.policy_arn",
+      "target": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.users",
+      "target": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.__comments__",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.__comments__.value",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.__is_block__",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.arn",
+      "target": "60642382.site-main::output.website_bucket_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.bucket",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.force_destroy",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.id",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.target_origin_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.id",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.origin_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.id",
+      "target": "60642382.site-main::output.website_bucket_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.policy",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.tags",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.website",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.website.error_document",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.website.index_document",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.website.routing_rules",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::aws_s3_bucket.website_bucket.website_endpoint",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.domain_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.bucket_policy.__is_block__",
+      "target": "60642382.site-main::data.template_file.bucket_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.bucket_policy.rendered",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket.policy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.bucket_policy.template",
+      "target": "60642382.site-main::data.template_file.bucket_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.bucket_policy.template",
+      "target": "60642382.site-main::data.template_file.bucket_policy.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.bucket_policy.vars",
+      "target": "60642382.site-main::data.template_file.bucket_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.bucket_policy.vars.bucket",
+      "target": "60642382.site-main::data.template_file.bucket_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.bucket_policy.vars.bucket",
+      "target": "60642382.site-main::data.template_file.bucket_policy.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.bucket_policy.vars.secret",
+      "target": "60642382.site-main::data.template_file.bucket_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.bucket_policy.vars.secret",
+      "target": "60642382.site-main::data.template_file.bucket_policy.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.deployer_role_policy_file.__is_block__",
+      "target": "60642382.site-main::data.template_file.deployer_role_policy_file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.deployer_role_policy_file.rendered",
+      "target": "60642382.site-main::aws_iam_policy.site_deployer_policy.policy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.deployer_role_policy_file.template",
+      "target": "60642382.site-main::data.template_file.deployer_role_policy_file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.deployer_role_policy_file.template",
+      "target": "60642382.site-main::data.template_file.deployer_role_policy_file.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.deployer_role_policy_file.vars",
+      "target": "60642382.site-main::data.template_file.deployer_role_policy_file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.deployer_role_policy_file.vars.bucket",
+      "target": "60642382.site-main::data.template_file.deployer_role_policy_file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::data.template_file.deployer_role_policy_file.vars.bucket",
+      "target": "60642382.site-main::data.template_file.deployer_role_policy_file.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::deployer_role_policy.json",
+      "target": "60642382.site-main::data.template_file.deployer_role_policy_file.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::local.tags",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::local.tags",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::path.module",
+      "target": "60642382.site-main::data.template_file.bucket_policy.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::path.module",
+      "target": "60642382.site-main::data.template_file.deployer_role_policy_file.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.acm-certificate-arn",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.viewer_certificate.acm_certificate_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.bucket_name",
+      "target": "60642382.site-main::aws_iam_policy.site_deployer_policy.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.bucket_name",
+      "target": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.bucket_name",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.bucket_name",
+      "target": "60642382.site-main::data.template_file.bucket_policy.vars.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.bucket_name",
+      "target": "60642382.site-main::data.template_file.deployer_role_policy_file.vars.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.default-root-object",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_root_object",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.deployer",
+      "target": "60642382.site-main::aws_iam_policy.site_deployer_policy.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.deployer",
+      "target": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.deployer",
+      "target": "60642382.site-main::aws_iam_policy_attachment.site-deployer-attach-user-policy.users",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.domain",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.aliases",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.duplicate-content-penalty-secret",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.origin.custom_header.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.duplicate-content-penalty-secret",
+      "target": "60642382.site-main::data.template_file.bucket_policy.vars.secret",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.force_destroy",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket.force_destroy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.forward-query-string",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.query_string",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.ipv6",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.is_ipv6_enabled",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.log_bucket",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket.__comments__.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.log_bucket_prefix",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket.__comments__.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.minimum_client_tls_protocol_version",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.viewer_certificate.minimum_protocol_version",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.not-found-response-code",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response.response_code",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.not-found-response-path",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.custom_error_response.response_page_path",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.price_class",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.price_class",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.routing_rules",
+      "target": "60642382.site-main::aws_s3_bucket.website_bucket.website.routing_rules",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::var.trusted_signers",
+      "target": "60642382.site-main::aws_cloudfront_distribution.website_cdn.default_cache_behavior.trusted_signers",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-main::website_bucket_policy.json",
+      "target": "60642382.site-main::data.template_file.bucket_policy.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::__semantic_source__.file.5fceb5e0a131",
+      "target": "60642382.site-redirect::data.template_file.bucket_policy.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::__semantic_source__.file.fff86bd4b3e2",
+      "target": "60642382.site-redirect::data.template_file.deployer_role_policy_file.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.__is_block__",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.aliases",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.custom_error_response",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.custom_error_response.error_caching_min_ttl",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.custom_error_response.error_code",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.custom_error_response.response_code",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.custom_error_response.response_page_path",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.__comments__",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.__comments__.value",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.allowed_methods",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.cached_methods",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.compress",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.default_ttl",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.cookies",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.cookies.forward",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.forwarded_values.query_string",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.max_ttl",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.min_ttl",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.target_origin_id",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.viewer_protocol_policy",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_root_object",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.domain_name",
+      "target": "60642382.site-redirect::output.website_cdn_hostname",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.enabled",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.hosted_zone_id",
+      "target": "60642382.site-redirect::output.website_cdn_zone_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.http_version",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.is_ipv6_enabled",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_header",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_header.name",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_header.value",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.http_port",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.https_port",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.origin_protocol_policy",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_origin_config.origin_ssl_protocols",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.domain_name",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.origin_id",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.price_class",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.restrictions",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.restrictions.geo_restriction",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.restrictions.geo_restriction.restriction_type",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.tags",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.viewer_certificate",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.viewer_certificate.acm_certificate_arn",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.viewer_certificate.minimum_protocol_version",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.viewer_certificate.ssl_support_method",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.0.arn",
+      "target": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.policy_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.__is_block__",
+      "target": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.count",
+      "target": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.description",
+      "target": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.name",
+      "target": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.path",
+      "target": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.policy",
+      "target": "60642382.site-redirect::aws_iam_policy.site_deployer_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.__is_block__",
+      "target": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.count",
+      "target": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.name",
+      "target": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.policy_arn",
+      "target": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.users",
+      "target": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_s3_bucket.website_bucket.__comments__",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_s3_bucket.website_bucket.__comments__.value",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_s3_bucket.website_bucket.__is_block__",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_s3_bucket.website_bucket.bucket",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_s3_bucket.website_bucket.id",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_cache_behavior.target_origin_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_s3_bucket.website_bucket.id",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.origin_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_s3_bucket.website_bucket.policy",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_s3_bucket.website_bucket.tags",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_s3_bucket.website_bucket.website",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_s3_bucket.website_bucket.website.redirect_all_requests_to",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::aws_s3_bucket.website_bucket.website_endpoint",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.domain_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.bucket_policy.__is_block__",
+      "target": "60642382.site-redirect::data.template_file.bucket_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.bucket_policy.rendered",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket.policy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.bucket_policy.template",
+      "target": "60642382.site-redirect::data.template_file.bucket_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.bucket_policy.template",
+      "target": "60642382.site-redirect::data.template_file.bucket_policy.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.bucket_policy.vars",
+      "target": "60642382.site-redirect::data.template_file.bucket_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.bucket_policy.vars.bucket",
+      "target": "60642382.site-redirect::data.template_file.bucket_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.bucket_policy.vars.bucket",
+      "target": "60642382.site-redirect::data.template_file.bucket_policy.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.bucket_policy.vars.secret",
+      "target": "60642382.site-redirect::data.template_file.bucket_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.bucket_policy.vars.secret",
+      "target": "60642382.site-redirect::data.template_file.bucket_policy.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.deployer_role_policy_file.__is_block__",
+      "target": "60642382.site-redirect::data.template_file.deployer_role_policy_file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.deployer_role_policy_file.rendered",
+      "target": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.policy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.deployer_role_policy_file.template",
+      "target": "60642382.site-redirect::data.template_file.deployer_role_policy_file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.deployer_role_policy_file.template",
+      "target": "60642382.site-redirect::data.template_file.deployer_role_policy_file.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.deployer_role_policy_file.vars",
+      "target": "60642382.site-redirect::data.template_file.deployer_role_policy_file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.deployer_role_policy_file.vars.bucket",
+      "target": "60642382.site-redirect::data.template_file.deployer_role_policy_file",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::data.template_file.deployer_role_policy_file.vars.bucket",
+      "target": "60642382.site-redirect::data.template_file.deployer_role_policy_file.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::deployer_role_policy.json",
+      "target": "60642382.site-redirect::data.template_file.deployer_role_policy_file.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::local.tags",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::local.tags",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::path.module",
+      "target": "60642382.site-redirect::data.template_file.bucket_policy.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::path.module",
+      "target": "60642382.site-redirect::data.template_file.deployer_role_policy_file.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.acm-certificate-arn",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.viewer_certificate.acm_certificate_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.default_root_object",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.default_root_object",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.deployer",
+      "target": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.deployer",
+      "target": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.deployer",
+      "target": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.users",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.domain",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.aliases",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.domain",
+      "target": "60642382.site-redirect::aws_iam_policy.site_deployer_policy.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.domain",
+      "target": "60642382.site-redirect::aws_iam_policy_attachment.staging-site-deployer-attach-user-policy.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.domain",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.domain",
+      "target": "60642382.site-redirect::data.template_file.bucket_policy.vars.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.domain",
+      "target": "60642382.site-redirect::data.template_file.deployer_role_policy_file.vars.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.duplicate-content-penalty-secret",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.origin.custom_header.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.duplicate-content-penalty-secret",
+      "target": "60642382.site-redirect::data.template_file.bucket_policy.vars.secret",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.ipv6",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.is_ipv6_enabled",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.log_bucket",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket.__comments__.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.log_bucket_prefix",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket.__comments__.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.minimum_client_tls_protocol_version",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.viewer_certificate.minimum_protocol_version",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.price_class",
+      "target": "60642382.site-redirect::aws_cloudfront_distribution.website_cdn.price_class",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::var.target",
+      "target": "60642382.site-redirect::aws_s3_bucket.website_bucket.website.redirect_all_requests_to",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "60642382.site-redirect::website_redirect_bucket_policy.json",
+      "target": "60642382.site-redirect::data.template_file.bucket_policy.template",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "60642382.r53-alias": {
+      "directory": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/main.tf",
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/variables.tf",
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-alias/versions.tf"
+      ],
+      "variables": [
+        "cdn_hosted_zone_id",
+        "domain",
+        "route53_zone_id",
+        "target"
+      ],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": []
+    },
+    "60642382.r53-cname": {
+      "directory": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/main.tf",
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/variables.tf",
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/r53-cname/versions.tf"
+      ],
+      "variables": [
+        "domain",
+        "route53_zone_id",
+        "target"
+      ],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": []
+    },
+    "60642382.site-main": {
+      "directory": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/main.tf",
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/outputs.tf",
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/variables.tf",
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-main/versions.tf"
+      ],
+      "variables": [
+        "acm-certificate-arn",
+        "bucket_name",
+        "default-root-object",
+        "deployer",
+        "domain",
+        "duplicate-content-penalty-secret",
+        "force_destroy",
+        "forward-query-string",
+        "ipv6",
+        "minimum_client_tls_protocol_version",
+        "not-found-response-code",
+        "not-found-response-path",
+        "price_class",
+        "region",
+        "routing_rules",
+        "tags",
+        "trusted_signers"
+      ],
+      "outputs": [
+        "website_bucket_arn",
+        "website_bucket_id",
+        "website_cdn_arn",
+        "website_cdn_hostname",
+        "website_cdn_id",
+        "website_cdn_zone_id"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    },
+    "60642382.site-redirect": {
+      "directory": "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/main.tf",
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/outputs.tf",
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/variables.tf",
+        "/home/moazen/IaC/TerraDS/60642382_extract_l6g4n0bc/60642382/site-redirect/versions.tf"
+      ],
+      "variables": [
+        "acm-certificate-arn",
+        "default_root_object",
+        "deployer",
+        "domain",
+        "duplicate-content-penalty-secret",
+        "ipv6",
+        "minimum_client_tls_protocol_version",
+        "price_class",
+        "region",
+        "tags",
+        "target"
+      ],
+      "outputs": [
+        "website_cdn_hostname",
+        "website_cdn_zone_id"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

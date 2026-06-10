@@ -1,0 +1,113 @@
+{
+  "app_id": "56541073",
+  "reachability_summary": "/home/moazen/IaC/dfanalysis/results/56541073.graph.reachability.json",
+  "totals": {
+    "source_node_count": 385,
+    "sink_node_count": 126
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 35,
+      "sink_node_count": 37,
+      "reachable": true,
+      "path_count": 109,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 103,
+          "file_input": 6
+        },
+        "sink": {
+          "resource": 109
+        }
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 42,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 2,
+      "sink_node_count": 37,
+      "reachable": true,
+      "path_count": 2,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "policy_artifact": 2
+        },
+        "sink": {
+          "resource": 2
+        }
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 102,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 102,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 60,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 42,
+      "sink_node_count": 15,
+      "reachable": true,
+      "path_count": 59,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 51,
+          "file_input": 5,
+          "data": 3
+        },
+        "sink": {
+          "output": 59
+        }
+      }
+    },
+    {
+      "id": "5.2",
+      "source_node_count": 0,
+      "sink_node_count": 37,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    }
+  ]
+}

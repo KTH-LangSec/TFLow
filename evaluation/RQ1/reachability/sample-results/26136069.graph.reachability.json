@@ -1,0 +1,380 @@
+{
+  "metadata": {
+    "generated_at": "2026-05-22T16:40:00.577088+00:00",
+    "node_count": 35,
+    "edge_count": 30
+  },
+  "config_path": "/home/moazen/IaC/dfanalysis/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 7,
+      "sink_node_count": 7,
+      "reachable": true,
+      "path_count": 4,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 4
+        },
+        "sink": {
+          "resource": 4
+        }
+      },
+      "paths": [
+        {
+          "source": "26136069::var.bucket_name",
+          "sink": "26136069::aws_s3_bucket.prod",
+          "nodes": [
+            {
+              "id": "26136069::var.bucket_name",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            },
+            {
+              "id": "26136069::aws_s3_bucket.prod.bucket",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            },
+            {
+              "id": "26136069::aws_s3_bucket.prod",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            }
+          ]
+        },
+        {
+          "source": "26136069::var.bucket_name",
+          "sink": "26136069::aws_s3_bucket.prod",
+          "nodes": [
+            {
+              "id": "26136069::var.bucket_name",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            },
+            {
+              "id": "26136069::aws_s3_bucket.prod.policy",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            },
+            {
+              "id": "26136069::aws_s3_bucket.prod",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            }
+          ]
+        },
+        {
+          "source": "26136069::var.test_account_id",
+          "sink": "26136069::aws_s3_bucket.prod",
+          "nodes": [
+            {
+              "id": "26136069::var.test_account_id",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            },
+            {
+              "id": "26136069::aws_s3_bucket.prod.policy",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            },
+            {
+              "id": "26136069::aws_s3_bucket.prod",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            }
+          ]
+        },
+        {
+          "source": "26136069::var.subnet_numbers",
+          "sink": "26136069::aws_subnet.example",
+          "nodes": [
+            {
+              "id": "26136069::var.subnet_numbers",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            },
+            {
+              "id": "26136069::aws_subnet.example.for_each",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            },
+            {
+              "id": "26136069::aws_subnet.example",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        }
+      ],
+      "source_node_count": 7,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "policy_artifact"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 1,
+      "sink_node_count": 7,
+      "reachable": true,
+      "path_count": 1,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "policy_artifact": 1
+        },
+        "sink": {
+          "resource": 1
+        }
+      },
+      "paths": [
+        {
+          "source": "26136069::aws_s3_bucket.prod.policy",
+          "sink": "26136069::aws_s3_bucket.prod",
+          "nodes": [
+            {
+              "id": "26136069::aws_s3_bucket.prod.policy",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            },
+            {
+              "id": "26136069::aws_s3_bucket.prod",
+              "source_file": "26136069_extract_bkcuyj6z/26136069/example.tf",
+              "module_path": "26136069"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 7,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "module_output"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 7,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "module_output"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "depends_on"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "data"
+        },
+        {
+          "kind": "variable"
+        },
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        },
+        {
+          "kind": "log_artifact"
+        }
+      ],
+      "source_node_count": 7,
+      "sink_node_count": 1,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "5.2",
+      "sources": [
+        {
+          "kind": "tfstate_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "resource"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 7,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "2.3"
+  ]
+}

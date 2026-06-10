@@ -1,0 +1,5440 @@
+{
+  "metadata": {
+    "node_count": 356,
+    "edge_count": 401
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "56287792::__semantic_source__.file.1704511ee919",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.17f8c5c003fa",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/validator.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.30a33ab6927d",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/user-data.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.5526b526095f",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/ssh_authorized_keys.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.62410cc78810",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.65cca68bc407",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/manage_etc_hosts.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.6b17910d429a",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.737033541e75",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/hostname.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.75483a566d29",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/write_files.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.85723349cdf7",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.9466c047a8b1",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/users.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.afd21862a6e4",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.b2bc8a146e6a",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.bfa6dfec2d4d",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.dda9fa365316",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.e7b89ca6b3c9",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::__semantic_source__.file.ef4d873b7762",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/units.tf",
+      "detail": "file"
+    },
+    {
+      "id": "56287792::data.template_file.coreos",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "coreos"
+    },
+    {
+      "id": "56287792::data.template_file.coreos.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.coreos.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "56287792::data.template_file.coreos.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.coreos.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.coreos.vars.etcd2",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "etcd2"
+    },
+    {
+      "id": "56287792::data.template_file.coreos.vars.flannel",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "flannel"
+    },
+    {
+      "id": "56287792::data.template_file.coreos.vars.fleet",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "fleet"
+    },
+    {
+      "id": "56287792::data.template_file.coreos.vars.locksmith",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "locksmith"
+    },
+    {
+      "id": "56287792::data.template_file.coreos.vars.units",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "units"
+    },
+    {
+      "id": "56287792::data.template_file.coreos.vars.update",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "update"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.rendered",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "data.template_file.etcd2.rendered"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.advertise-client-urls",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "advertise-client-urls"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.cert-file",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "cert-file"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.client-cert-auth",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "client-cert-auth"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.cors",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "cors"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.data-dir",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "data-dir"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.debug",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "debug"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.discovery",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "discovery"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.discovery-fallback",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "discovery-fallback"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.discovery-proxy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "discovery-proxy"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.discovery-srv",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "discovery-srv"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.election-timeout",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "election-timeout"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.heartbeat-interval",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "heartbeat-interval"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.initial-advertise-peer-urls",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "initial-advertise-peer-urls"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.initial-cluster",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "initial-cluster"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.initial-cluster-state",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "initial-cluster-state"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.initial-cluster-token",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "initial-cluster-token"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.key-file",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "key-file"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.listen-client-urls",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "listen-client-urls"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.listen-peer-urls",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "listen-peer-urls"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.log-package-levels",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "log-package-levels"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.max-snapshots",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "max-snapshots"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.max-wals",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "max-wals"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "name"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.peer-cert-file",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "peer-cert-file"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.peer-client-cert-auth",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "peer-client-cert-auth"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.peer-key-file",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "peer-key-file"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.peer-trusted-ca-file",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "peer-trusted-ca-file"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.proxy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "proxy"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.proxy-dial-timeout",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "proxy-dial-timeout"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.proxy-failure-wait",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "proxy-failure-wait"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.proxy-read-timeout",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "proxy-read-timeout"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.proxy-refresh-interval",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "proxy-refresh-interval"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.proxy-write-timeout",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "proxy-write-timeout"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.snapshot-count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "snapshot-count"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2.vars.trusted-ca-file",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "trusted-ca-file"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2_unit",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_unit"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2_unit.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2_unit.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2_unit.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2_unit.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2_unit.vars.drop-ins",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "drop-ins"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2_unit.vars.enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "enabled"
+    },
+    {
+      "id": "56287792::data.template_file.etcd2_unit.vars.service",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "service"
+    },
+    {
+      "id": "56287792::data.template_file.flannel",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel"
+    },
+    {
+      "id": "56287792::data.template_file.flannel.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.flannel.rendered",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "data.template_file.flannel.rendered"
+    },
+    {
+      "id": "56287792::data.template_file.flannel.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.flannel.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.flannel.vars.etcd-certfile",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "etcd-certfile"
+    },
+    {
+      "id": "56287792::data.template_file.flannel.vars.etcd-endpoints",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "etcd-endpoints"
+    },
+    {
+      "id": "56287792::data.template_file.flannel.vars.etcd-keyfile",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "etcd-keyfile"
+    },
+    {
+      "id": "56287792::data.template_file.flannel.vars.etcd-prefix",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "etcd-prefix"
+    },
+    {
+      "id": "56287792::data.template_file.flannel.vars.interface",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "interface"
+    },
+    {
+      "id": "56287792::data.template_file.flannel.vars.ip-masq",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "ip-masq"
+    },
+    {
+      "id": "56287792::data.template_file.flannel.vars.public-ip",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "public-ip"
+    },
+    {
+      "id": "56287792::data.template_file.flannel.vars.subnet-file",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "subnet-file"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_config",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_config"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_config.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_config.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_config.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_config.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_config.vars.config",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "config"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_unit",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_unit"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_unit.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_unit.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_unit.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_unit.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_unit.vars.drop-ins",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "drop-ins"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_unit.vars.enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "enabled"
+    },
+    {
+      "id": "56287792::data.template_file.flannel_unit.vars.service",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "service"
+    },
+    {
+      "id": "56287792::data.template_file.fleet",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.rendered",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "data.template_file.fleet.rendered"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.vars.agent_ttl",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "agent_ttl"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.vars.engine_reconcile_interval",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "engine_reconcile_interval"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.vars.etcd_certfile",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "etcd_certfile"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.vars.etcd_key_prefix",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "etcd_key_prefix"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.vars.etcd_keyfile",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "etcd_keyfile"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.vars.etcd_request_timeout",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "etcd_request_timeout"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.vars.etcd_servers",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "etcd_servers"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.vars.metadata",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "metadata"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.vars.public_ip",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "public_ip"
+    },
+    {
+      "id": "56287792::data.template_file.fleet.vars.verbosity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "verbosity"
+    },
+    {
+      "id": "56287792::data.template_file.fleet_unit",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_unit"
+    },
+    {
+      "id": "56287792::data.template_file.fleet_unit.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.fleet_unit.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "56287792::data.template_file.fleet_unit.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.fleet_unit.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.fleet_unit.vars.drop-ins",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "drop-ins"
+    },
+    {
+      "id": "56287792::data.template_file.fleet_unit.vars.enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "enabled"
+    },
+    {
+      "id": "56287792::data.template_file.fleet_unit.vars.service",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "service"
+    },
+    {
+      "id": "56287792::data.template_file.hostname",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/hostname.tf",
+      "detail": "hostname"
+    },
+    {
+      "id": "56287792::data.template_file.hostname.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/hostname.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.hostname.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/hostname.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "56287792::data.template_file.hostname.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/hostname.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.hostname.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/hostname.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.hostname.vars.hostname",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/hostname.tf",
+      "detail": "hostname"
+    },
+    {
+      "id": "56287792::data.template_file.locksmith",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "locksmith"
+    },
+    {
+      "id": "56287792::data.template_file.locksmith.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.locksmith.rendered",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "data.template_file.locksmith.rendered"
+    },
+    {
+      "id": "56287792::data.template_file.locksmith.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.locksmith.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.locksmith.vars.endpoint",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "endpoint"
+    },
+    {
+      "id": "56287792::data.template_file.locksmith.vars.etcd-certfile",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "etcd-certfile"
+    },
+    {
+      "id": "56287792::data.template_file.locksmith.vars.etcd-keyfile",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "etcd-keyfile"
+    },
+    {
+      "id": "56287792::data.template_file.locksmith.vars.group",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "group"
+    },
+    {
+      "id": "56287792::data.template_file.locksmith.vars.reboot-strategy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "reboot-strategy"
+    },
+    {
+      "id": "56287792::data.template_file.manage_etc_hosts",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/manage_etc_hosts.tf",
+      "detail": "manage_etc_hosts"
+    },
+    {
+      "id": "56287792::data.template_file.manage_etc_hosts.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/manage_etc_hosts.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.manage_etc_hosts.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/manage_etc_hosts.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "56287792::data.template_file.manage_etc_hosts.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/manage_etc_hosts.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.manage_etc_hosts.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/manage_etc_hosts.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.manage_etc_hosts.vars.manage_etc_hosts",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/manage_etc_hosts.tf",
+      "detail": "manage_etc_hosts"
+    },
+    {
+      "id": "56287792::data.template_file.preformatted-user-data",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "preformatted-user-data"
+    },
+    {
+      "id": "56287792::data.template_file.preformatted-user-data.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.preformatted-user-data.rendered",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "rendered"
+    },
+    {
+      "id": "56287792::data.template_file.preformatted-user-data.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.preformatted-user-data.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.preformatted-user-data.vars.coreos",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "coreos"
+    },
+    {
+      "id": "56287792::data.template_file.preformatted-user-data.vars.hostname",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "hostname"
+    },
+    {
+      "id": "56287792::data.template_file.preformatted-user-data.vars.manage_etc_hosts",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "manage_etc_hosts"
+    },
+    {
+      "id": "56287792::data.template_file.preformatted-user-data.vars.ssh_authorized_keys",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "ssh_authorized_keys"
+    },
+    {
+      "id": "56287792::data.template_file.preformatted-user-data.vars.users",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "users"
+    },
+    {
+      "id": "56287792::data.template_file.preformatted-user-data.vars.write_files",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "write_files"
+    },
+    {
+      "id": "56287792::data.template_file.ssh_authorized_keys",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/ssh_authorized_keys.tf",
+      "detail": "ssh_authorized_keys"
+    },
+    {
+      "id": "56287792::data.template_file.ssh_authorized_keys.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/ssh_authorized_keys.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.ssh_authorized_keys.rendered",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "data.template_file.ssh_authorized_keys.rendered"
+    },
+    {
+      "id": "56287792::data.template_file.ssh_authorized_keys.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/ssh_authorized_keys.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.ssh_authorized_keys.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/ssh_authorized_keys.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.ssh_authorized_keys.vars.ssh_authorized_keys",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/ssh_authorized_keys.tf",
+      "detail": "ssh_authorized_keys"
+    },
+    {
+      "id": "56287792::data.template_file.units",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/units.tf",
+      "detail": "units"
+    },
+    {
+      "id": "56287792::data.template_file.units.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/units.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.units.rendered",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "data.template_file.units.rendered"
+    },
+    {
+      "id": "56287792::data.template_file.units.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/units.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.units.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/units.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.units.vars.etcd2_unit",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/units.tf",
+      "detail": "etcd2_unit"
+    },
+    {
+      "id": "56287792::data.template_file.units.vars.flannel_unit",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/units.tf",
+      "detail": "flannel_unit"
+    },
+    {
+      "id": "56287792::data.template_file.units.vars.fleet_unit",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/units.tf",
+      "detail": "fleet_unit"
+    },
+    {
+      "id": "56287792::data.template_file.units.vars.units",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/units.tf",
+      "detail": "units"
+    },
+    {
+      "id": "56287792::data.template_file.update",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "update"
+    },
+    {
+      "id": "56287792::data.template_file.update.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.update.rendered",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "data.template_file.update.rendered"
+    },
+    {
+      "id": "56287792::data.template_file.update.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.update.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.update.vars.group",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "group"
+    },
+    {
+      "id": "56287792::data.template_file.update.vars.reboot-strategy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "reboot-strategy"
+    },
+    {
+      "id": "56287792::data.template_file.update.vars.server",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "server"
+    },
+    {
+      "id": "56287792::data.template_file.user-data",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/user-data.tf",
+      "detail": "user-data"
+    },
+    {
+      "id": "56287792::data.template_file.user-data.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/user-data.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.user-data.rendered",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/outputs.tf",
+      "detail": "data.template_file.user-data.rendered"
+    },
+    {
+      "id": "56287792::data.template_file.user-data.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/user-data.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.user-data.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/user-data.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.user-data.vars.preformatted-user-data",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/user-data.tf",
+      "detail": "preformatted-user-data"
+    },
+    {
+      "id": "56287792::data.template_file.users",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/users.tf",
+      "detail": "users"
+    },
+    {
+      "id": "56287792::data.template_file.users.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/users.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.users.rendered",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "data.template_file.users.rendered"
+    },
+    {
+      "id": "56287792::data.template_file.users.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/users.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.users.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/users.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.users.vars.users",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/users.tf",
+      "detail": "users"
+    },
+    {
+      "id": "56287792::data.template_file.write_files",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/write_files.tf",
+      "detail": "write_files"
+    },
+    {
+      "id": "56287792::data.template_file.write_files.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/write_files.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::data.template_file.write_files.rendered",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "data.template_file.write_files.rendered"
+    },
+    {
+      "id": "56287792::data.template_file.write_files.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/write_files.tf",
+      "detail": "template"
+    },
+    {
+      "id": "56287792::data.template_file.write_files.vars",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/write_files.tf",
+      "detail": "vars"
+    },
+    {
+      "id": "56287792::data.template_file.write_files.vars.write_files",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/write_files.tf",
+      "detail": "write_files"
+    },
+    {
+      "id": "56287792::data.yml",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+      "detail": "data.yml"
+    },
+    {
+      "id": "56287792::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "56287792",
+      "source_file": null,
+      "detail": "root"
+    },
+    {
+      "id": "56287792::manage_etc_hosts.yml",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/manage_etc_hosts.tf",
+      "detail": "manage_etc_hosts.yml"
+    },
+    {
+      "id": "56287792::null_resource.validator",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/validator.tf",
+      "detail": "validator"
+    },
+    {
+      "id": "56287792::null_resource.validator.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/validator.tf",
+      "detail": "__is_block__"
+    },
+    {
+      "id": "56287792::null_resource.validator.provisioner.local-exec",
+      "kind": "local_exec",
+      "semantic_role": "sink",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/validator.tf",
+      "detail": "local-exec"
+    },
+    {
+      "id": "56287792::null_resource.validator.triggers",
+      "kind": "null_resource_triggers",
+      "semantic_role": "sink",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/validator.tf",
+      "detail": "triggers"
+    },
+    {
+      "id": "56287792::null_resource.validator.triggers.user-data",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/validator.tf",
+      "detail": "user-data"
+    },
+    {
+      "id": "56287792::null_resource.validator.triggers.validator-contents",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/validator.tf",
+      "detail": "validator-contents"
+    },
+    {
+      "id": "56287792::output.enable_etcd2",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "enable_etcd2"
+    },
+    {
+      "id": "56287792::output.enable_flannel",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "enable_flannel"
+    },
+    {
+      "id": "56287792::output.enable_fleet",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "enable_fleet"
+    },
+    {
+      "id": "56287792::output.etcd2_advertise-client-urls",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_advertise-client-urls"
+    },
+    {
+      "id": "56287792::output.etcd2_cert-file",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_cert-file"
+    },
+    {
+      "id": "56287792::output.etcd2_client-cert-auth",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_client-cert-auth"
+    },
+    {
+      "id": "56287792::output.etcd2_cors",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_cors"
+    },
+    {
+      "id": "56287792::output.etcd2_data-dir",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_data-dir"
+    },
+    {
+      "id": "56287792::output.etcd2_debug",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_debug"
+    },
+    {
+      "id": "56287792::output.etcd2_discovery",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_discovery"
+    },
+    {
+      "id": "56287792::output.etcd2_discovery-fallback",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_discovery-fallback"
+    },
+    {
+      "id": "56287792::output.etcd2_discovery-proxy",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_discovery-proxy"
+    },
+    {
+      "id": "56287792::output.etcd2_discovery-srv",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_discovery-srv"
+    },
+    {
+      "id": "56287792::output.etcd2_election-timeout",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_election-timeout"
+    },
+    {
+      "id": "56287792::output.etcd2_heartbeat-interval",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_heartbeat-interval"
+    },
+    {
+      "id": "56287792::output.etcd2_initial-advertise-peer-urls",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_initial-advertise-peer-urls"
+    },
+    {
+      "id": "56287792::output.etcd2_initial-cluster",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_initial-cluster"
+    },
+    {
+      "id": "56287792::output.etcd2_initial-cluster-state",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_initial-cluster-state"
+    },
+    {
+      "id": "56287792::output.etcd2_initial-cluster-token",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_initial-cluster-token"
+    },
+    {
+      "id": "56287792::output.etcd2_key-file",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_key-file"
+    },
+    {
+      "id": "56287792::output.etcd2_listen-client-urls",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_listen-client-urls"
+    },
+    {
+      "id": "56287792::output.etcd2_listen-peer-urls",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_listen-peer-urls"
+    },
+    {
+      "id": "56287792::output.etcd2_log-package-levels",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_log-package-levels"
+    },
+    {
+      "id": "56287792::output.etcd2_max-snapshots",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_max-snapshots"
+    },
+    {
+      "id": "56287792::output.etcd2_max-wals",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_max-wals"
+    },
+    {
+      "id": "56287792::output.etcd2_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_name"
+    },
+    {
+      "id": "56287792::output.etcd2_peer-cert-file",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_peer-cert-file"
+    },
+    {
+      "id": "56287792::output.etcd2_peer-client-cert-auth",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_peer-client-cert-auth"
+    },
+    {
+      "id": "56287792::output.etcd2_peer-key-file",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_peer-key-file"
+    },
+    {
+      "id": "56287792::output.etcd2_peer-trusted-ca-file",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_peer-trusted-ca-file"
+    },
+    {
+      "id": "56287792::output.etcd2_proxy",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_proxy"
+    },
+    {
+      "id": "56287792::output.etcd2_proxy-dial-timeout",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_proxy-dial-timeout"
+    },
+    {
+      "id": "56287792::output.etcd2_proxy-failure-wait",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_proxy-failure-wait"
+    },
+    {
+      "id": "56287792::output.etcd2_proxy-read-timeout",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_proxy-read-timeout"
+    },
+    {
+      "id": "56287792::output.etcd2_proxy-refresh-interval",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_proxy-refresh-interval"
+    },
+    {
+      "id": "56287792::output.etcd2_proxy-write-timeout",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_proxy-write-timeout"
+    },
+    {
+      "id": "56287792::output.etcd2_snapshot-count",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_snapshot-count"
+    },
+    {
+      "id": "56287792::output.etcd2_trusted-ca-file",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_trusted-ca-file"
+    },
+    {
+      "id": "56287792::output.flannel_config",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_config"
+    },
+    {
+      "id": "56287792::output.flannel_etcd-certfile",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_etcd-certfile"
+    },
+    {
+      "id": "56287792::output.flannel_etcd-endpoints",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_etcd-endpoints"
+    },
+    {
+      "id": "56287792::output.flannel_etcd-keyfile",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_etcd-keyfile"
+    },
+    {
+      "id": "56287792::output.flannel_etcd-prefix",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_etcd-prefix"
+    },
+    {
+      "id": "56287792::output.flannel_interface",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_interface"
+    },
+    {
+      "id": "56287792::output.flannel_ip-masq",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_ip-masq"
+    },
+    {
+      "id": "56287792::output.flannel_public-ip",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_public-ip"
+    },
+    {
+      "id": "56287792::output.flannel_subnet-file",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_subnet-file"
+    },
+    {
+      "id": "56287792::output.fleet_agent_ttl",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_agent_ttl"
+    },
+    {
+      "id": "56287792::output.fleet_engine_reconcile_interval",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_engine_reconcile_interval"
+    },
+    {
+      "id": "56287792::output.fleet_etcd_cafile",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_etcd_cafile"
+    },
+    {
+      "id": "56287792::output.fleet_etcd_certfile",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_etcd_certfile"
+    },
+    {
+      "id": "56287792::output.fleet_etcd_key_prefix",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_etcd_key_prefix"
+    },
+    {
+      "id": "56287792::output.fleet_etcd_keyfile",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_etcd_keyfile"
+    },
+    {
+      "id": "56287792::output.fleet_etcd_request_timeout",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_etcd_request_timeout"
+    },
+    {
+      "id": "56287792::output.fleet_etcd_servers",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_etcd_servers"
+    },
+    {
+      "id": "56287792::output.fleet_metadata",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_metadata"
+    },
+    {
+      "id": "56287792::output.fleet_public_ip",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_public_ip"
+    },
+    {
+      "id": "56287792::output.fleet_verbosity",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_verbosity"
+    },
+    {
+      "id": "56287792::output.hostname",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/hostname.tf",
+      "detail": "hostname"
+    },
+    {
+      "id": "56287792::output.locksmith_endpoint",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "locksmith_endpoint"
+    },
+    {
+      "id": "56287792::output.locksmith_etcd-certfile",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "locksmith_etcd-certfile"
+    },
+    {
+      "id": "56287792::output.locksmith_etcd-keyfile",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "locksmith_etcd-keyfile"
+    },
+    {
+      "id": "56287792::output.locksmith_group",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "locksmith_group"
+    },
+    {
+      "id": "56287792::output.locksmith_reboot-strategy",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "locksmith_reboot-strategy"
+    },
+    {
+      "id": "56287792::output.manage_etc_hosts",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/manage_etc_hosts.tf",
+      "detail": "manage_etc_hosts"
+    },
+    {
+      "id": "56287792::output.units",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/units.tf",
+      "detail": "units"
+    },
+    {
+      "id": "56287792::output.update_group",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "update_group"
+    },
+    {
+      "id": "56287792::output.update_reboot-strategy",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "update_reboot-strategy"
+    },
+    {
+      "id": "56287792::output.update_server",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "update_server"
+    },
+    {
+      "id": "56287792::output.user-data",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/outputs.tf",
+      "detail": "user-data"
+    },
+    {
+      "id": "56287792::output.users",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/users.tf",
+      "detail": "users"
+    },
+    {
+      "id": "56287792::output.write_files",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/write_files.tf",
+      "detail": "write_files"
+    },
+    {
+      "id": "56287792::path.module",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "path.module"
+    },
+    {
+      "id": "56287792::ssh_authorized_keys.yml",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/ssh_authorized_keys.tf",
+      "detail": "ssh_authorized_keys.yml"
+    },
+    {
+      "id": "56287792::var.enable_etcd2",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "var.enable_etcd2"
+    },
+    {
+      "id": "56287792::var.enable_flannel",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "var.enable_flannel"
+    },
+    {
+      "id": "56287792::var.enable_fleet",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+      "detail": "var.enable_fleet"
+    },
+    {
+      "id": "56287792::var.etcd2_advertise-client-urls",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_advertise-client-urls"
+    },
+    {
+      "id": "56287792::var.etcd2_cert-file",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_cert-file"
+    },
+    {
+      "id": "56287792::var.etcd2_client-cert-auth",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_client-cert-auth"
+    },
+    {
+      "id": "56287792::var.etcd2_cors",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_cors"
+    },
+    {
+      "id": "56287792::var.etcd2_data-dir",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_data-dir"
+    },
+    {
+      "id": "56287792::var.etcd2_debug",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_debug"
+    },
+    {
+      "id": "56287792::var.etcd2_discovery",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_discovery"
+    },
+    {
+      "id": "56287792::var.etcd2_discovery-fallback",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_discovery-fallback"
+    },
+    {
+      "id": "56287792::var.etcd2_discovery-proxy",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_discovery-proxy"
+    },
+    {
+      "id": "56287792::var.etcd2_discovery-srv",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_discovery-srv"
+    },
+    {
+      "id": "56287792::var.etcd2_election-timeout",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_election-timeout"
+    },
+    {
+      "id": "56287792::var.etcd2_heartbeat-interval",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_heartbeat-interval"
+    },
+    {
+      "id": "56287792::var.etcd2_initial-advertise-peer-urls",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_initial-advertise-peer-urls"
+    },
+    {
+      "id": "56287792::var.etcd2_initial-cluster",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_initial-cluster"
+    },
+    {
+      "id": "56287792::var.etcd2_initial-cluster-state",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_initial-cluster-state"
+    },
+    {
+      "id": "56287792::var.etcd2_initial-cluster-token",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_initial-cluster-token"
+    },
+    {
+      "id": "56287792::var.etcd2_key-file",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_key-file"
+    },
+    {
+      "id": "56287792::var.etcd2_listen-client-urls",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_listen-client-urls"
+    },
+    {
+      "id": "56287792::var.etcd2_listen-peer-urls",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_listen-peer-urls"
+    },
+    {
+      "id": "56287792::var.etcd2_log-package-levels",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_log-package-levels"
+    },
+    {
+      "id": "56287792::var.etcd2_max-snapshots",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_max-snapshots"
+    },
+    {
+      "id": "56287792::var.etcd2_max-wals",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_max-wals"
+    },
+    {
+      "id": "56287792::var.etcd2_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_name"
+    },
+    {
+      "id": "56287792::var.etcd2_peer-cert-file",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_peer-cert-file"
+    },
+    {
+      "id": "56287792::var.etcd2_peer-client-cert-auth",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_peer-client-cert-auth"
+    },
+    {
+      "id": "56287792::var.etcd2_peer-key-file",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_peer-key-file"
+    },
+    {
+      "id": "56287792::var.etcd2_peer-trusted-ca-file",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_peer-trusted-ca-file"
+    },
+    {
+      "id": "56287792::var.etcd2_proxy",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_proxy"
+    },
+    {
+      "id": "56287792::var.etcd2_proxy-dial-timeout",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_proxy-dial-timeout"
+    },
+    {
+      "id": "56287792::var.etcd2_proxy-failure-wait",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_proxy-failure-wait"
+    },
+    {
+      "id": "56287792::var.etcd2_proxy-read-timeout",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_proxy-read-timeout"
+    },
+    {
+      "id": "56287792::var.etcd2_proxy-refresh-interval",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_proxy-refresh-interval"
+    },
+    {
+      "id": "56287792::var.etcd2_proxy-write-timeout",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_proxy-write-timeout"
+    },
+    {
+      "id": "56287792::var.etcd2_snapshot-count",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_snapshot-count"
+    },
+    {
+      "id": "56287792::var.etcd2_trusted-ca-file",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+      "detail": "etcd2_trusted-ca-file"
+    },
+    {
+      "id": "56287792::var.flannel_config",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_config"
+    },
+    {
+      "id": "56287792::var.flannel_etcd-certfile",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_etcd-certfile"
+    },
+    {
+      "id": "56287792::var.flannel_etcd-endpoints",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_etcd-endpoints"
+    },
+    {
+      "id": "56287792::var.flannel_etcd-keyfile",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_etcd-keyfile"
+    },
+    {
+      "id": "56287792::var.flannel_etcd-prefix",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_etcd-prefix"
+    },
+    {
+      "id": "56287792::var.flannel_interface",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_interface"
+    },
+    {
+      "id": "56287792::var.flannel_ip-masq",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_ip-masq"
+    },
+    {
+      "id": "56287792::var.flannel_public-ip",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_public-ip"
+    },
+    {
+      "id": "56287792::var.flannel_subnet-file",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+      "detail": "flannel_subnet-file"
+    },
+    {
+      "id": "56287792::var.fleet_agent_ttl",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_agent_ttl"
+    },
+    {
+      "id": "56287792::var.fleet_engine_reconcile_interval",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_engine_reconcile_interval"
+    },
+    {
+      "id": "56287792::var.fleet_etcd_cafile",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_etcd_cafile"
+    },
+    {
+      "id": "56287792::var.fleet_etcd_certfile",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_etcd_certfile"
+    },
+    {
+      "id": "56287792::var.fleet_etcd_key_prefix",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_etcd_key_prefix"
+    },
+    {
+      "id": "56287792::var.fleet_etcd_keyfile",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_etcd_keyfile"
+    },
+    {
+      "id": "56287792::var.fleet_etcd_request_timeout",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_etcd_request_timeout"
+    },
+    {
+      "id": "56287792::var.fleet_etcd_servers",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_etcd_servers"
+    },
+    {
+      "id": "56287792::var.fleet_metadata",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_metadata"
+    },
+    {
+      "id": "56287792::var.fleet_public_ip",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_public_ip"
+    },
+    {
+      "id": "56287792::var.fleet_verbosity",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+      "detail": "fleet_verbosity"
+    },
+    {
+      "id": "56287792::var.hostname",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/hostname.tf",
+      "detail": "hostname"
+    },
+    {
+      "id": "56287792::var.locksmith_endpoint",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "locksmith_endpoint"
+    },
+    {
+      "id": "56287792::var.locksmith_etcd-certfile",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "locksmith_etcd-certfile"
+    },
+    {
+      "id": "56287792::var.locksmith_etcd-keyfile",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "locksmith_etcd-keyfile"
+    },
+    {
+      "id": "56287792::var.locksmith_group",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "locksmith_group"
+    },
+    {
+      "id": "56287792::var.locksmith_reboot-strategy",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+      "detail": "locksmith_reboot-strategy"
+    },
+    {
+      "id": "56287792::var.manage_etc_hosts",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/manage_etc_hosts.tf",
+      "detail": "manage_etc_hosts"
+    },
+    {
+      "id": "56287792::var.ssh_authorized_keys",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/ssh_authorized_keys.tf",
+      "detail": "ssh_authorized_keys"
+    },
+    {
+      "id": "56287792::var.units",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/units.tf",
+      "detail": "units"
+    },
+    {
+      "id": "56287792::var.update_group",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "update_group"
+    },
+    {
+      "id": "56287792::var.update_reboot-strategy",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "update_reboot-strategy"
+    },
+    {
+      "id": "56287792::var.update_server",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+      "detail": "update_server"
+    },
+    {
+      "id": "56287792::var.users",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/users.tf",
+      "detail": "users"
+    },
+    {
+      "id": "56287792::var.write_files",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/write_files.tf",
+      "detail": "write_files"
+    },
+    {
+      "id": "56287792::write_files.yml",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "56287792",
+      "source_file": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/write_files.tf",
+      "detail": "write_files.yml"
+    }
+  ],
+  "edges": [
+    {
+      "source": "56287792::__semantic_source__.file.1704511ee919",
+      "target": "56287792::data.template_file.flannel_config.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.17f8c5c003fa",
+      "target": "56287792::null_resource.validator.triggers.validator-contents",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.30a33ab6927d",
+      "target": "56287792::data.template_file.user-data.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.5526b526095f",
+      "target": "56287792::data.template_file.ssh_authorized_keys.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.62410cc78810",
+      "target": "56287792::data.template_file.update.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.65cca68bc407",
+      "target": "56287792::data.template_file.manage_etc_hosts.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.6b17910d429a",
+      "target": "56287792::data.template_file.fleet.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.737033541e75",
+      "target": "56287792::data.template_file.hostname.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.75483a566d29",
+      "target": "56287792::data.template_file.write_files.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.85723349cdf7",
+      "target": "56287792::data.template_file.flannel.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.9466c047a8b1",
+      "target": "56287792::data.template_file.users.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.afd21862a6e4",
+      "target": "56287792::data.template_file.coreos.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.b2bc8a146e6a",
+      "target": "56287792::data.template_file.etcd2_unit.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.b2bc8a146e6a",
+      "target": "56287792::data.template_file.flannel_unit.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.b2bc8a146e6a",
+      "target": "56287792::data.template_file.fleet_unit.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.bfa6dfec2d4d",
+      "target": "56287792::data.template_file.etcd2.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.dda9fa365316",
+      "target": "56287792::data.template_file.preformatted-user-data.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.e7b89ca6b3c9",
+      "target": "56287792::data.template_file.locksmith.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::__semantic_source__.file.ef4d873b7762",
+      "target": "56287792::data.template_file.units.template",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.coreos.__is_block__",
+      "target": "56287792::data.template_file.coreos",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.coreos.rendered",
+      "target": "56287792::data.template_file.preformatted-user-data.vars.coreos",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.coreos.template",
+      "target": "56287792::data.template_file.coreos",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.coreos.template",
+      "target": "56287792::data.template_file.coreos.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.coreos.vars",
+      "target": "56287792::data.template_file.coreos",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.coreos.vars",
+      "target": "56287792::data.template_file.coreos.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.coreos.vars.etcd2",
+      "target": "56287792::data.template_file.coreos",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.coreos.vars.flannel",
+      "target": "56287792::data.template_file.coreos",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.coreos.vars.fleet",
+      "target": "56287792::data.template_file.coreos",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.coreos.vars.locksmith",
+      "target": "56287792::data.template_file.coreos",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.coreos.vars.units",
+      "target": "56287792::data.template_file.coreos",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.coreos.vars.update",
+      "target": "56287792::data.template_file.coreos",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.__is_block__",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.rendered",
+      "target": "56287792::data.template_file.coreos.vars.etcd2",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.template",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.template",
+      "target": "56287792::data.template_file.etcd2.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars",
+      "target": "56287792::data.template_file.etcd2.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.advertise-client-urls",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.cert-file",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.client-cert-auth",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.cors",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.data-dir",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.debug",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.discovery",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.discovery-fallback",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.discovery-proxy",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.discovery-srv",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.election-timeout",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.heartbeat-interval",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.initial-advertise-peer-urls",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.initial-cluster",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.initial-cluster-state",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.initial-cluster-token",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.key-file",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.listen-client-urls",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.listen-peer-urls",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.log-package-levels",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.max-snapshots",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.max-wals",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.name",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.peer-cert-file",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.peer-client-cert-auth",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.peer-key-file",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.peer-trusted-ca-file",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.proxy",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.proxy-dial-timeout",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.proxy-failure-wait",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.proxy-read-timeout",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.proxy-refresh-interval",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.proxy-write-timeout",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.snapshot-count",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2.vars.trusted-ca-file",
+      "target": "56287792::data.template_file.etcd2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2_unit.__is_block__",
+      "target": "56287792::data.template_file.etcd2_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2_unit.rendered",
+      "target": "56287792::data.template_file.units.vars.etcd2_unit",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2_unit.template",
+      "target": "56287792::data.template_file.etcd2_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2_unit.template",
+      "target": "56287792::data.template_file.etcd2_unit.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2_unit.vars",
+      "target": "56287792::data.template_file.etcd2_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2_unit.vars",
+      "target": "56287792::data.template_file.etcd2_unit.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2_unit.vars.drop-ins",
+      "target": "56287792::data.template_file.etcd2_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2_unit.vars.enabled",
+      "target": "56287792::data.template_file.etcd2_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.etcd2_unit.vars.service",
+      "target": "56287792::data.template_file.etcd2_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.__is_block__",
+      "target": "56287792::data.template_file.flannel",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.rendered",
+      "target": "56287792::data.template_file.coreos.vars.flannel",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.template",
+      "target": "56287792::data.template_file.flannel",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.template",
+      "target": "56287792::data.template_file.flannel.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.vars",
+      "target": "56287792::data.template_file.flannel",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.vars",
+      "target": "56287792::data.template_file.flannel.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.vars.etcd-certfile",
+      "target": "56287792::data.template_file.flannel",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.vars.etcd-endpoints",
+      "target": "56287792::data.template_file.flannel",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.vars.etcd-keyfile",
+      "target": "56287792::data.template_file.flannel",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.vars.etcd-prefix",
+      "target": "56287792::data.template_file.flannel",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.vars.interface",
+      "target": "56287792::data.template_file.flannel",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.vars.ip-masq",
+      "target": "56287792::data.template_file.flannel",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.vars.public-ip",
+      "target": "56287792::data.template_file.flannel",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel.vars.subnet-file",
+      "target": "56287792::data.template_file.flannel",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_config.__is_block__",
+      "target": "56287792::data.template_file.flannel_config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_config.rendered",
+      "target": "56287792::data.template_file.flannel_unit.vars.drop-ins",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_config.template",
+      "target": "56287792::data.template_file.flannel_config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_config.template",
+      "target": "56287792::data.template_file.flannel_config.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_config.vars",
+      "target": "56287792::data.template_file.flannel_config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_config.vars",
+      "target": "56287792::data.template_file.flannel_config.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_config.vars.config",
+      "target": "56287792::data.template_file.flannel_config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_unit.__is_block__",
+      "target": "56287792::data.template_file.flannel_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_unit.rendered",
+      "target": "56287792::data.template_file.units.vars.flannel_unit",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_unit.template",
+      "target": "56287792::data.template_file.flannel_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_unit.template",
+      "target": "56287792::data.template_file.flannel_unit.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_unit.vars",
+      "target": "56287792::data.template_file.flannel_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_unit.vars",
+      "target": "56287792::data.template_file.flannel_unit.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_unit.vars.drop-ins",
+      "target": "56287792::data.template_file.flannel_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_unit.vars.enabled",
+      "target": "56287792::data.template_file.flannel_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.flannel_unit.vars.service",
+      "target": "56287792::data.template_file.flannel_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.__is_block__",
+      "target": "56287792::data.template_file.fleet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.rendered",
+      "target": "56287792::data.template_file.coreos.vars.fleet",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.template",
+      "target": "56287792::data.template_file.fleet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.template",
+      "target": "56287792::data.template_file.fleet.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.vars",
+      "target": "56287792::data.template_file.fleet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.vars",
+      "target": "56287792::data.template_file.fleet.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.vars.agent_ttl",
+      "target": "56287792::data.template_file.fleet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.vars.engine_reconcile_interval",
+      "target": "56287792::data.template_file.fleet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.vars.etcd_certfile",
+      "target": "56287792::data.template_file.fleet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.vars.etcd_key_prefix",
+      "target": "56287792::data.template_file.fleet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.vars.etcd_keyfile",
+      "target": "56287792::data.template_file.fleet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.vars.etcd_request_timeout",
+      "target": "56287792::data.template_file.fleet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.vars.etcd_servers",
+      "target": "56287792::data.template_file.fleet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.vars.metadata",
+      "target": "56287792::data.template_file.fleet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.vars.public_ip",
+      "target": "56287792::data.template_file.fleet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet.vars.verbosity",
+      "target": "56287792::data.template_file.fleet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet_unit.__is_block__",
+      "target": "56287792::data.template_file.fleet_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet_unit.rendered",
+      "target": "56287792::data.template_file.units.vars.fleet_unit",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet_unit.template",
+      "target": "56287792::data.template_file.fleet_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet_unit.template",
+      "target": "56287792::data.template_file.fleet_unit.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet_unit.vars",
+      "target": "56287792::data.template_file.fleet_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet_unit.vars",
+      "target": "56287792::data.template_file.fleet_unit.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet_unit.vars.drop-ins",
+      "target": "56287792::data.template_file.fleet_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet_unit.vars.enabled",
+      "target": "56287792::data.template_file.fleet_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.fleet_unit.vars.service",
+      "target": "56287792::data.template_file.fleet_unit",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.hostname.__is_block__",
+      "target": "56287792::data.template_file.hostname",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.hostname.rendered",
+      "target": "56287792::data.template_file.preformatted-user-data.vars.hostname",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.hostname.template",
+      "target": "56287792::data.template_file.hostname",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.hostname.template",
+      "target": "56287792::data.template_file.hostname.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.hostname.vars",
+      "target": "56287792::data.template_file.hostname",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.hostname.vars",
+      "target": "56287792::data.template_file.hostname.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.hostname.vars.hostname",
+      "target": "56287792::data.template_file.hostname",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.locksmith.__is_block__",
+      "target": "56287792::data.template_file.locksmith",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.locksmith.rendered",
+      "target": "56287792::data.template_file.coreos.vars.locksmith",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.locksmith.template",
+      "target": "56287792::data.template_file.locksmith",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.locksmith.template",
+      "target": "56287792::data.template_file.locksmith.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.locksmith.vars",
+      "target": "56287792::data.template_file.locksmith",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.locksmith.vars",
+      "target": "56287792::data.template_file.locksmith.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.locksmith.vars.endpoint",
+      "target": "56287792::data.template_file.locksmith",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.locksmith.vars.etcd-certfile",
+      "target": "56287792::data.template_file.locksmith",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.locksmith.vars.etcd-keyfile",
+      "target": "56287792::data.template_file.locksmith",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.locksmith.vars.group",
+      "target": "56287792::data.template_file.locksmith",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.locksmith.vars.reboot-strategy",
+      "target": "56287792::data.template_file.locksmith",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.manage_etc_hosts.__is_block__",
+      "target": "56287792::data.template_file.manage_etc_hosts",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.manage_etc_hosts.rendered",
+      "target": "56287792::data.template_file.preformatted-user-data.vars.manage_etc_hosts",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.manage_etc_hosts.template",
+      "target": "56287792::data.template_file.manage_etc_hosts",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.manage_etc_hosts.template",
+      "target": "56287792::data.template_file.manage_etc_hosts.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.manage_etc_hosts.vars",
+      "target": "56287792::data.template_file.manage_etc_hosts",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.manage_etc_hosts.vars",
+      "target": "56287792::data.template_file.manage_etc_hosts.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.manage_etc_hosts.vars.manage_etc_hosts",
+      "target": "56287792::data.template_file.manage_etc_hosts",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.preformatted-user-data.__is_block__",
+      "target": "56287792::data.template_file.preformatted-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.preformatted-user-data.rendered",
+      "target": "56287792::data.template_file.user-data.vars.preformatted-user-data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.preformatted-user-data.template",
+      "target": "56287792::data.template_file.preformatted-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.preformatted-user-data.template",
+      "target": "56287792::data.template_file.preformatted-user-data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.preformatted-user-data.vars",
+      "target": "56287792::data.template_file.preformatted-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.preformatted-user-data.vars",
+      "target": "56287792::data.template_file.preformatted-user-data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.preformatted-user-data.vars.coreos",
+      "target": "56287792::data.template_file.preformatted-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.preformatted-user-data.vars.hostname",
+      "target": "56287792::data.template_file.preformatted-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.preformatted-user-data.vars.manage_etc_hosts",
+      "target": "56287792::data.template_file.preformatted-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.preformatted-user-data.vars.ssh_authorized_keys",
+      "target": "56287792::data.template_file.preformatted-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.preformatted-user-data.vars.users",
+      "target": "56287792::data.template_file.preformatted-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.preformatted-user-data.vars.write_files",
+      "target": "56287792::data.template_file.preformatted-user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.ssh_authorized_keys.__is_block__",
+      "target": "56287792::data.template_file.ssh_authorized_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.ssh_authorized_keys.rendered",
+      "target": "56287792::data.template_file.preformatted-user-data.vars.ssh_authorized_keys",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.ssh_authorized_keys.template",
+      "target": "56287792::data.template_file.ssh_authorized_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.ssh_authorized_keys.template",
+      "target": "56287792::data.template_file.ssh_authorized_keys.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.ssh_authorized_keys.vars",
+      "target": "56287792::data.template_file.ssh_authorized_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.ssh_authorized_keys.vars",
+      "target": "56287792::data.template_file.ssh_authorized_keys.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.ssh_authorized_keys.vars.ssh_authorized_keys",
+      "target": "56287792::data.template_file.ssh_authorized_keys",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.units.__is_block__",
+      "target": "56287792::data.template_file.units",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.units.rendered",
+      "target": "56287792::data.template_file.coreos.vars.units",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.units.template",
+      "target": "56287792::data.template_file.units",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.units.template",
+      "target": "56287792::data.template_file.units.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.units.vars",
+      "target": "56287792::data.template_file.units",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.units.vars",
+      "target": "56287792::data.template_file.units.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.units.vars.etcd2_unit",
+      "target": "56287792::data.template_file.units",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.units.vars.flannel_unit",
+      "target": "56287792::data.template_file.units",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.units.vars.fleet_unit",
+      "target": "56287792::data.template_file.units",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.units.vars.units",
+      "target": "56287792::data.template_file.units",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.update.__is_block__",
+      "target": "56287792::data.template_file.update",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.update.rendered",
+      "target": "56287792::data.template_file.coreos.vars.update",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.update.template",
+      "target": "56287792::data.template_file.update",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.update.template",
+      "target": "56287792::data.template_file.update.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.update.vars",
+      "target": "56287792::data.template_file.update",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.update.vars",
+      "target": "56287792::data.template_file.update.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.update.vars.group",
+      "target": "56287792::data.template_file.update",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.update.vars.reboot-strategy",
+      "target": "56287792::data.template_file.update",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.update.vars.server",
+      "target": "56287792::data.template_file.update",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.user-data.__is_block__",
+      "target": "56287792::data.template_file.user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.user-data.rendered",
+      "target": "56287792::null_resource.validator.provisioner.local-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.user-data.rendered",
+      "target": "56287792::null_resource.validator.triggers.user-data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.user-data.rendered",
+      "target": "56287792::output.user-data",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.user-data.template",
+      "target": "56287792::data.template_file.user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.user-data.template",
+      "target": "56287792::data.template_file.user-data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.user-data.vars",
+      "target": "56287792::data.template_file.user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.user-data.vars",
+      "target": "56287792::data.template_file.user-data.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.user-data.vars.preformatted-user-data",
+      "target": "56287792::data.template_file.user-data",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.users.__is_block__",
+      "target": "56287792::data.template_file.users",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.users.rendered",
+      "target": "56287792::data.template_file.preformatted-user-data.vars.users",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.users.template",
+      "target": "56287792::data.template_file.users",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.users.template",
+      "target": "56287792::data.template_file.users.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.users.vars",
+      "target": "56287792::data.template_file.users",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.users.vars",
+      "target": "56287792::data.template_file.users.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.users.vars.users",
+      "target": "56287792::data.template_file.users",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.write_files.__is_block__",
+      "target": "56287792::data.template_file.write_files",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.write_files.rendered",
+      "target": "56287792::data.template_file.preformatted-user-data.vars.write_files",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.write_files.template",
+      "target": "56287792::data.template_file.write_files",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.write_files.template",
+      "target": "56287792::data.template_file.write_files.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.write_files.vars",
+      "target": "56287792::data.template_file.write_files",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.write_files.vars",
+      "target": "56287792::data.template_file.write_files.rendered",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.template_file.write_files.vars.write_files",
+      "target": "56287792::data.template_file.write_files",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.yml",
+      "target": "56287792::data.template_file.preformatted-user-data.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::data.yml",
+      "target": "56287792::data.template_file.user-data.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::manage_etc_hosts.yml",
+      "target": "56287792::data.template_file.manage_etc_hosts.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::null_resource.validator.__is_block__",
+      "target": "56287792::null_resource.validator",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::null_resource.validator.triggers",
+      "target": "56287792::null_resource.validator",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::null_resource.validator.triggers.user-data",
+      "target": "56287792::null_resource.validator",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::null_resource.validator.triggers.validator-contents",
+      "target": "56287792::null_resource.validator",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.coreos.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.etcd2.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.etcd2_unit.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.flannel.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.flannel_config.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.flannel_unit.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.fleet.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.fleet_unit.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.hostname.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.locksmith.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.manage_etc_hosts.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.preformatted-user-data.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.ssh_authorized_keys.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.units.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.update.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.user-data.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.users.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::data.template_file.write_files.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::path.module",
+      "target": "56287792::null_resource.validator.triggers.validator-contents",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::ssh_authorized_keys.yml",
+      "target": "56287792::data.template_file.ssh_authorized_keys.template",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.enable_etcd2",
+      "target": "56287792::data.template_file.coreos.vars.etcd2",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.enable_etcd2",
+      "target": "56287792::data.template_file.etcd2_unit.vars.enabled",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.enable_etcd2",
+      "target": "56287792::output.enable_etcd2",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.enable_flannel",
+      "target": "56287792::data.template_file.coreos.vars.flannel",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.enable_flannel",
+      "target": "56287792::data.template_file.flannel_unit.vars.enabled",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.enable_flannel",
+      "target": "56287792::output.enable_flannel",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.enable_fleet",
+      "target": "56287792::data.template_file.coreos.vars.fleet",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.enable_fleet",
+      "target": "56287792::data.template_file.fleet_unit.vars.enabled",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.enable_fleet",
+      "target": "56287792::output.enable_fleet",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_advertise-client-urls",
+      "target": "56287792::data.template_file.etcd2.vars.advertise-client-urls",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_advertise-client-urls",
+      "target": "56287792::output.etcd2_advertise-client-urls",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_cert-file",
+      "target": "56287792::data.template_file.etcd2.vars.cert-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_cert-file",
+      "target": "56287792::data.template_file.flannel.vars.etcd-certfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_cert-file",
+      "target": "56287792::data.template_file.fleet.vars.etcd_certfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_cert-file",
+      "target": "56287792::data.template_file.locksmith.vars.etcd-certfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_cert-file",
+      "target": "56287792::output.etcd2_cert-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_client-cert-auth",
+      "target": "56287792::data.template_file.etcd2.vars.client-cert-auth",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_client-cert-auth",
+      "target": "56287792::output.etcd2_client-cert-auth",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_cors",
+      "target": "56287792::data.template_file.etcd2.vars.cors",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_cors",
+      "target": "56287792::output.etcd2_cors",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_data-dir",
+      "target": "56287792::data.template_file.etcd2.vars.data-dir",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_data-dir",
+      "target": "56287792::output.etcd2_data-dir",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_debug",
+      "target": "56287792::data.template_file.etcd2.vars.debug",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_debug",
+      "target": "56287792::output.etcd2_debug",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_discovery",
+      "target": "56287792::data.template_file.etcd2.vars.discovery",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_discovery",
+      "target": "56287792::output.etcd2_discovery",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_discovery-fallback",
+      "target": "56287792::data.template_file.etcd2.vars.discovery-fallback",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_discovery-fallback",
+      "target": "56287792::output.etcd2_discovery-fallback",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_discovery-proxy",
+      "target": "56287792::data.template_file.etcd2.vars.discovery-proxy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_discovery-proxy",
+      "target": "56287792::output.etcd2_discovery-proxy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_discovery-srv",
+      "target": "56287792::data.template_file.etcd2.vars.discovery-srv",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_discovery-srv",
+      "target": "56287792::output.etcd2_discovery-srv",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_election-timeout",
+      "target": "56287792::data.template_file.etcd2.vars.election-timeout",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_election-timeout",
+      "target": "56287792::output.etcd2_election-timeout",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_heartbeat-interval",
+      "target": "56287792::data.template_file.etcd2.vars.heartbeat-interval",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_heartbeat-interval",
+      "target": "56287792::output.etcd2_heartbeat-interval",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_initial-advertise-peer-urls",
+      "target": "56287792::data.template_file.etcd2.vars.initial-advertise-peer-urls",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_initial-advertise-peer-urls",
+      "target": "56287792::output.etcd2_initial-advertise-peer-urls",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_initial-cluster",
+      "target": "56287792::data.template_file.etcd2.vars.initial-cluster",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_initial-cluster",
+      "target": "56287792::output.etcd2_initial-cluster",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_initial-cluster-state",
+      "target": "56287792::data.template_file.etcd2.vars.initial-cluster-state",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_initial-cluster-state",
+      "target": "56287792::output.etcd2_initial-cluster-state",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_initial-cluster-token",
+      "target": "56287792::data.template_file.etcd2.vars.initial-cluster-token",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_initial-cluster-token",
+      "target": "56287792::output.etcd2_initial-cluster-token",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_key-file",
+      "target": "56287792::data.template_file.etcd2.vars.key-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_key-file",
+      "target": "56287792::data.template_file.flannel.vars.etcd-keyfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_key-file",
+      "target": "56287792::data.template_file.fleet.vars.etcd_keyfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_key-file",
+      "target": "56287792::data.template_file.locksmith.vars.etcd-keyfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_key-file",
+      "target": "56287792::output.etcd2_key-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_listen-client-urls",
+      "target": "56287792::data.template_file.etcd2.vars.listen-client-urls",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_listen-client-urls",
+      "target": "56287792::output.etcd2_listen-client-urls",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_listen-peer-urls",
+      "target": "56287792::data.template_file.etcd2.vars.listen-peer-urls",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_listen-peer-urls",
+      "target": "56287792::output.etcd2_listen-peer-urls",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_log-package-levels",
+      "target": "56287792::data.template_file.etcd2.vars.log-package-levels",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_log-package-levels",
+      "target": "56287792::output.etcd2_log-package-levels",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_max-snapshots",
+      "target": "56287792::data.template_file.etcd2.vars.max-snapshots",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_max-snapshots",
+      "target": "56287792::output.etcd2_max-snapshots",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_max-wals",
+      "target": "56287792::data.template_file.etcd2.vars.max-wals",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_max-wals",
+      "target": "56287792::output.etcd2_max-wals",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_name",
+      "target": "56287792::data.template_file.etcd2.vars.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_name",
+      "target": "56287792::output.etcd2_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_peer-cert-file",
+      "target": "56287792::data.template_file.etcd2.vars.peer-cert-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_peer-cert-file",
+      "target": "56287792::output.etcd2_peer-cert-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_peer-client-cert-auth",
+      "target": "56287792::data.template_file.etcd2.vars.peer-client-cert-auth",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_peer-client-cert-auth",
+      "target": "56287792::output.etcd2_peer-client-cert-auth",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_peer-key-file",
+      "target": "56287792::data.template_file.etcd2.vars.peer-key-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_peer-key-file",
+      "target": "56287792::output.etcd2_peer-key-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_peer-trusted-ca-file",
+      "target": "56287792::output.etcd2_peer-trusted-ca-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_proxy",
+      "target": "56287792::data.template_file.etcd2.vars.proxy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_proxy",
+      "target": "56287792::output.etcd2_proxy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_proxy-dial-timeout",
+      "target": "56287792::data.template_file.etcd2.vars.proxy-dial-timeout",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_proxy-dial-timeout",
+      "target": "56287792::output.etcd2_proxy-dial-timeout",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_proxy-failure-wait",
+      "target": "56287792::data.template_file.etcd2.vars.proxy-failure-wait",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_proxy-failure-wait",
+      "target": "56287792::output.etcd2_proxy-failure-wait",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_proxy-read-timeout",
+      "target": "56287792::data.template_file.etcd2.vars.proxy-read-timeout",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_proxy-read-timeout",
+      "target": "56287792::output.etcd2_proxy-read-timeout",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_proxy-refresh-interval",
+      "target": "56287792::data.template_file.etcd2.vars.proxy-refresh-interval",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_proxy-refresh-interval",
+      "target": "56287792::output.etcd2_proxy-refresh-interval",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_proxy-write-timeout",
+      "target": "56287792::data.template_file.etcd2.vars.proxy-write-timeout",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_proxy-write-timeout",
+      "target": "56287792::output.etcd2_proxy-write-timeout",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_snapshot-count",
+      "target": "56287792::data.template_file.etcd2.vars.snapshot-count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_snapshot-count",
+      "target": "56287792::output.etcd2_snapshot-count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_trusted-ca-file",
+      "target": "56287792::data.template_file.etcd2.vars.peer-trusted-ca-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_trusted-ca-file",
+      "target": "56287792::data.template_file.etcd2.vars.trusted-ca-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.etcd2_trusted-ca-file",
+      "target": "56287792::output.etcd2_trusted-ca-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_config",
+      "target": "56287792::data.template_file.flannel_config.vars.config",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_config",
+      "target": "56287792::output.flannel_config",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_etcd-certfile",
+      "target": "56287792::data.template_file.flannel.vars.etcd-certfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_etcd-certfile",
+      "target": "56287792::output.flannel_etcd-certfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_etcd-endpoints",
+      "target": "56287792::data.template_file.flannel.vars.etcd-endpoints",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_etcd-endpoints",
+      "target": "56287792::output.flannel_etcd-endpoints",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_etcd-keyfile",
+      "target": "56287792::data.template_file.flannel.vars.etcd-keyfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_etcd-keyfile",
+      "target": "56287792::output.flannel_etcd-keyfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_etcd-prefix",
+      "target": "56287792::data.template_file.flannel.vars.etcd-prefix",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_etcd-prefix",
+      "target": "56287792::output.flannel_etcd-prefix",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_interface",
+      "target": "56287792::data.template_file.flannel.vars.interface",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_interface",
+      "target": "56287792::output.flannel_interface",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_ip-masq",
+      "target": "56287792::data.template_file.flannel.vars.ip-masq",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_ip-masq",
+      "target": "56287792::output.flannel_ip-masq",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_public-ip",
+      "target": "56287792::data.template_file.flannel.vars.public-ip",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_public-ip",
+      "target": "56287792::output.flannel_public-ip",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_subnet-file",
+      "target": "56287792::data.template_file.flannel.vars.subnet-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.flannel_subnet-file",
+      "target": "56287792::output.flannel_subnet-file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_agent_ttl",
+      "target": "56287792::data.template_file.fleet.vars.agent_ttl",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_agent_ttl",
+      "target": "56287792::output.fleet_agent_ttl",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_engine_reconcile_interval",
+      "target": "56287792::data.template_file.fleet.vars.engine_reconcile_interval",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_engine_reconcile_interval",
+      "target": "56287792::output.fleet_engine_reconcile_interval",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_etcd_cafile",
+      "target": "56287792::output.fleet_etcd_cafile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_etcd_certfile",
+      "target": "56287792::data.template_file.fleet.vars.etcd_certfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_etcd_certfile",
+      "target": "56287792::output.fleet_etcd_certfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_etcd_key_prefix",
+      "target": "56287792::data.template_file.fleet.vars.etcd_key_prefix",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_etcd_key_prefix",
+      "target": "56287792::output.fleet_etcd_key_prefix",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_etcd_keyfile",
+      "target": "56287792::data.template_file.fleet.vars.etcd_keyfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_etcd_keyfile",
+      "target": "56287792::output.fleet_etcd_keyfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_etcd_request_timeout",
+      "target": "56287792::data.template_file.fleet.vars.etcd_request_timeout",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_etcd_request_timeout",
+      "target": "56287792::output.fleet_etcd_request_timeout",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_etcd_servers",
+      "target": "56287792::data.template_file.fleet.vars.etcd_servers",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_etcd_servers",
+      "target": "56287792::output.fleet_etcd_servers",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_metadata",
+      "target": "56287792::data.template_file.fleet.vars.metadata",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_metadata",
+      "target": "56287792::output.fleet_metadata",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_public_ip",
+      "target": "56287792::data.template_file.fleet.vars.public_ip",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_public_ip",
+      "target": "56287792::output.fleet_public_ip",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_verbosity",
+      "target": "56287792::data.template_file.fleet.vars.verbosity",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.fleet_verbosity",
+      "target": "56287792::output.fleet_verbosity",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.hostname",
+      "target": "56287792::data.template_file.hostname.vars.hostname",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.hostname",
+      "target": "56287792::output.hostname",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.locksmith_endpoint",
+      "target": "56287792::data.template_file.locksmith.vars.endpoint",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.locksmith_endpoint",
+      "target": "56287792::output.locksmith_endpoint",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.locksmith_etcd-certfile",
+      "target": "56287792::data.template_file.locksmith.vars.etcd-certfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.locksmith_etcd-certfile",
+      "target": "56287792::output.locksmith_etcd-certfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.locksmith_etcd-keyfile",
+      "target": "56287792::data.template_file.locksmith.vars.etcd-keyfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.locksmith_etcd-keyfile",
+      "target": "56287792::output.locksmith_etcd-keyfile",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.locksmith_group",
+      "target": "56287792::data.template_file.locksmith.vars.group",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.locksmith_group",
+      "target": "56287792::output.locksmith_group",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.locksmith_reboot-strategy",
+      "target": "56287792::data.template_file.locksmith.vars.reboot-strategy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.locksmith_reboot-strategy",
+      "target": "56287792::output.locksmith_reboot-strategy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.manage_etc_hosts",
+      "target": "56287792::data.template_file.manage_etc_hosts.vars.manage_etc_hosts",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.manage_etc_hosts",
+      "target": "56287792::output.manage_etc_hosts",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.ssh_authorized_keys",
+      "target": "56287792::data.template_file.ssh_authorized_keys.vars.ssh_authorized_keys",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.units",
+      "target": "56287792::data.template_file.units.vars.units",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.units",
+      "target": "56287792::output.units",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.update_group",
+      "target": "56287792::data.template_file.update.vars.group",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.update_group",
+      "target": "56287792::output.update_group",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.update_reboot-strategy",
+      "target": "56287792::data.template_file.update.vars.reboot-strategy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.update_reboot-strategy",
+      "target": "56287792::output.update_reboot-strategy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.update_server",
+      "target": "56287792::data.template_file.update.vars.server",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.update_server",
+      "target": "56287792::output.update_server",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.users",
+      "target": "56287792::data.template_file.users.vars.users",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.users",
+      "target": "56287792::output.users",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.write_files",
+      "target": "56287792::data.template_file.write_files.vars.write_files",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::var.write_files",
+      "target": "56287792::output.write_files",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "56287792::write_files.yml",
+      "target": "56287792::data.template_file.write_files.template",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "56287792": {
+      "directory": "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792",
+      "source_files": [
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/coreos.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/etcd2.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/flannel.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/fleet.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/hostname.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/locksmith.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/manage_etc_hosts.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/outputs.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/preformatted-user-data.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/ssh_authorized_keys.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/units.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/update.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/user-data.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/users.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/validator.tf",
+        "/home/moazen/IaC/TerraDS/56287792_extract_8ul79uzg/56287792/write_files.tf"
+      ],
+      "variables": [
+        "enable_etcd2",
+        "enable_flannel",
+        "enable_fleet",
+        "etcd2_advertise-client-urls",
+        "etcd2_cert-file",
+        "etcd2_client-cert-auth",
+        "etcd2_cors",
+        "etcd2_data-dir",
+        "etcd2_debug",
+        "etcd2_discovery",
+        "etcd2_discovery-fallback",
+        "etcd2_discovery-proxy",
+        "etcd2_discovery-srv",
+        "etcd2_election-timeout",
+        "etcd2_heartbeat-interval",
+        "etcd2_initial-advertise-peer-urls",
+        "etcd2_initial-cluster",
+        "etcd2_initial-cluster-state",
+        "etcd2_initial-cluster-token",
+        "etcd2_key-file",
+        "etcd2_listen-client-urls",
+        "etcd2_listen-peer-urls",
+        "etcd2_log-package-levels",
+        "etcd2_max-snapshots",
+        "etcd2_max-wals",
+        "etcd2_name",
+        "etcd2_peer-cert-file",
+        "etcd2_peer-client-cert-auth",
+        "etcd2_peer-key-file",
+        "etcd2_peer-trusted-ca-file",
+        "etcd2_proxy",
+        "etcd2_proxy-dial-timeout",
+        "etcd2_proxy-failure-wait",
+        "etcd2_proxy-read-timeout",
+        "etcd2_proxy-refresh-interval",
+        "etcd2_proxy-write-timeout",
+        "etcd2_snapshot-count",
+        "etcd2_trusted-ca-file",
+        "flannel_config",
+        "flannel_etcd-certfile",
+        "flannel_etcd-endpoints",
+        "flannel_etcd-keyfile",
+        "flannel_etcd-prefix",
+        "flannel_interface",
+        "flannel_ip-masq",
+        "flannel_public-ip",
+        "flannel_subnet-file",
+        "fleet_agent_ttl",
+        "fleet_engine_reconcile_interval",
+        "fleet_etcd_cafile",
+        "fleet_etcd_certfile",
+        "fleet_etcd_key_prefix",
+        "fleet_etcd_keyfile",
+        "fleet_etcd_request_timeout",
+        "fleet_etcd_servers",
+        "fleet_metadata",
+        "fleet_public_ip",
+        "fleet_verbosity",
+        "hostname",
+        "locksmith_endpoint",
+        "locksmith_etcd-certfile",
+        "locksmith_etcd-keyfile",
+        "locksmith_group",
+        "locksmith_reboot-strategy",
+        "manage_etc_hosts",
+        "ssh_authorized_keys",
+        "units",
+        "update_group",
+        "update_reboot-strategy",
+        "update_server",
+        "users",
+        "write_files"
+      ],
+      "outputs": [
+        "enable_etcd2",
+        "enable_flannel",
+        "enable_fleet",
+        "etcd2_advertise-client-urls",
+        "etcd2_cert-file",
+        "etcd2_client-cert-auth",
+        "etcd2_cors",
+        "etcd2_data-dir",
+        "etcd2_debug",
+        "etcd2_discovery",
+        "etcd2_discovery-fallback",
+        "etcd2_discovery-proxy",
+        "etcd2_discovery-srv",
+        "etcd2_election-timeout",
+        "etcd2_heartbeat-interval",
+        "etcd2_initial-advertise-peer-urls",
+        "etcd2_initial-cluster",
+        "etcd2_initial-cluster-state",
+        "etcd2_initial-cluster-token",
+        "etcd2_key-file",
+        "etcd2_listen-client-urls",
+        "etcd2_listen-peer-urls",
+        "etcd2_log-package-levels",
+        "etcd2_max-snapshots",
+        "etcd2_max-wals",
+        "etcd2_name",
+        "etcd2_peer-cert-file",
+        "etcd2_peer-client-cert-auth",
+        "etcd2_peer-key-file",
+        "etcd2_peer-trusted-ca-file",
+        "etcd2_proxy",
+        "etcd2_proxy-dial-timeout",
+        "etcd2_proxy-failure-wait",
+        "etcd2_proxy-read-timeout",
+        "etcd2_proxy-refresh-interval",
+        "etcd2_proxy-write-timeout",
+        "etcd2_snapshot-count",
+        "etcd2_trusted-ca-file",
+        "flannel_config",
+        "flannel_etcd-certfile",
+        "flannel_etcd-endpoints",
+        "flannel_etcd-keyfile",
+        "flannel_etcd-prefix",
+        "flannel_interface",
+        "flannel_ip-masq",
+        "flannel_public-ip",
+        "flannel_subnet-file",
+        "fleet_agent_ttl",
+        "fleet_engine_reconcile_interval",
+        "fleet_etcd_cafile",
+        "fleet_etcd_certfile",
+        "fleet_etcd_key_prefix",
+        "fleet_etcd_keyfile",
+        "fleet_etcd_request_timeout",
+        "fleet_etcd_servers",
+        "fleet_metadata",
+        "fleet_public_ip",
+        "fleet_verbosity",
+        "hostname",
+        "locksmith_endpoint",
+        "locksmith_etcd-certfile",
+        "locksmith_etcd-keyfile",
+        "locksmith_group",
+        "locksmith_reboot-strategy",
+        "manage_etc_hosts",
+        "units",
+        "update_group",
+        "update_reboot-strategy",
+        "update_server",
+        "user-data",
+        "users",
+        "write_files"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}
