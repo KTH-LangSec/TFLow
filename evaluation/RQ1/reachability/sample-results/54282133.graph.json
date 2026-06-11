@@ -4,8 +4,8 @@
     "edge_count": 88
   },
   "warnings": [
-    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/.terraform/modules/modules.json",
-    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/.terraform/modules/modules.json"
+    "Remote modules requested but module manifest was not found: /home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/.terraform/modules/modules.json"
   ],
   "nodes": [
     {
@@ -13,7 +13,7 @@
       "kind": "file_input",
       "semantic_role": "artifact",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "file"
     },
     {
@@ -21,7 +21,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "main"
     },
     {
@@ -29,7 +29,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -37,7 +37,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "aws_iam_role.main.arn"
     },
     {
@@ -45,7 +45,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "assume_role_policy"
     },
     {
@@ -53,7 +53,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "aws_iam_role.main.id"
     },
     {
@@ -61,7 +61,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "name"
     },
     {
@@ -69,7 +69,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "lambda-invoke"
     },
     {
@@ -77,7 +77,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -85,7 +85,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "name"
     },
     {
@@ -93,7 +93,7 @@
       "kind": "policy_artifact",
       "semantic_role": "artifact",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "policy"
     },
     {
@@ -101,7 +101,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "role"
     },
     {
@@ -109,7 +109,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "main"
     },
     {
@@ -117,7 +117,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -125,7 +125,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "name"
     },
     {
@@ -133,7 +133,7 @@
       "kind": "policy_artifact",
       "semantic_role": "artifact",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "policy"
     },
     {
@@ -141,7 +141,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "role"
     },
     {
@@ -149,7 +149,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "main"
     },
     {
@@ -157,7 +157,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -165,7 +165,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "description"
     },
     {
@@ -173,7 +173,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "filename"
     },
     {
@@ -181,7 +181,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "function_name"
     },
     {
@@ -189,7 +189,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "handler"
     },
     {
@@ -197,7 +197,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "memory_size"
     },
     {
@@ -205,7 +205,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "role"
     },
     {
@@ -213,7 +213,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "runtime"
     },
     {
@@ -221,7 +221,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "source_code_hash"
     },
     {
@@ -229,7 +229,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "timeout"
     },
     {
@@ -245,7 +245,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "aws"
     },
     {
@@ -253,7 +253,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "app_name"
     },
     {
@@ -261,7 +261,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "app_region"
     },
     {
@@ -269,7 +269,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "auth_credentials_file"
     },
     {
@@ -277,7 +277,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "auth_profile"
     },
     {
@@ -285,7 +285,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "var.function_description"
     },
     {
@@ -293,7 +293,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "var.function_name"
     },
     {
@@ -301,7 +301,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "var.function_timeout"
     },
     {
@@ -309,7 +309,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "var.handler"
     },
     {
@@ -317,7 +317,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "var.payload_path"
     },
     {
@@ -333,7 +333,7 @@
       "kind": "file_input",
       "semantic_role": "artifact",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "file"
     },
     {
@@ -341,7 +341,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
       "detail": "app_name"
     },
     {
@@ -349,7 +349,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
       "detail": "app_region"
     },
     {
@@ -357,7 +357,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
       "detail": "auth_credentials_file"
     },
     {
@@ -365,7 +365,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
       "detail": "auth_profile"
     },
     {
@@ -373,7 +373,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "main"
     },
     {
@@ -381,7 +381,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -389,7 +389,7 @@
       "kind": "module_output",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "aws_iam_role.main.arn"
     },
     {
@@ -397,7 +397,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "assume_role_policy"
     },
     {
@@ -405,7 +405,7 @@
       "kind": "module_output",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "aws_iam_role.main.id"
     },
     {
@@ -413,7 +413,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "name"
     },
     {
@@ -421,7 +421,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "lambda-invoke"
     },
     {
@@ -429,7 +429,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -437,7 +437,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "name"
     },
     {
@@ -445,7 +445,7 @@
       "kind": "policy_artifact",
       "semantic_role": "artifact",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "policy"
     },
     {
@@ -453,7 +453,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "role"
     },
     {
@@ -461,7 +461,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "main"
     },
     {
@@ -469,7 +469,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -477,7 +477,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "name"
     },
     {
@@ -485,7 +485,7 @@
       "kind": "policy_artifact",
       "semantic_role": "artifact",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "policy"
     },
     {
@@ -493,7 +493,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "role"
     },
     {
@@ -501,7 +501,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "main"
     },
     {
@@ -509,7 +509,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -517,7 +517,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "description"
     },
     {
@@ -525,7 +525,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "filename"
     },
     {
@@ -533,7 +533,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "function_name"
     },
     {
@@ -541,7 +541,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "handler"
     },
     {
@@ -549,7 +549,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "memory_size"
     },
     {
@@ -557,7 +557,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "role"
     },
     {
@@ -565,7 +565,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "runtime"
     },
     {
@@ -573,7 +573,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "source_code_hash"
     },
     {
@@ -581,7 +581,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "timeout"
     },
     {
@@ -589,7 +589,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
       "detail": "function_description"
     },
     {
@@ -597,7 +597,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
       "detail": "function_name"
     },
     {
@@ -605,7 +605,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
       "detail": "function_timeout"
     },
     {
@@ -613,7 +613,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
       "detail": "handler"
     },
     {
@@ -621,7 +621,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf",
       "detail": "payload_path"
     },
     {
@@ -629,7 +629,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "aws"
     },
     {
@@ -637,7 +637,7 @@
       "kind": "module_source",
       "semantic_role": "artifact",
       "module_path": "54282133.infrastructure",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf",
       "detail": "lambda"
     },
     {
@@ -645,7 +645,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "app_name"
     },
     {
@@ -653,7 +653,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "app_region"
     },
     {
@@ -661,7 +661,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "auth_credentials_file"
     },
     {
@@ -669,7 +669,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "auth_profile"
     },
     {
@@ -677,7 +677,7 @@
       "kind": "module_output",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "var.function_description"
     },
     {
@@ -685,7 +685,7 @@
       "kind": "module_output",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "var.function_name"
     },
     {
@@ -693,7 +693,7 @@
       "kind": "module_output",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "var.function_timeout"
     },
     {
@@ -701,7 +701,7 @@
       "kind": "module_output",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "var.handler"
     },
     {
@@ -709,7 +709,7 @@
       "kind": "module_output",
       "semantic_role": "reference",
       "module_path": "54282133.infrastructure::module.lambda",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
       "detail": "var.payload_path"
     },
     {
@@ -717,7 +717,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/auth.variables.sample.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/auth.variables.sample.tf",
       "detail": "account_id"
     },
     {
@@ -725,7 +725,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/app.variables.sample.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/app.variables.sample.tf",
       "detail": "app_name"
     },
     {
@@ -733,7 +733,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/app.variables.sample.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/app.variables.sample.tf",
       "detail": "app_region"
     },
     {
@@ -741,7 +741,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/auth.variables.sample.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/auth.variables.sample.tf",
       "detail": "auth_credentials_file"
     },
     {
@@ -749,7 +749,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "54282133.infrastructure",
-      "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/auth.variables.sample.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/auth.variables.sample.tf",
       "detail": "auth_profile"
     }
   ],
@@ -1285,11 +1285,11 @@
   ],
   "modules": {
     "54282133.infrastructure": {
-      "directory": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure",
+      "directory": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure",
       "source_files": [
-        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/app.variables.sample.tf",
-        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/auth.variables.sample.tf",
-        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf"
+        "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/app.variables.sample.tf",
+        "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/auth.variables.sample.tf",
+        "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf"
       ],
       "variables": [
         "account_id",
@@ -1310,16 +1310,16 @@
             "auth_profile"
           ],
           "module_path": "module.lambda",
-          "source_file": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf"
+          "source_file": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/main.tf"
         }
       ],
       "parse_errors": []
     },
     "54282133.infrastructure.lambda": {
-      "directory": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda",
+      "directory": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda",
       "source_files": [
-        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
-        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf"
+        "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+        "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf"
       ],
       "variables": [
         "app_name",
@@ -1337,10 +1337,10 @@
       "parse_errors": []
     },
     "54282133.infrastructure::module.lambda": {
-      "directory": "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda",
+      "directory": "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda",
       "source_files": [
-        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
-        "/home/moazen/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf"
+        "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/main.tf",
+        "/home/XXXX-8/IaC/TerraDS/54282133_extract_7hy5toml/54282133/infrastructure/lambda/variables.sample.tf"
       ],
       "variables": [
         "app_name",

@@ -4,12 +4,12 @@
     "edge_count": 213
   },
   "warnings": [
-    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/.terraform/modules/modules.json",
-    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/.terraform/modules/modules.json",
-    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/.terraform/modules/modules.json",
-    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/.terraform/modules/modules.json",
-    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/.terraform/modules/modules.json",
-    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/.terraform/modules/modules.json"
+    "Remote modules requested but module manifest was not found: /home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/.terraform/modules/modules.json"
   ],
   "nodes": [
     {
@@ -17,7 +17,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "asg_user_data.tpl"
     },
     {
@@ -25,7 +25,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "example"
     },
     {
@@ -33,7 +33,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -41,7 +41,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "availability_zones"
     },
     {
@@ -49,7 +49,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "default_cooldown"
     },
     {
@@ -57,7 +57,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "desired_capability"
     },
     {
@@ -65,7 +65,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "force_delete"
     },
     {
@@ -73,7 +73,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "health_check_grace_period"
     },
     {
@@ -81,7 +81,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "health_check_type"
     },
     {
@@ -89,7 +89,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "launch_configuration"
     },
     {
@@ -97,7 +97,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "max_size"
     },
     {
@@ -105,7 +105,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "min_size"
     },
     {
@@ -113,7 +113,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "name"
     },
     {
@@ -121,7 +121,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "tag"
     },
     {
@@ -129,7 +129,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "key"
     },
     {
@@ -137,7 +137,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "propagate_at_launch"
     },
     {
@@ -145,7 +145,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "value"
     },
     {
@@ -153,7 +153,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "vpc_zone_identifier"
     },
     {
@@ -161,7 +161,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "example"
     },
     {
@@ -169,7 +169,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -177,7 +177,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "iam_instance_profile"
     },
     {
@@ -185,7 +185,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "image_id"
     },
     {
@@ -193,7 +193,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "instance_type"
     },
     {
@@ -201,7 +201,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "key_name"
     },
     {
@@ -209,7 +209,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "name"
     },
     {
@@ -217,7 +217,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "root_block_device"
     },
     {
@@ -225,7 +225,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "volume_size"
     },
     {
@@ -233,7 +233,7 @@
       "kind": "user_data",
       "semantic_role": "sink",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "user_data"
     },
     {
@@ -241,7 +241,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "amazon_windows_2012R2"
     },
     {
@@ -249,7 +249,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -257,7 +257,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "filter"
     },
     {
@@ -265,7 +265,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "name"
     },
     {
@@ -273,7 +273,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "values"
     },
     {
@@ -281,7 +281,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "data.aws_ami.amazon_windows_2012R2.image_id"
     },
     {
@@ -289,7 +289,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "most_recent"
     },
     {
@@ -297,7 +297,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "owners"
     },
     {
@@ -305,7 +305,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "asg_user_data"
     },
     {
@@ -313,7 +313,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -321,7 +321,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "rendered"
     },
     {
@@ -329,7 +329,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "template"
     },
     {
@@ -337,7 +337,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "vars"
     },
     {
@@ -345,7 +345,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "environment"
     },
     {
@@ -353,7 +353,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "name"
     },
     {
@@ -361,7 +361,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "run_list"
     },
     {
@@ -377,7 +377,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "aws"
     },
     {
@@ -385,7 +385,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
       "detail": "var.aws_region"
     },
     {
@@ -393,7 +393,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-asg-chef",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/variables.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/variables.tf",
       "detail": "key_name"
     },
     {
@@ -401,7 +401,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
       "detail": "ebs"
     },
     {
@@ -409,7 +409,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -417,7 +417,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
       "detail": "availability_zone"
     },
     {
@@ -425,7 +425,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
       "detail": "aws_ebs_volume.ebs.id"
     },
     {
@@ -433,7 +433,7 @@
       "kind": "lifecycle",
       "semantic_role": "control_plane",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
       "detail": "0"
     },
     {
@@ -441,7 +441,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
       "detail": "size"
     },
     {
@@ -449,7 +449,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
       "detail": "tags"
     },
     {
@@ -457,7 +457,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
       "detail": "Name"
     },
     {
@@ -465,7 +465,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
       "detail": "type"
     },
     {
@@ -481,7 +481,7 @@
       "kind": "output",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
       "detail": "availability_zone"
     },
     {
@@ -489,7 +489,7 @@
       "kind": "output",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
       "detail": "id"
     },
     {
@@ -497,7 +497,7 @@
       "kind": "output",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
       "detail": "size"
     },
     {
@@ -505,7 +505,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
       "detail": "aws"
     },
     {
@@ -513,7 +513,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
       "detail": "var.availability_zone"
     },
     {
@@ -521,7 +521,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
       "detail": "var.aws_region"
     },
     {
@@ -529,7 +529,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
       "detail": "var.ebs_name"
     },
     {
@@ -537,7 +537,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.ebs",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
       "detail": "var.ebs_size"
     },
     {
@@ -545,7 +545,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "ebs_example"
     },
     {
@@ -553,7 +553,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "__comments__"
     },
     {
@@ -561,7 +561,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "value"
     },
     {
@@ -569,7 +569,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -577,7 +577,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "ami"
     },
     {
@@ -585,7 +585,7 @@
       "kind": "connection",
       "semantic_role": "sink",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "0"
     },
     {
@@ -593,7 +593,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "aws_instance.ebs_example.id"
     },
     {
@@ -601,7 +601,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "instance_type"
     },
     {
@@ -609,7 +609,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "key_name"
     },
     {
@@ -617,7 +617,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
       "detail": "aws_instance.ebs_example.private_ip"
     },
     {
@@ -625,7 +625,7 @@
       "kind": "user_data",
       "semantic_role": "sink",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "user_data"
     },
     {
@@ -633,7 +633,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "ebs_att"
     },
     {
@@ -641,7 +641,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -649,7 +649,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "device_name"
     },
     {
@@ -657,7 +657,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "instance_id"
     },
     {
@@ -665,7 +665,7 @@
       "kind": "lifecycle",
       "semantic_role": "control_plane",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "0"
     },
     {
@@ -673,7 +673,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "skip_destroy"
     },
     {
@@ -681,7 +681,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "volume_id"
     },
     {
@@ -689,7 +689,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "amazon_windows_2012R2"
     },
     {
@@ -697,7 +697,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -705,7 +705,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "filter"
     },
     {
@@ -713,7 +713,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "name"
     },
     {
@@ -721,7 +721,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "values"
     },
     {
@@ -729,7 +729,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
       "detail": "data.aws_ami.amazon_windows_2012R2.id"
     },
     {
@@ -737,7 +737,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "data.aws_ami.amazon_windows_2012R2.image_id"
     },
     {
@@ -745,7 +745,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "most_recent"
     },
     {
@@ -753,7 +753,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "owners"
     },
     {
@@ -761,7 +761,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "ebs_volume"
     },
     {
@@ -769,7 +769,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -777,7 +777,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "filter"
     },
     {
@@ -785,7 +785,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "name"
     },
     {
@@ -793,7 +793,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "values"
     },
     {
@@ -801,7 +801,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "most_recent"
     },
     {
@@ -809,7 +809,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "data.aws_ebs_volume.ebs_volume.volume_id"
     },
     {
@@ -825,7 +825,7 @@
       "kind": "output",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
       "detail": "image_id"
     },
     {
@@ -833,7 +833,7 @@
       "kind": "output",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
       "detail": "private_ip"
     },
     {
@@ -841,7 +841,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "aws"
     },
     {
@@ -849,7 +849,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "var.admin_password"
     },
     {
@@ -857,7 +857,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "var.aws_region"
     },
     {
@@ -865,7 +865,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "var.ebs_name"
     },
     {
@@ -873,7 +873,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-ebs-mount.instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
       "detail": "var.key_name"
     },
     {
@@ -881,7 +881,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "asg_user_data.tpl"
     },
     {
@@ -889,7 +889,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "winrm"
     },
     {
@@ -897,7 +897,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "__comments__"
     },
     {
@@ -905,7 +905,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "value"
     },
     {
@@ -913,7 +913,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -921,7 +921,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "ami"
     },
     {
@@ -929,7 +929,7 @@
       "kind": "connection",
       "semantic_role": "sink",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "0"
     },
     {
@@ -937,7 +937,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "value"
     },
     {
@@ -945,7 +945,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "instance_type"
     },
     {
@@ -953,7 +953,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "key_name"
     },
     {
@@ -961,7 +961,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
       "detail": "aws_instance.winrm.private_ip"
     },
     {
@@ -969,7 +969,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "security_groups"
     },
     {
@@ -977,7 +977,7 @@
       "kind": "user_data",
       "semantic_role": "sink",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "user_data"
     },
     {
@@ -985,7 +985,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "default"
     },
     {
@@ -993,7 +993,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "__comments__"
     },
     {
@@ -1001,7 +1001,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "value"
     },
     {
@@ -1009,7 +1009,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -1017,7 +1017,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "description"
     },
     {
@@ -1025,7 +1025,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "egress"
     },
     {
@@ -1033,7 +1033,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "cidr_blocks"
     },
     {
@@ -1041,7 +1041,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "from_port"
     },
     {
@@ -1049,7 +1049,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "protocol"
     },
     {
@@ -1057,7 +1057,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "to_port"
     },
     {
@@ -1065,7 +1065,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "ingress"
     },
     {
@@ -1073,7 +1073,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "cidr_blocks"
     },
     {
@@ -1081,7 +1081,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "from_port"
     },
     {
@@ -1089,7 +1089,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "protocol"
     },
     {
@@ -1097,7 +1097,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "to_port"
     },
     {
@@ -1105,7 +1105,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "name"
     },
     {
@@ -1113,7 +1113,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "amazon_windows_2012R2"
     },
     {
@@ -1121,7 +1121,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -1129,7 +1129,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "filter"
     },
     {
@@ -1137,7 +1137,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "name"
     },
     {
@@ -1145,7 +1145,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "values"
     },
     {
@@ -1153,7 +1153,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
       "detail": "data.aws_ami.amazon_windows_2012R2.id"
     },
     {
@@ -1161,7 +1161,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "data.aws_ami.amazon_windows_2012R2.image_id"
     },
     {
@@ -1169,7 +1169,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "most_recent"
     },
     {
@@ -1177,7 +1177,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "owners"
     },
     {
@@ -1193,7 +1193,7 @@
       "kind": "output",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
       "detail": "image_id"
     },
     {
@@ -1201,7 +1201,7 @@
       "kind": "output",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
       "detail": "private_ip"
     },
     {
@@ -1209,7 +1209,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "aws"
     },
     {
@@ -1217,7 +1217,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "var.admin_password"
     },
     {
@@ -1225,7 +1225,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "var.aws_region"
     },
     {
@@ -1233,7 +1233,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.aws-winrm-instance",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
       "detail": "var.key_name"
     },
     {
@@ -1241,7 +1241,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "asg_user_data.tpl"
     },
     {
@@ -1249,7 +1249,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "winrm"
     },
     {
@@ -1257,7 +1257,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "__comments__"
     },
     {
@@ -1265,7 +1265,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "value"
     },
     {
@@ -1273,7 +1273,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -1281,7 +1281,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "ami"
     },
     {
@@ -1289,7 +1289,7 @@
       "kind": "connection",
       "semantic_role": "sink",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "0"
     },
     {
@@ -1297,7 +1297,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "value"
     },
     {
@@ -1305,7 +1305,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "instance_type"
     },
     {
@@ -1313,7 +1313,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "key_name"
     },
     {
@@ -1321,7 +1321,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
       "detail": "aws_instance.winrm.private_ip"
     },
     {
@@ -1329,7 +1329,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "security_groups"
     },
     {
@@ -1337,7 +1337,7 @@
       "kind": "user_data",
       "semantic_role": "sink",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "user_data"
     },
     {
@@ -1345,7 +1345,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "default"
     },
     {
@@ -1353,7 +1353,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "__comments__"
     },
     {
@@ -1361,7 +1361,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "value"
     },
     {
@@ -1369,7 +1369,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -1377,7 +1377,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "description"
     },
     {
@@ -1385,7 +1385,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "egress"
     },
     {
@@ -1393,7 +1393,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "cidr_blocks"
     },
     {
@@ -1401,7 +1401,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "from_port"
     },
     {
@@ -1409,7 +1409,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "protocol"
     },
     {
@@ -1417,7 +1417,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "to_port"
     },
     {
@@ -1425,7 +1425,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "ingress"
     },
     {
@@ -1433,7 +1433,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "cidr_blocks"
     },
     {
@@ -1441,7 +1441,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "from_port"
     },
     {
@@ -1449,7 +1449,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "protocol"
     },
     {
@@ -1457,7 +1457,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "to_port"
     },
     {
@@ -1465,7 +1465,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "name"
     },
     {
@@ -1473,7 +1473,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
       "detail": "data.aws_ami.amazon_windows_2012R2.id"
     },
     {
@@ -1481,7 +1481,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "amazon_windows_2016"
     },
     {
@@ -1489,7 +1489,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -1497,7 +1497,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "filter"
     },
     {
@@ -1505,7 +1505,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "name"
     },
     {
@@ -1513,7 +1513,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "values"
     },
     {
@@ -1521,7 +1521,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "data.aws_ami.amazon_windows_2016.image_id"
     },
     {
@@ -1529,7 +1529,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "most_recent"
     },
     {
@@ -1537,7 +1537,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "owners"
     },
     {
@@ -1553,7 +1553,7 @@
       "kind": "output",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
       "detail": "image_id"
     },
     {
@@ -1561,7 +1561,7 @@
       "kind": "output",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
       "detail": "private_ip"
     },
     {
@@ -1569,7 +1569,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "aws"
     },
     {
@@ -1577,7 +1577,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "var.admin_password"
     },
     {
@@ -1585,7 +1585,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "var.aws_region"
     },
     {
@@ -1593,7 +1593,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.hub",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
       "detail": "var.key_name"
     },
     {
@@ -1601,7 +1601,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "asg_user_data.tpl"
     },
     {
@@ -1609,7 +1609,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "example"
     },
     {
@@ -1617,7 +1617,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -1625,7 +1625,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "availability_zones"
     },
     {
@@ -1633,7 +1633,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "default_cooldown"
     },
     {
@@ -1641,7 +1641,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "desired_capability"
     },
     {
@@ -1649,7 +1649,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "force_delete"
     },
     {
@@ -1657,7 +1657,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "health_check_grace_period"
     },
     {
@@ -1665,7 +1665,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "health_check_type"
     },
     {
@@ -1673,7 +1673,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "launch_configuration"
     },
     {
@@ -1681,7 +1681,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "max_size"
     },
     {
@@ -1689,7 +1689,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "min_size"
     },
     {
@@ -1697,7 +1697,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "name"
     },
     {
@@ -1705,7 +1705,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "tag"
     },
     {
@@ -1713,7 +1713,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "key"
     },
     {
@@ -1721,7 +1721,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "propagate_at_launch"
     },
     {
@@ -1729,7 +1729,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "value"
     },
     {
@@ -1737,7 +1737,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "vpc_zone_identifier"
     },
     {
@@ -1745,7 +1745,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "example"
     },
     {
@@ -1753,7 +1753,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -1761,7 +1761,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "iam_instance_profile"
     },
     {
@@ -1769,7 +1769,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "image_id"
     },
     {
@@ -1777,7 +1777,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "instance_type"
     },
     {
@@ -1785,7 +1785,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "key_name"
     },
     {
@@ -1793,7 +1793,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "name"
     },
     {
@@ -1801,7 +1801,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "root_block_device"
     },
     {
@@ -1809,7 +1809,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "volume_size"
     },
     {
@@ -1817,7 +1817,7 @@
       "kind": "user_data",
       "semantic_role": "sink",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "user_data"
     },
     {
@@ -1825,7 +1825,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "amazon_windows_2016"
     },
     {
@@ -1833,7 +1833,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -1841,7 +1841,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "filter"
     },
     {
@@ -1849,7 +1849,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "name"
     },
     {
@@ -1857,7 +1857,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "values"
     },
     {
@@ -1865,7 +1865,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "data.aws_ami.amazon_windows_2016.image_id"
     },
     {
@@ -1873,7 +1873,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "most_recent"
     },
     {
@@ -1881,7 +1881,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "owners"
     },
     {
@@ -1889,7 +1889,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "asg_user_data"
     },
     {
@@ -1897,7 +1897,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -1905,7 +1905,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "rendered"
     },
     {
@@ -1913,7 +1913,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "template"
     },
     {
@@ -1921,7 +1921,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "vars"
     },
     {
@@ -1929,7 +1929,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "hub_url"
     },
     {
@@ -1937,7 +1937,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "password"
     },
     {
@@ -1953,7 +1953,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "aws"
     },
     {
@@ -1961,7 +1961,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "var.admin_password"
     },
     {
@@ -1969,7 +1969,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "var.aws_region"
     },
     {
@@ -1977,7 +1977,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
       "detail": "var.hub_url"
     },
     {
@@ -1985,7 +1985,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "39525943.choco-selenium-grid.nodes",
-      "source_file": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/variables.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/variables.tf",
       "detail": "key_name"
     }
   ],
@@ -3271,10 +3271,10 @@
   ],
   "modules": {
     "39525943.aws-asg-chef": {
-      "directory": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef",
+      "directory": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef",
       "source_files": [
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/variables.tf"
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/main.tf",
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-asg-chef/variables.tf"
       ],
       "variables": [
         "aws_region",
@@ -3285,11 +3285,11 @@
       "parse_errors": []
     },
     "39525943.aws-ebs-mount.ebs": {
-      "directory": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs",
+      "directory": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs",
       "source_files": [
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/vars.tf"
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/main.tf",
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/outputs.tf",
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/ebs/vars.tf"
       ],
       "variables": [
         "availability_zone",
@@ -3306,11 +3306,11 @@
       "parse_errors": []
     },
     "39525943.aws-ebs-mount.instance": {
-      "directory": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance",
+      "directory": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance",
       "source_files": [
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/vars.tf"
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/main.tf",
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/outputs.tf",
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-ebs-mount/instance/vars.tf"
       ],
       "variables": [
         "admin_password",
@@ -3326,11 +3326,11 @@
       "parse_errors": []
     },
     "39525943.aws-winrm-instance": {
-      "directory": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance",
+      "directory": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance",
       "source_files": [
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/variables.tf"
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/main.tf",
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/outputs.tf",
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/aws-winrm-instance/variables.tf"
       ],
       "variables": [
         "admin_password",
@@ -3345,11 +3345,11 @@
       "parse_errors": []
     },
     "39525943.choco-selenium-grid.hub": {
-      "directory": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub",
+      "directory": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub",
       "source_files": [
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/variables.tf"
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/main.tf",
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/outputs.tf",
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/hub/variables.tf"
       ],
       "variables": [
         "admin_password",
@@ -3364,10 +3364,10 @@
       "parse_errors": []
     },
     "39525943.choco-selenium-grid.nodes": {
-      "directory": "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes",
+      "directory": "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes",
       "source_files": [
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
-        "/home/moazen/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/variables.tf"
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/main.tf",
+        "/home/XXXX-8/IaC/TerraDS/39525943_extract_x_zb1gnh/39525943/choco-selenium-grid/nodes/variables.tf"
       ],
       "variables": [
         "admin_password",

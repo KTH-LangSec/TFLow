@@ -4,7 +4,7 @@
     "edge_count": 25
   },
   "warnings": [
-    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/.terraform/modules/modules.json"
+    "Remote modules requested but module manifest was not found: /home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/.terraform/modules/modules.json"
   ],
   "nodes": [
     {
@@ -12,7 +12,7 @@
       "kind": "file_input",
       "semantic_role": "artifact",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "file"
     },
     {
@@ -20,7 +20,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "sns-topic"
     },
     {
@@ -28,7 +28,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -36,7 +36,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "name"
     },
     {
@@ -44,7 +44,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/outputs.tf",
       "detail": "aws_cloudformation_stack.sns-topic.outputs["
     },
     {
@@ -52,7 +52,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "tags"
     },
     {
@@ -60,7 +60,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "template_body"
     },
     {
@@ -68,7 +68,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "cloudformation_sns_stack"
     },
     {
@@ -76,7 +76,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "__is_block__"
     },
     {
@@ -84,7 +84,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "rendered"
     },
     {
@@ -92,7 +92,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "template"
     },
     {
@@ -100,7 +100,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "vars"
     },
     {
@@ -108,7 +108,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "display_name"
     },
     {
@@ -116,7 +116,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "email_address"
     },
     {
@@ -124,7 +124,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "protocol"
     },
     {
@@ -140,7 +140,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "Terraform"
     },
     {
@@ -148,7 +148,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "Terraform-Module"
     },
     {
@@ -156,7 +156,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "local.default_tags"
     },
     {
@@ -164,7 +164,7 @@
       "kind": "output",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/outputs.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/outputs.tf",
       "detail": "arn"
     },
     {
@@ -172,7 +172,7 @@
       "kind": "builtin",
       "semantic_role": "reference",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "path.module"
     },
     {
@@ -180,7 +180,7 @@
       "kind": "terraform",
       "semantic_role": "control_plane",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/versions.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/versions.tf",
       "detail": "terraform"
     },
     {
@@ -188,7 +188,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "var.additional_tags"
     },
     {
@@ -196,7 +196,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "var.display_name"
     },
     {
@@ -204,7 +204,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "var.email_address"
     },
     {
@@ -212,7 +212,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/variables.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/variables.tf",
       "detail": "owner"
     },
     {
@@ -220,7 +220,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "var.protocol"
     },
     {
@@ -228,7 +228,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "55243124",
-      "source_file": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+      "source_file": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
       "detail": "var.stack_name"
     }
   ],
@@ -386,12 +386,12 @@
   ],
   "modules": {
     "55243124": {
-      "directory": "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124",
+      "directory": "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124",
       "source_files": [
-        "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
-        "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/outputs.tf",
-        "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/variables.tf",
-        "/home/moazen/IaC/TerraDS/55243124_extract_07e84blb/55243124/versions.tf"
+        "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/main.tf",
+        "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/outputs.tf",
+        "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/variables.tf",
+        "/home/XXXX-8/IaC/TerraDS/55243124_extract_07e84blb/55243124/versions.tf"
       ],
       "variables": [
         "additional_tags",

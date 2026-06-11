@@ -4,8 +4,8 @@
     "edge_count": 0
   },
   "warnings": [
-    "Remote modules requested but module manifest was not found: /home/moazen/IaC/TerraDS/47937678_extract_5mqhko5s/47937678/.terraform/modules/modules.json",
-    "Failed to parse /home/moazen/IaC/TerraDS/47937678_extract_5mqhko5s/47937678/deploy.tf: Unexpected token Token('COMMA', ',') at line 81, column 25.\nExpected one of: \n\t* FALSE\n\t* ELSE\n\t* NAME\n\t* IN\n\t* ENDFOR\n\t* ENDIF\n\t* IF\n\t* NL_OR_COMMENT\n\t* RBRACE\n\t* TRUE\n\t* FOR_EACH\n\t* NULL\n\t* FOR\n"
+    "Remote modules requested but module manifest was not found: /home/XXXX-8/IaC/TerraDS/47937678_extract_5mqhko5s/47937678/.terraform/modules/modules.json",
+    "Failed to parse /home/XXXX-8/IaC/TerraDS/47937678_extract_5mqhko5s/47937678/deploy.tf: Unexpected token Token('COMMA', ',') at line 81, column 25.\nExpected one of: \n\t* FALSE\n\t* ELSE\n\t* NAME\n\t* IN\n\t* ENDFOR\n\t* ENDIF\n\t* IF\n\t* NL_OR_COMMENT\n\t* RBRACE\n\t* TRUE\n\t* FOR_EACH\n\t* NULL\n\t* FOR\n"
   ],
   "nodes": [
     {
@@ -20,15 +20,15 @@
   "edges": [],
   "modules": {
     "47937678": {
-      "directory": "/home/moazen/IaC/TerraDS/47937678_extract_5mqhko5s/47937678",
+      "directory": "/home/XXXX-8/IaC/TerraDS/47937678_extract_5mqhko5s/47937678",
       "source_files": [
-        "/home/moazen/IaC/TerraDS/47937678_extract_5mqhko5s/47937678/deploy.tf"
+        "/home/XXXX-8/IaC/TerraDS/47937678_extract_5mqhko5s/47937678/deploy.tf"
       ],
       "variables": [],
       "outputs": [],
       "module_calls": [],
       "parse_errors": [
-        "Failed to parse /home/moazen/IaC/TerraDS/47937678_extract_5mqhko5s/47937678/deploy.tf: Unexpected token Token('COMMA', ',') at line 81, column 25.\nExpected one of: \n\t* FALSE\n\t* ELSE\n\t* NAME\n\t* IN\n\t* ENDFOR\n\t* ENDIF\n\t* IF\n\t* NL_OR_COMMENT\n\t* RBRACE\n\t* TRUE\n\t* FOR_EACH\n\t* NULL\n\t* FOR\n"
+        "Failed to parse /home/XXXX-8/IaC/TerraDS/47937678_extract_5mqhko5s/47937678/deploy.tf: Unexpected token Token('COMMA', ',') at line 81, column 25.\nExpected one of: \n\t* FALSE\n\t* ELSE\n\t* NAME\n\t* IN\n\t* ENDFOR\n\t* ENDIF\n\t* IF\n\t* NL_OR_COMMENT\n\t* RBRACE\n\t* TRUE\n\t* FOR_EACH\n\t* NULL\n\t* FOR\n"
       ]
     }
   }
