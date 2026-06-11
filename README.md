@@ -25,4 +25,4 @@ It includes the evaluation results, the implementation of KICS queries using OPA
 Each folder contains a README with more details on the contents and how to run the code. 
 
 ## Updated TerraDS Dataset
-We use updated version of the TerraDS dataset in evaluation. This dataset is accessible at [TerraDS GitHub Repository](https://figshare.com/s/c17bcc090520e61bf714). All IDs in the evaluation results correspond to the IDs in this updated dataset. 
+We use updated version of the TerraDS dataset in evaluation. This dataset is accessible at [TerraDS Repository](https://figshare.com/s/c17bcc090520e61bf714). All IDs in the evaluation results correspond to the IDs in this updated dataset. 
