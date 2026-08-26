@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "node_count": 2,
+    "edge_count": 0
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/aws__aws-toolkit-vscode_extract_we6nanz4/aws__aws-toolkit-vscode/packages/core/src/testFixtures/workspaceFolder/terraform-plain-sam-app/src/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "aws__aws-toolkit-vscode.packages.core.src.testFixtures.workspaceFolder.terraform-plain-sam-app.src::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "aws__aws-toolkit-vscode.packages.core.src.testFixtures.workspaceFolder.terraform-plain-sam-app.src",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-toolkit-vscode.packages.core.src.testFixtures.workspaceFolder.terraform-plain-sam-app.src::provider.linode",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "aws__aws-toolkit-vscode.packages.core.src.testFixtures.workspaceFolder.terraform-plain-sam-app.src",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-toolkit-vscode_extract_we6nanz4/aws__aws-toolkit-vscode/packages/core/src/testFixtures/workspaceFolder/terraform-plain-sam-app/src/app.tf",
+      "detail": "linode",
+      "metadata": {}
+    }
+  ],
+  "edges": [],
+  "modules": {
+    "aws__aws-toolkit-vscode.packages.core.src.testFixtures.workspaceFolder.terraform-plain-sam-app.src": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-toolkit-vscode_extract_we6nanz4/aws__aws-toolkit-vscode/packages/core/src/testFixtures/workspaceFolder/terraform-plain-sam-app/src",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-toolkit-vscode_extract_we6nanz4/aws__aws-toolkit-vscode/packages/core/src/testFixtures/workspaceFolder/terraform-plain-sam-app/src/app.tf"
+      ],
+      "variables": [],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

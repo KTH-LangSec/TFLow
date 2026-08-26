@@ -13,6 +13,7 @@ SEMANTIC_ROLE_BY_KIND = {
     "output": "symbol",
     "resource": "symbol",
     "data": "symbol",
+    "ephemeral": "symbol",
     "module": "symbol",
     "provider_config": "control_plane",
     "backend_config": "control_plane",

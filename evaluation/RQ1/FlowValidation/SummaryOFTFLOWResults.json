@@ -1,0 +1,207 @@
+{
+  "total_apps": 88,
+  "processed_apps": 88,
+  "processed_app_ids": [
+    "Azure-Samples__AI-Gateway",
+    "Azure-Samples__aks-store-demo",
+    "Azure-Samples__ai-policy-engine",
+    "Azure-Samples__APIM-Unified-AI-Gateway-Sample",
+    "Azure-Samples__Copilot-Studio-with-Azure-AI-Search",
+    "Azure-Samples__azd-starter-terraform",
+    "Azure-Samples__avm-terraform-labs",
+    "Azure-Samples__azure-devops-terraform-oidc-ci-cd",
+    "Azure-Samples__azure-functions-flex-consumption-samples",
+    "Azure-Samples__azure-ai-translator-accelerators",
+    "Azure-Samples__azure-search-power-skills",
+    "Azure-Samples__claude",
+    "Azure-Samples__data-extraction-using-azure-content-understanding",
+    "Azure-Samples__github-terraform-oidc-ci-cd",
+    "Azure-Samples__open-source-labs",
+    "Azure-Samples__sonic-brief",
+    "Azure-Samples__todo-python-mongo-terraform",
+    "GoogleCloudPlatform__agent-starter-pack",
+    "Azure-Samples__azuresandbox",
+    "Azure-Samples__azure-spring-boot-samples",
+    "Azure-Samples__tutor",
+    "GoogleCloudPlatform__bank-of-anthos",
+    "GoogleCloudPlatform__applied-ai-engineering-samples",
+    "GoogleCloudPlatform__cloud-code-samples",
+    "GoogleCloudPlatform__bigquery-utils",
+    "GoogleCloudPlatform__cloud-foundation-toolkit",
+    "GoogleCloudPlatform__cluster-toolkit",
+    "GoogleCloudPlatform__devrel-demos",
+    "GoogleCloudPlatform__gcping",
+    "GoogleCloudPlatform__gcpdiag",
+    "GoogleCloudPlatform__genai-for-marketing",
+    "GoogleCloudPlatform__k8s-config-connector",
+    "GoogleCloudPlatform__microservices-demo",
+    "GoogleCloudPlatform__DataflowTemplates",
+    "GoogleCloudPlatform__mlops-on-gcp",
+    "GoogleCloudPlatform__training-data-analyst",
+    "GoogleCloudPlatform__kubernetes-engine-samples",
+    "agones-dev__agones",
+    "aws__Trusted-Advisor-Tools",
+    "aws__Unified-Studio-for-Amazon-Sagemaker",
+    "aws__aws-sam-cli",
+    "aws__aws-toolkit-vscode",
+    "aws__aws-xray-sdk-go",
+    "aws__amazon-cloudwatch-agent-test",
+    "aws__aws-xray-sdk-python",
+    "GoogleCloudPlatform__professional-services",
+    "awslabs__aft-blueprints",
+    "awslabs__aiops-modules",
+    "awslabs__ai-on-eks",
+    "awslabs__agentcore-samples",
+    "awslabs__amazon-timestream-tools",
+    "awslabs__aws-deployment-framework",
+    "awslabs__aws-config-rdk",
+    "awslabs__ec2-spot-labs",
+    "awslabs__ec2-spot-workshops",
+    "awslabs__fullstack-solution-template-for-agentcore",
+    "awslabs__data-on-eks",
+    "awslabs__awsome-distributed-ai",
+    "awslabs__harmonix",
+    "awslabs__mountpoint-s3-csi-driver",
+    "awslabs__minimum-viable-dataspace-on-aws",
+    "awslabs__sandbox-accounts-for-events",
+    "awslabs__serverless-rules",
+    "awslabs__security-hardened-amis-for-eks",
+    "awslabs__threat-designer",
+    "microsoft__AIOpsLab",
+    "microsoft__CAIRA",
+    "microsoft__Dynamics-365-FastTrack-Implementation-Assets",
+    "microsoft__OpenAIWorkshop",
+    "microsoft__WhatTheHack",
+    "microsoft__aitour26-WRK570-improving-ops-with-azure-copilot-and-github-copilot",
+    "microsoft__all-things-azure",
+    "microsoft__azure-redcap-paas",
+    "microsoft__azure_arc",
+    "microsoft__dstoolkit-mlops-v2",
+    "microsoft__AzureTRE",
+    "GoogleCloudPlatform__data-analytics-golden-demo",
+    "microsoft__fabric-terraform-quickstart",
+    "microsoft__genaiops-azureaisdk-template",
+    "microsoft__llm-as-judge",
+    "microsoft__multimodal-ai",
+    "microsoft__physical-ai-toolchain",
+    "microsoft__planetary-computer-apis",
+    "microsoft__terraform-provider-azuredevops",
+    "microsoft__retina",
+    "GoogleCloudPlatform__cloud-foundation-fabric",
+    "microsoft__edge-ai",
+    "awslabs__genai-idp-terraform"
+  ],
+  "failed_apps": 2,
+  "subclasses": [
+    {
+      "id": "2.1",
+      "reachable_app_count": 19,
+      "total_path_count": 210,
+      "total_source_node_count": 3721,
+      "total_sink_node_count": 8528,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 210
+        },
+        "sink": {
+          "attribute": 210
+        }
+      }
+    },
+    {
+      "id": "2.2",
+      "reachable_app_count": 40,
+      "total_path_count": 515,
+      "total_source_node_count": 3766,
+      "total_sink_node_count": 4806,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 502,
+          "file_input": 13
+        },
+        "sink": {
+          "provider_config": 515
+        }
+      }
+    },
+    {
+      "id": "2.3",
+      "reachable_app_count": 4,
+      "total_path_count": 23,
+      "total_source_node_count": 63,
+      "total_sink_node_count": 189467,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "data": 23
+        },
+        "sink": {
+          "attribute": 23
+        }
+      }
+    },
+    {
+      "id": "3.1",
+      "reachable_app_count": 11,
+      "total_path_count": 235,
+      "total_source_node_count": 3475,
+      "total_sink_node_count": 904,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 235
+        },
+        "sink": {
+          "local_exec": 233,
+          "remote_exec": 2
+        }
+      }
+    },
+    {
+      "id": "3.2",
+      "reachable_app_count": 1,
+      "total_path_count": 2,
+      "total_source_node_count": 45,
+      "total_sink_node_count": 1475,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "data": 2
+        },
+        "sink": {
+          "data": 2
+        }
+      }
+    },
+    {
+      "id": "3.3",
+      "reachable_app_count": 2,
+      "total_path_count": 4,
+      "total_source_node_count": 416,
+      "total_sink_node_count": 9982,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "data": 4
+        },
+        "sink": {
+          "attribute": 3,
+          "module_input": 1
+        }
+      }
+    },
+    {
+      "id": "4.1",
+      "reachable_app_count": 13,
+      "total_path_count": 72,
+      "total_source_node_count": 479,
+      "total_sink_node_count": 11420,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 49,
+          "resource": 10,
+          "data": 13
+        },
+        "sink": {
+          "output": 72
+        }
+      }
+    }
+  ]
+}

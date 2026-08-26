@@ -1,0 +1,2946 @@
+{
+  "metadata": {
+    "node_count": 183,
+    "edge_count": 192
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "claude_haiku",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "body",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "properties",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.model",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "model",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.model.format",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "format",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.model.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.model.version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "version",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.modelProviderData",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "modelProviderData",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.modelProviderData.countryCode",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "countryCode",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.modelProviderData.industry",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "industry",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.modelProviderData.organizationName",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "organizationName",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.raiPolicyName",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "raiPolicyName",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.versionUpgradeOption",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "versionUpgradeOption",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.sku.capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "capacity",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.sku.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "count",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.parent_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "parent_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.response_export_values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "response_export_values",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.schema_validation_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "schema_validation_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "claude_opus",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "body",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "properties",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.model",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "model",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.model.format",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "format",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.model.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.model.version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "version",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.modelProviderData",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "modelProviderData",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.modelProviderData.countryCode",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "countryCode",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.modelProviderData.industry",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "industry",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.modelProviderData.organizationName",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "organizationName",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.raiPolicyName",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "raiPolicyName",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.versionUpgradeOption",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "versionUpgradeOption",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.sku.capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "capacity",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.sku.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "count",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.parent_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "parent_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.response_export_values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "response_export_values",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.schema_validation_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "schema_validation_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "claude_sonnet",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "body",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "properties",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.model",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "model",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.model.format",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "format",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.model.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.model.version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "version",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.modelProviderData",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "modelProviderData",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.modelProviderData.countryCode",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "countryCode",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.modelProviderData.industry",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "industry",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.modelProviderData.organizationName",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "organizationName",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.raiPolicyName",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "raiPolicyName",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.versionUpgradeOption",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "versionUpgradeOption",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.sku.capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "capacity",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.sku.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "count",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.parent_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "parent_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.response_export_values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "response_export_values",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.schema_validation_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "schema_validation_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "foundry",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "body",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.kind",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "kind",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.properties",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "properties",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.properties.allowProjectManagement",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "allowProjectManagement",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.properties.customSubDomainName",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "customSubDomainName",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.properties.disableLocalAuth",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "disableLocalAuth",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.properties.publicNetworkAccess",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "publicNetworkAccess",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.sku.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "azapi_resource.foundry.id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.identity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "identity",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.identity.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.parent_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "parent_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.response_export_values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "response_export_values",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "project",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.body",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "body",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.body.properties",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "properties",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.identity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "identity",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.identity.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.parent_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "parent_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.response_export_values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "response_export_values",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "rg",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "azurerm_resource_group.rg.id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "foundry_project_manager",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "count",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.principal_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "principal_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.role_definition_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "role_definition_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.scope",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "scope",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "foundry_user",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "count",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.principal_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "principal_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.role_definition_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "role_definition_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.scope",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "scope",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::local.account_name",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "local.account_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::local.azd-env-name",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "azd-env-name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::local.effective_haiku_capacity",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "local.effective_haiku_capacity",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::local.effective_haiku_model",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "local.effective_haiku_model",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::local.effective_opus_capacity",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "local.effective_opus_capacity",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::local.effective_opus_model",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "local.effective_opus_model",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::local.effective_sonnet_capacity",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "local.effective_sonnet_capacity",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::local.effective_sonnet_model",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "local.effective_sonnet_model",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::local.name_suffix",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "local.name_suffix",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::local.project_name",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "local.project_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::local.tags",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "local.tags",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::output.AZURE_LOCATION",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/outputs.tf",
+      "detail": "AZURE_LOCATION",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::output.AZURE_RESOURCE_GROUP",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/outputs.tf",
+      "detail": "AZURE_RESOURCE_GROUP",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::output.CLAUDE_BASE_URL",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/outputs.tf",
+      "detail": "CLAUDE_BASE_URL",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::output.CLAUDE_DEPLOYMENT_NAME",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/outputs.tf",
+      "detail": "CLAUDE_DEPLOYMENT_NAME",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::output.CLAUDE_HAIKU_DEPLOYMENT_NAME",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/outputs.tf",
+      "detail": "CLAUDE_HAIKU_DEPLOYMENT_NAME",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::output.CLAUDE_OPUS_DEPLOYMENT_NAME",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/outputs.tf",
+      "detail": "CLAUDE_OPUS_DEPLOYMENT_NAME",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::output.CLAUDE_SONNET_DEPLOYMENT_NAME",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/outputs.tf",
+      "detail": "CLAUDE_SONNET_DEPLOYMENT_NAME",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::output.FOUNDRY_ACCOUNT_NAME",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/outputs.tf",
+      "detail": "FOUNDRY_ACCOUNT_NAME",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::output.FOUNDRY_PROJECT_ENDPOINT",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/outputs.tf",
+      "detail": "FOUNDRY_PROJECT_ENDPOINT",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::provider.azapi",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/provider.tf",
+      "detail": "azapi",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::provider.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/provider.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "suffix",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix.length",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "length",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix.numeric",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "numeric",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix.special",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "special",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix.upper",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "upper",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/provider.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::terraform.backend.local",
+      "kind": "backend_config",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/provider.tf",
+      "detail": "local",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::terraform.required_providers.azapi",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/provider.tf",
+      "detail": "azapi",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::terraform.required_providers.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/provider.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::terraform.required_providers.random",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/provider.tf",
+      "detail": "random",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::terraform.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/provider.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.assign_rbac",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "var.assign_rbac",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.base_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "base_name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.claude_country_code",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "var.claude_country_code",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": true,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.claude_country_code.condition",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "condition",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.claude_country_code.error_message",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "error_message",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.claude_industry",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "var.claude_industry",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": true,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.claude_industry.condition",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "condition",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.claude_industry.error_message",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "error_message",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.claude_organization_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "var.claude_organization_name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.environment_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "var.environment_name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.haiku_capacity",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "haiku_capacity",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.haiku_model",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "haiku_model",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.location",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "var.location",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": true,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.location.condition",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "condition",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.location.error_message",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "error_message",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.model_capacity",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "model_capacity",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.model_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "model_name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.model_version",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "var.model_version",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.opus_capacity",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "opus_capacity",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.opus_model",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "opus_model",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.principal_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+      "detail": "var.principal_id",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.sonnet_capacity",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "sonnet_capacity",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.sonnet_model",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf",
+      "detail": "sonnet_model",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__claude.infra-terraform.infra::var.subscription_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__claude.infra-terraform.infra",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/provider.tf",
+      "detail": "var.subscription_id",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "target": "Azure-Samples__claude.infra-terraform.infra::output.CLAUDE_DEPLOYMENT_NAME",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "target": "Azure-Samples__claude.infra-terraform.infra::output.CLAUDE_HAIKU_DEPLOYMENT_NAME",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.__comments__",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.__comments__.value",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.__is_block__",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.model",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.model.format",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.model.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.model.version",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.modelProviderData",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.modelProviderData.countryCode",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.modelProviderData.industry",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.modelProviderData.organizationName",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.raiPolicyName",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.versionUpgradeOption",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.sku",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.sku.capacity",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.sku.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.count",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.depends_on",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.parent_id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.response_export_values",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.schema_validation_enabled",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.type",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "target": "Azure-Samples__claude.infra-terraform.infra::output.CLAUDE_DEPLOYMENT_NAME",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "target": "Azure-Samples__claude.infra-terraform.infra::output.CLAUDE_OPUS_DEPLOYMENT_NAME",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.__is_block__",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.model",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.model.format",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.model.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.model.version",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.modelProviderData",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.modelProviderData.countryCode",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.modelProviderData.industry",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.modelProviderData.organizationName",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.raiPolicyName",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.versionUpgradeOption",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.sku",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.sku.capacity",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.sku.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.count",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.depends_on",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.parent_id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.response_export_values",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.schema_validation_enabled",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.type",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "target": "Azure-Samples__claude.infra-terraform.infra::output.CLAUDE_DEPLOYMENT_NAME",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "target": "Azure-Samples__claude.infra-terraform.infra::output.CLAUDE_SONNET_DEPLOYMENT_NAME",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.__is_block__",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.model",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.model.format",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.model.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.model.version",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.modelProviderData",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.modelProviderData.countryCode",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.modelProviderData.industry",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.modelProviderData.organizationName",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.raiPolicyName",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.versionUpgradeOption",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.sku",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.sku.capacity",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.sku.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.count",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.depends_on",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.parent_id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.response_export_values",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.schema_validation_enabled",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.type",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.__is_block__",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.kind",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.properties",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.properties.allowProjectManagement",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.properties.customSubDomainName",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.properties.disableLocalAuth",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.properties.publicNetworkAccess",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.sku",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.sku.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.parent_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.parent_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.parent_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.parent_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.scope",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.scope",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.identity",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.identity.type",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.location",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::output.CLAUDE_BASE_URL",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::output.FOUNDRY_ACCOUNT_NAME",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::output.FOUNDRY_PROJECT_ENDPOINT",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.parent_id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.response_export_values",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.tags",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.type",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.__is_block__",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.body",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.body.properties",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.identity",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.identity.type",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.location",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::output.FOUNDRY_PROJECT_ENDPOINT",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.parent_id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.response_export_values",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.tags",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.type",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.__is_block__",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.parent_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.location",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.location",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.location",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::output.AZURE_RESOURCE_GROUP",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.tags",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.__is_block__",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.count",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.principal_id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.role_definition_name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.scope",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.__is_block__",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.count",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.principal_id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.role_definition_name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.scope",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.account_name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.body.properties.customSubDomainName",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.account_name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.effective_haiku_capacity",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.sku.capacity",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.effective_haiku_model",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.model.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.effective_haiku_model",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.effective_haiku_model",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.effective_opus_capacity",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.sku.capacity",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.effective_opus_model",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.model.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.effective_opus_model",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.effective_opus_model",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.effective_sonnet_capacity",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.sku.capacity",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.effective_sonnet_model",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.model.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.effective_sonnet_model",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.effective_sonnet_model",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.name_suffix",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.name_suffix",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.name_suffix",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.project_name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.tags",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.foundry.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.tags",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.project.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::local.tags",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix.__is_block__",
+      "target": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix.length",
+      "target": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix.numeric",
+      "target": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix.special",
+      "target": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix.upper",
+      "target": "Azure-Samples__claude.infra-terraform.infra::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.assign_rbac",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.assign_rbac",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.claude_country_code",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.modelProviderData.countryCode",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.claude_country_code",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.modelProviderData.countryCode",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.claude_country_code",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.modelProviderData.countryCode",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.claude_country_code",
+      "target": "Azure-Samples__claude.infra-terraform.infra::var.claude_country_code.condition",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.claude_industry",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.modelProviderData.industry",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.claude_industry",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.modelProviderData.industry",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.claude_industry",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.modelProviderData.industry",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.claude_industry",
+      "target": "Azure-Samples__claude.infra-terraform.infra::var.claude_industry.condition",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.claude_organization_name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.modelProviderData.organizationName",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.claude_organization_name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.modelProviderData.organizationName",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.claude_organization_name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.modelProviderData.organizationName",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.environment_name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.environment_name",
+      "target": "Azure-Samples__claude.infra-terraform.infra::local.azd-env-name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.location",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_resource_group.rg.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.location",
+      "target": "Azure-Samples__claude.infra-terraform.infra::output.AZURE_LOCATION",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.location",
+      "target": "Azure-Samples__claude.infra-terraform.infra::var.location.condition",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.model_version",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_haiku.body.properties.model.version",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.model_version",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_opus.body.properties.model.version",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.model_version",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azapi_resource.claude_sonnet.body.properties.model.version",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.principal_id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.principal_id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_project_manager.principal_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.principal_id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.principal_id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::azurerm_role_assignment.foundry_user.principal_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.subscription_id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::provider.azapi",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__claude.infra-terraform.infra::var.subscription_id",
+      "target": "Azure-Samples__claude.infra-terraform.infra::provider.azurerm",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "Azure-Samples__claude.infra-terraform.infra": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/main.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/outputs.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/provider.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__claude_extract_10c6io4i/Azure-Samples__claude/infra-terraform/infra/variables.tf"
+      ],
+      "variables": [
+        "assign_rbac",
+        "base_name",
+        "claude_country_code",
+        "claude_industry",
+        "claude_organization_name",
+        "environment_name",
+        "haiku_capacity",
+        "haiku_model",
+        "location",
+        "model_capacity",
+        "model_name",
+        "model_version",
+        "opus_capacity",
+        "opus_model",
+        "principal_id",
+        "sonnet_capacity",
+        "sonnet_model",
+        "subscription_id"
+      ],
+      "outputs": [
+        "AZURE_LOCATION",
+        "AZURE_RESOURCE_GROUP",
+        "CLAUDE_BASE_URL",
+        "CLAUDE_DEPLOYMENT_NAME",
+        "CLAUDE_HAIKU_DEPLOYMENT_NAME",
+        "CLAUDE_OPUS_DEPLOYMENT_NAME",
+        "CLAUDE_SONNET_DEPLOYMENT_NAME",
+        "FOUNDRY_ACCOUNT_NAME",
+        "FOUNDRY_PROJECT_ENDPOINT"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

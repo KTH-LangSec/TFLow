@@ -1,0 +1,104 @@
+{
+  "app_id": "microsoft__azure_arc",
+  "reachability_summary": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/results/microsoft__azure_arc.graph.reachability.json",
+  "totals": {
+    "source_node_count": 572,
+    "sink_node_count": 1551
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 177,
+      "sink_node_count": 90,
+      "reachable": true,
+      "path_count": 1,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 1
+        },
+        "sink": {
+          "attribute": 1
+        }
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 177,
+      "sink_node_count": 80,
+      "reachable": true,
+      "path_count": 86,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 81,
+          "file_input": 5
+        },
+        "sink": {
+          "provider_config": 86
+        }
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 0,
+      "sink_node_count": 1279,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 163,
+      "sink_node_count": 11,
+      "reachable": true,
+      "path_count": 2,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 2
+        },
+        "sink": {
+          "remote_exec": 2
+        }
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 0,
+      "sink_node_count": 21,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 16,
+      "sink_node_count": 38,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 39,
+      "sink_node_count": 32,
+      "reachable": true,
+      "path_count": 2,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 2
+        },
+        "sink": {
+          "output": 2
+        }
+      }
+    }
+  ]
+}

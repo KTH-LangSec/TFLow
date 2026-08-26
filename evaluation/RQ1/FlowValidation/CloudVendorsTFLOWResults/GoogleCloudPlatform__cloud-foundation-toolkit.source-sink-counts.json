@@ -1,0 +1,91 @@
+{
+  "app_id": "GoogleCloudPlatform__cloud-foundation-toolkit",
+  "reachability_summary": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/results/GoogleCloudPlatform__cloud-foundation-toolkit.graph.reachability.json",
+  "totals": {
+    "source_node_count": 158,
+    "sink_node_count": 1233
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 32,
+      "sink_node_count": 34,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 32,
+      "sink_node_count": 76,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 18,
+      "sink_node_count": 989,
+      "reachable": true,
+      "path_count": 6,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "data": 6
+        },
+        "sink": {
+          "attribute": 6
+        }
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 45,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 0,
+      "sink_node_count": 2,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 23,
+      "sink_node_count": 47,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 8,
+      "sink_node_count": 85,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    }
+  ]
+}

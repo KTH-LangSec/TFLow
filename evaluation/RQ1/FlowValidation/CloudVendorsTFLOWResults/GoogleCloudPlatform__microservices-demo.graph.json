@@ -1,0 +1,1006 @@
+{
+  "metadata": {
+    "node_count": 63,
+    "edge_count": 57
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/.terraform/modules/modules.json",
+    "Remote module source not resolved: terraform-google-modules/project-factory/google//modules/project_services (module key enable_google_apis)",
+    "Remote module source not resolved: terraform-google-modules/gcloud/google (module key gcloud)"
+  ],
+  "nodes": [
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "my_cluster",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.enable_autopilot",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "enable_autopilot",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.ip_allocation_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "ip_allocation_policy",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "redis-cart",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "count",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.memory_size_gb",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "memory_size_gb",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.project",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "project",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.redis_version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "redis_version",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.region",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "region",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::local.base_apis",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "local.base_apis",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::local.cluster_name",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "local.cluster_name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::local.memorystore_apis",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "local.memorystore_apis",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "module.enable_google_apis",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis.__comments__",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis.activate_apis",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "activate_apis",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis.disable_services_on_destroy",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "disable_services_on_destroy",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis.project_id",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "project_id",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis.source",
+      "kind": "module_source",
+      "semantic_role": "artifact",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "enable_google_apis",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::module.gcloud",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "module.gcloud",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::module.gcloud.__comments__",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::module.gcloud.additional_components",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "additional_components",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::module.gcloud.create_cmd_body",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "create_cmd_body",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::module.gcloud.create_cmd_entrypoint",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "create_cmd_entrypoint",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::module.gcloud.platform",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "platform",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::module.gcloud.source",
+      "kind": "module_source",
+      "semantic_role": "artifact",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "gcloud",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.apply_deployment",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "apply_deployment",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.apply_deployment.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.apply_deployment.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.apply_deployment.provisioner.local-exec",
+      "kind": "local_exec",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "local-exec",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "kustomization-update",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "count",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.provisioner.local-exec",
+      "kind": "local_exec",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+      "detail": "local-exec",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.wait_conditions",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "wait_conditions",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.wait_conditions.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.wait_conditions.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.wait_conditions.provisioner.local-exec",
+      "kind": "local_exec",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "local-exec",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::output.cluster_location",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/output.tf",
+      "detail": "cluster_location",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::output.cluster_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/output.tf",
+      "detail": "cluster_name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::provider.google",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/providers.tf",
+      "detail": "google",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/providers.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::terraform.required_providers.google",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/providers.tf",
+      "detail": "google",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::var.filepath_manifest",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "var.filepath_manifest",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::var.gcp_project_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "var.gcp_project_id",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::var.memorystore",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "var.memorystore",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "bool"
+      }
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::var.name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "var.name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::var.namespace",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "var.namespace",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "GoogleCloudPlatform__microservices-demo.terraform::var.region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__microservices-demo.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+      "detail": "var.region",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.__comments__",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.__comments__.value",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.__is_block__",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.depends_on",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.enable_autopilot",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.ip_allocation_policy",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.location",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.location",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::output.cluster_location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.name",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.name",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::output.cluster_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.provisioner.local-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.__comments__",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.__comments__.value",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.__is_block__",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.count",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.depends_on",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.memory_size_gb",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.name",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.project",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.redis_version",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.region",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::local.base_apis",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis.activate_apis",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::local.cluster_name",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::module.gcloud.create_cmd_body",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::local.memorystore_apis",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis.activate_apis",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis.source",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis",
+      "kind": "module-source",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::module.gcloud",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.apply_deployment.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::module.gcloud.source",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::module.gcloud",
+      "kind": "module-source",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.apply_deployment",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.wait_conditions.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.apply_deployment.__is_block__",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.apply_deployment",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.apply_deployment.depends_on",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.apply_deployment",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.__comments__",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.__comments__.value",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.__is_block__",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.count",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.depends_on",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.wait_conditions.__is_block__",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.wait_conditions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.wait_conditions.depends_on",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.wait_conditions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.filepath_manifest",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.apply_deployment.provisioner.local-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.gcp_project_id",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.project",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.gcp_project_id",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis.project_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.gcp_project_id",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::module.gcloud.create_cmd_body",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.gcp_project_id",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::provider.google",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.memorystore",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.__comments__.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.memorystore",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.memorystore",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::module.enable_google_apis.activate_apis",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.memorystore",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.__comments__.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.memorystore",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.kustomization-update.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.name",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.namespace",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.apply_deployment.provisioner.local-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.namespace",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::null_resource.wait_conditions.provisioner.local-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.region",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_container_cluster.my_cluster.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.region",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::google_redis_instance.redis-cart.region",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.region",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::module.gcloud.create_cmd_body",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__microservices-demo.terraform::var.region",
+      "target": "GoogleCloudPlatform__microservices-demo.terraform::provider.google",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "GoogleCloudPlatform__microservices-demo.terraform": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/memorystore.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/output.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/providers.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/variables.tf"
+      ],
+      "variables": [
+        "filepath_manifest",
+        "gcp_project_id",
+        "memorystore",
+        "name",
+        "namespace",
+        "region"
+      ],
+      "outputs": [
+        "cluster_location",
+        "cluster_name"
+      ],
+      "module_calls": [
+        {
+          "label": "enable_google_apis",
+          "source": "terraform-google-modules/project-factory/google//modules/project_services",
+          "args": [
+            "__comments__",
+            "activate_apis",
+            "disable_services_on_destroy",
+            "project_id"
+          ],
+          "module_path": "module.enable_google_apis",
+          "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf"
+        },
+        {
+          "label": "gcloud",
+          "source": "terraform-google-modules/gcloud/google",
+          "args": [
+            "__comments__",
+            "additional_components",
+            "create_cmd_body",
+            "create_cmd_entrypoint",
+            "platform"
+          ],
+          "module_path": "module.gcloud",
+          "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__microservices-demo_extract_rg0dolq6/GoogleCloudPlatform__microservices-demo/terraform/main.tf"
+        }
+      ],
+      "parse_errors": []
+    }
+  }
+}

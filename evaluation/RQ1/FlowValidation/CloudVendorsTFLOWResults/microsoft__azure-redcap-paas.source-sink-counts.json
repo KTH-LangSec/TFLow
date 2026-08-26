@@ -1,0 +1,95 @@
+{
+  "app_id": "microsoft__azure-redcap-paas",
+  "reachability_summary": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/results/microsoft__azure-redcap-paas.graph.reachability.json",
+  "totals": {
+    "source_node_count": 49,
+    "sink_node_count": 575
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 15,
+      "sink_node_count": 11,
+      "reachable": true,
+      "path_count": 10,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 10
+        },
+        "sink": {
+          "attribute": 10
+        }
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 15,
+      "sink_node_count": 2,
+      "reachable": true,
+      "path_count": 1,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 1
+        },
+        "sink": {
+          "provider_config": 1
+        }
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 0,
+      "sink_node_count": 541,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 15,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 0,
+      "sink_node_count": 1,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 2,
+      "sink_node_count": 14,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 2,
+      "sink_node_count": 6,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    }
+  ]
+}

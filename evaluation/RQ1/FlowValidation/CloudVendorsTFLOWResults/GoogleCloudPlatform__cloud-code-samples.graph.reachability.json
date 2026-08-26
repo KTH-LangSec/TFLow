@@ -1,0 +1,330 @@
+{
+  "metadata": {
+    "generated_at": "2026-08-11T15:27:18.072419+00:00",
+    "node_count": 242,
+    "edge_count": 228
+  },
+  "config_path": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:ami|ami_id|image|image_id|source_image_id|role|role_arn|iam_instance_profile|service_account|service_account_id|principal|principals|permission|permissions|actions|cidr_blocks|ipv6_cidr_blocks|source_ranges|source_ips|ingress|egress|security_group_ids|vpc_security_group_ids|network|network_id|subnet_id|subnet_ids|publicly_accessible|public_network_access_enabled|associate_public_ip_address|force_destroy)$"
+        }
+      ],
+      "source_node_count": 4,
+      "sink_node_count": 9,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        },
+        {
+          "kind": "provider_config"
+        }
+      ],
+      "source_node_count": 4,
+      "sink_node_count": 4,
+      "reachable": true,
+      "path_count": 4,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 4
+        },
+        "sink": {
+          "provider_config": 4
+        }
+      },
+      "paths": [
+        {
+          "source": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.02.network::var.project",
+          "sink": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.02.network::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.02.network::var.project",
+              "source_file": "GoogleCloudPlatform__cloud-code-samples_extract_nsit9s37/GoogleCloudPlatform__cloud-code-samples/java/java-dataflow-samples/read-pubsub-write-bigquery/infrastructure/02.network/provider.tf",
+              "module_path": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.02.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.02.network::provider.google",
+              "source_file": "GoogleCloudPlatform__cloud-code-samples_extract_nsit9s37/GoogleCloudPlatform__cloud-code-samples/java/java-dataflow-samples/read-pubsub-write-bigquery/infrastructure/02.network/provider.tf",
+              "module_path": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.02.network"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.01.setup::var.project",
+          "sink": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.01.setup::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.01.setup::var.project",
+              "source_file": "GoogleCloudPlatform__cloud-code-samples_extract_nsit9s37/GoogleCloudPlatform__cloud-code-samples/java/java-dataflow-samples/read-pubsub-write-bigquery/infrastructure/01.setup/iam.tf",
+              "module_path": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.01.setup"
+            },
+            {
+              "id": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.01.setup::provider.google",
+              "source_file": "GoogleCloudPlatform__cloud-code-samples_extract_nsit9s37/GoogleCloudPlatform__cloud-code-samples/java/java-dataflow-samples/read-pubsub-write-bigquery/infrastructure/01.setup/provider.tf",
+              "module_path": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.01.setup"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io::var.project",
+          "sink": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io::module.infrastructure.provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io::var.project",
+              "source_file": "GoogleCloudPlatform__cloud-code-samples_extract_nsit9s37/GoogleCloudPlatform__cloud-code-samples/java/java-dataflow-samples/read-pubsub-write-bigquery/infrastructure/03.io/infrastructure.tf",
+              "module_path": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io"
+            },
+            {
+              "id": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io::module.infrastructure.project",
+              "source_file": "GoogleCloudPlatform__cloud-code-samples_extract_nsit9s37/GoogleCloudPlatform__cloud-code-samples/java/java-dataflow-samples/read-pubsub-write-bigquery/infrastructure/03.io/infrastructure.tf",
+              "module_path": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io"
+            },
+            {
+              "id": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io::module.infrastructure.var.project",
+              "source_file": "GoogleCloudPlatform__cloud-code-samples_extract_nsit9s37/GoogleCloudPlatform__cloud-code-samples/java/java-dataflow-samples/read-pubsub-write-bigquery/infrastructure/03.io/infrastructure/provider.tf",
+              "module_path": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io::module.infrastructure"
+            },
+            {
+              "id": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io::module.infrastructure.provider.google",
+              "source_file": "GoogleCloudPlatform__cloud-code-samples_extract_nsit9s37/GoogleCloudPlatform__cloud-code-samples/java/java-dataflow-samples/read-pubsub-write-bigquery/infrastructure/03.io/infrastructure/provider.tf",
+              "module_path": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io::module.infrastructure"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io.infrastructure::var.project",
+          "sink": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io.infrastructure::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io.infrastructure::var.project",
+              "source_file": "GoogleCloudPlatform__cloud-code-samples_extract_nsit9s37/GoogleCloudPlatform__cloud-code-samples/java/java-dataflow-samples/read-pubsub-write-bigquery/infrastructure/03.io/infrastructure/provider.tf",
+              "module_path": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io.infrastructure"
+            },
+            {
+              "id": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io.infrastructure::provider.google",
+              "source_file": "GoogleCloudPlatform__cloud-code-samples_extract_nsit9s37/GoogleCloudPlatform__cloud-code-samples/java/java-dataflow-samples/read-pubsub-write-bigquery/infrastructure/03.io/infrastructure/provider.tf",
+              "module_path": "GoogleCloudPlatform__cloud-code-samples.java.java-dataflow-samples.read-pubsub-write-bigquery.infrastructure.03.io.infrastructure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 110,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 4,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 1,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "file_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external|http)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:count|for_each)$"
+        },
+        {
+          "kind": "module_input",
+          "id_regex": "\\.(?:count|for_each)$"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 4,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "id_regex": "var\\.[^.]*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)[^.]*$"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:aws_secretsmanager_secret_version|aws_ssm_parameter|azurerm_key_vault_secret|google_secret_manager_secret_version|vault_generic_secret|vault_kv_secret_v2|kubernetes_secret)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external)\\..*\\.(?:outputs|result)\\..*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "(?:random_password|tls_private_key|aws_iam_access_key)\\.[^.]+\\.(?:result|private_key_pem|private_key_openssh|secret|encrypted_secret)$"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 19,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.2"
+  ]
+}

@@ -1,0 +1,2373 @@
+{
+  "metadata": {
+    "generated_at": "2026-08-11T15:27:27.117859+00:00",
+    "node_count": 13084,
+    "edge_count": 13583
+  },
+  "config_path": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:ami|ami_id|image|image_id|source_image_id|role|role_arn|iam_instance_profile|service_account|service_account_id|principal|principals|permission|permissions|actions|cidr_blocks|ipv6_cidr_blocks|source_ranges|source_ips|ingress|egress|security_group_ids|vpc_security_group_ids|network|network_id|subnet_id|subnet_ids|publicly_accessible|public_network_access_enabled|associate_public_ip_address|force_destroy)$"
+        }
+      ],
+      "source_node_count": 416,
+      "sink_node_count": 351,
+      "reachable": true,
+      "path_count": 38,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 38
+        },
+        "sink": {
+          "attribute": 38
+        }
+      },
+      "paths": [
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::var.frontend_svc_image",
+          "sink": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.google_cloud_run_service.frontend_service.template.spec.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::var.frontend_svc_image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.frontend_svc_image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.var.frontend_svc_image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/modules/cloud_run/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.google_cloud_run_service.frontend_service.template.spec.containers.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/modules/cloud_run/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::var.backend_svc_image",
+          "sink": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.google_cloud_run_service.backend_service.template.spec.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::var.backend_svc_image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.backend_svc_image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.var.backend_svc_image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/modules/cloud_run/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.google_cloud_run_service.backend_service.template.spec.containers.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/modules/cloud_run/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::google_cloud_run_v2_service.slackapp_service.template.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/mcptoolbox-bq-claude-slack-agent/infra/bigquery.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::google_cloud_run_v2_service.slackapp_service.template.containers.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/mcptoolbox-bq-claude-slack-agent/infra/slackapp_service.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.dev-env::var.network",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.dev-env::module.vm.google_compute_instance.vm.network_interface.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.dev-env::var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit2/dev-env/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.dev-env"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.dev-env::module.vm.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit2/dev-env/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.dev-env"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.dev-env::module.vm.var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.dev-env::module.vm"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.dev-env::module.vm.google_compute_instance.vm.network_interface.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.dev-env::module.vm"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.qa-env::var.network",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.qa-env::module.vm.google_compute_instance.vm.network_interface.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.qa-env::var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit2/qa-env/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.qa-env"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.qa-env::module.vm.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit2/qa-env/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.qa-env"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.qa-env::module.vm.var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.qa-env::module.vm"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.qa-env::module.vm.google_compute_instance.vm.network_interface.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.qa-env::module.vm"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.prod-env::var.network",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.prod-env::module.vm.google_compute_instance.vm.network_interface.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.prod-env::var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit2/prod-env/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.prod-env"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.prod-env::module.vm.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit2/prod-env/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.prod-env"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.prod-env::module.vm.var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.prod-env::module.vm"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.prod-env::module.vm.google_compute_instance.vm.network_interface.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.prod-env::module.vm"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.env-test::var.network",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.env-test::module.vm.google_compute_instance.vm.network_interface.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.env-test::var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit2/env-test/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.env-test"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.env-test::module.vm.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit2/env-test/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.env-test"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.env-test::module.vm.var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.env-test::module.vm"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.env-test::module.vm.google_compute_instance.vm.network_interface.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit2.env-test::module.vm"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.dev-env::var.network",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.dev-env::module.vm.google_compute_instance.vm.network_interface.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.dev-env::var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit1/dev-env/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.dev-env"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.dev-env::module.vm.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit1/dev-env/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.dev-env"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.dev-env::module.vm.var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.dev-env::module.vm"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.dev-env::module.vm.google_compute_instance.vm.network_interface.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.dev-env::module.vm"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.qa-env::var.network",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.qa-env::module.vm.google_compute_instance.vm.network_interface.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.qa-env::var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit1/qa-env/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.qa-env"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.qa-env::module.vm.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit1/qa-env/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.qa-env"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.qa-env::module.vm.var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.qa-env::module.vm"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.qa-env::module.vm.google_compute_instance.vm.network_interface.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.qa-env::module.vm"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.prod-env::var.network",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.prod-env::module.vm.google_compute_instance.vm.network_interface.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.prod-env::var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit1/prod-env/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.prod-env"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.prod-env::module.vm.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit1/prod-env/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.prod-env"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.prod-env::module.vm.var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.prod-env::module.vm"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.prod-env::module.vm.google_compute_instance.vm.network_interface.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.prod-env::module.vm"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.env-test::var.network",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.env-test::module.vm.google_compute_instance.vm.network_interface.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.env-test::var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit1/env-test/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.env-test"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.env-test::module.vm.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/user-resources/business-unit1/env-test/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.env-test"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.env-test::module.vm.var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.env-test::module.vm"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.env-test::module.vm.google_compute_instance.vm.network_interface.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-selective-deployment/modules/vm/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-selective-deployment.user-resources.business-unit1.env-test::module.vm"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform::var.network",
+          "sink": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform::google_compute_firewall.allow-ssh.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform::var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataproc-persistent-history-server/terraform/firewall.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform::module.vpc.network_name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataproc-persistent-history-server/terraform/firewall.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform::google_compute_firewall.allow-ssh.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataproc-persistent-history-server/terraform/firewall.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform::var.network",
+          "sink": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform::google_compute_firewall.allow-internal.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform::var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataproc-persistent-history-server/terraform/firewall.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform::module.vpc.network_name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataproc-persistent-history-server/terraform/firewall.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform::google_compute_firewall.allow-internal.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataproc-persistent-history-server/terraform/firewall.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataproc-persistent-history-server.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx::google_compute_firewall.gpu_data_plane.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gpudirect-tcpx/data_plane.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx::google_compute_network.gpu_data_plane.project",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gpudirect-tcpx/data_plane.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx::google_compute_network.gpu_data_plane",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gpudirect-tcpx/data_plane.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx::google_compute_firewall.gpu_data_plane.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gpudirect-tcpx/data_plane.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx::google_compute_subnetwork.gpu_data_plane.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gpudirect-tcpx/data_plane.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx::google_compute_network.gpu_data_plane.project",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gpudirect-tcpx/data_plane.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx::google_compute_network.gpu_data_plane",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gpudirect-tcpx/data_plane.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx::google_compute_subnetwork.gpu_data_plane.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gpudirect-tcpx/data_plane.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gpudirect-tcpx"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.gcs-client-encrypt.terraform::var.network_name",
+          "sink": "GoogleCloudPlatform__professional-services.examples.gcs-client-encrypt.terraform::google_compute_router.router.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gcs-client-encrypt.terraform::var.network_name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gcs-client-encrypt/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gcs-client-encrypt.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gcs-client-encrypt.terraform::module.vpc.network_name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gcs-client-encrypt/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gcs-client-encrypt.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gcs-client-encrypt.terraform::google_compute_router.router.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gcs-client-encrypt/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gcs-client-encrypt.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::var.image",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::module.cr-service.google_cloud_run_v2_service.cr_service.template.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::var.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-dns-load-balancing/cr.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::module.cr-service.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-dns-load-balancing/cr.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::module.cr-service.var.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-dns-load-balancing/modules/cr/cr1.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::module.cr-service"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::module.cr-service.google_cloud_run_v2_service.cr_service.template.containers.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-dns-load-balancing/modules/cr/cr2.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::module.cr-service"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::var.image",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::module.cr-service.google_cloud_run_service.cr_service.template.spec.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::var.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-dns-load-balancing/cr.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::module.cr-service.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-dns-load-balancing/cr.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::module.cr-service.var.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-dns-load-balancing/modules/cr/cr1.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::module.cr-service"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::module.cr-service.google_cloud_run_service.cr_service.template.spec.containers.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-dns-load-balancing/modules/cr/cr1.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::module.cr-service"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::var.network",
+          "sink": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::google_container_cluster.cpa-cluster.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::var.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gke-control-plane-authority/cluster.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::google_container_cluster.cpa-cluster.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gke-control-plane-authority/cluster.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::var.network_project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::google_container_cluster.cpa-cluster.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::var.network_project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gke-control-plane-authority/cluster.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::google_container_cluster.cpa-cluster.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gke-control-plane-authority/cluster.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::var.worker_service_account",
+          "sink": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::google_container_cluster.cpa-cluster.node_config.service_account",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::var.worker_service_account",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gke-control-plane-authority/cluster.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::google_container_cluster.cpa-cluster.node_config.service_account",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gke-control-plane-authority/cluster.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::var.worker_service_account",
+          "sink": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::google_container_node_pool.gke-nodepool.node_config.service_account",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::var.worker_service_account",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gke-control-plane-authority/cluster.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::google_container_node_pool.gke-nodepool.node_config.service_account",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gke-control-plane-authority/cluster.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_cloud_run_v2_service.frontend_service.template.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::docker_image.frontend_image.name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::docker_registry_image.frontend.name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_cloud_run_v2_service.frontend_service.template.containers.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_cloud_run_v2_service.backend_service.template.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::docker_image.backend_service_image.name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::docker_registry_image.backend.name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_cloud_run_v2_service.backend_service.template.containers.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_cloud_run_v2_job.poller_job.template.template.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::docker_image.poller_image.name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::docker_registry_image.poller.name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_cloud_run_v2_job.poller_job.template.template.containers.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.region",
+          "sink": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_cloud_run_v2_service.frontend_service.template.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_artifact_registry_repository.rag_repo.location",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::docker_image.frontend_image.name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::docker_registry_image.frontend.name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_cloud_run_v2_service.frontend_service.template.containers.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.region",
+          "sink": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_cloud_run_v2_service.backend_service.template.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_artifact_registry_repository.rag_repo.location",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::docker_image.backend_service_image.name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::docker_registry_image.backend.name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_cloud_run_v2_service.backend_service.template.containers.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.region",
+          "sink": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_cloud_run_v2_job.poller_job.template.template.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_artifact_registry_repository.rag_repo.location",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::docker_image.poller_image.name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::docker_registry_image.poller.name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::google_cloud_run_v2_job.poller_job.template.template.containers.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.genai-code-mod-auto.terraform::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.genai-code-mod-auto.terraform::google_cloudfunctions2_function.code_trans_function.build_config.service_account",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.genai-code-mod-auto.terraform::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/genai-code-mod-auto/terraform/cloud_function.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.genai-code-mod-auto.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.genai-code-mod-auto.terraform::google_cloudfunctions2_function.code_trans_function.build_config.service_account",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/genai-code-mod-auto/terraform/cloud_function.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.genai-code-mod-auto.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::var.gcp_vpc_name",
+          "sink": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::google_compute_router.vpn_router.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::var.gcp_vpc_name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-azure-ha-vpn/gcp.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::google_compute_router.vpn_router.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-azure-ha-vpn/gcp.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::var.gcp_vpc_name",
+          "sink": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::google_compute_ha_vpn_gateway.target_gateway.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::var.gcp_vpc_name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-azure-ha-vpn/gcp.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::google_compute_ha_vpn_gateway.target_gateway.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-azure-ha-vpn/gcp.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::var.project",
+          "sink": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::google_cloud_run_service.sapro.template.spec.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::var.project",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/service-account-provider/infrastructure/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::google_cloud_run_service.sapro.template.spec.containers.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/service-account-provider/infrastructure/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::var.image",
+          "sink": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::module.gke_autopilot.kubernetes_deployment.locust_master.spec.template.spec.container.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::var.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/vector-search-load-testing-framework/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::module.gke_autopilot.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/vector-search-load-testing-framework/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::module.gke_autopilot.var.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/vector-search-load-testing-framework/terraform/modules/gke-autopilot/app.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::module.gke_autopilot"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::module.gke_autopilot.kubernetes_deployment.locust_master.spec.template.spec.container.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/vector-search-load-testing-framework/terraform/modules/gke-autopilot/app.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::module.gke_autopilot"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::var.image",
+          "sink": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::module.gke_autopilot.kubernetes_deployment.locust_worker.spec.template.spec.container.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::var.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/vector-search-load-testing-framework/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::module.gke_autopilot.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/vector-search-load-testing-framework/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::module.gke_autopilot.var.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/vector-search-load-testing-framework/terraform/modules/gke-autopilot/app.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::module.gke_autopilot"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::module.gke_autopilot.kubernetes_deployment.locust_worker.spec.template.spec.container.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/vector-search-load-testing-framework/terraform/modules/gke-autopilot/app.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.vector-search-load-testing-framework.terraform::module.gke_autopilot"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::google_cloud_run_service.default.template.spec.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/ipam-autopilot/infrastructure/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::google_cloud_run_service.default.template.spec.containers.image",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/ipam-autopilot/infrastructure/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform::google_project_iam_binding.custom_role_binding.role",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/cuds-prioritized-attribution/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform::google_project_iam_binding.custom_role_binding.role",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/cuds-prioritized-attribution/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::var.gcp_network",
+          "sink": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::google_compute_ha_vpn_gateway.target_gateway.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::var.gcp_network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-aws-ha-vpn/gcp_vpn.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::google_compute_ha_vpn_gateway.target_gateway.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-aws-ha-vpn/gcp_vpn.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::var.gcp_network",
+          "sink": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::google_compute_router.vpn_router.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::var.gcp_network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-aws-ha-vpn/gcp_vpn.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::google_compute_router.vpn_router.network",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-aws-ha-vpn/gcp_vpn.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        },
+        {
+          "kind": "provider_config"
+        }
+      ],
+      "source_node_count": 416,
+      "sink_node_count": 163,
+      "reachable": true,
+      "path_count": 67,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 65,
+          "file_input": 2
+        },
+        "sink": {
+          "provider_config": 67
+        }
+      },
+      "paths": [
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/certificate-authority-service-hierarchy/cas-template.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/certificate-authority-service-hierarchy/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/certificate-authority-service-hierarchy/cas-template.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/certificate-authority-service-hierarchy/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.workload_identity_federation.2-use-wif::var.access_token",
+          "sink": "GoogleCloudPlatform__professional-services.examples.workload_identity_federation.2-use-wif::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.workload_identity_federation.2-use-wif::var.access_token",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/workload_identity_federation/2-use-wif/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.workload_identity_federation.2-use-wif"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.workload_identity_federation.2-use-wif::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/workload_identity_federation/2-use-wif/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.workload_identity_federation.2-use-wif"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::var.region",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::var.region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cryptorealtime/terraform-setup/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cryptorealtime/terraform-setup/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::var.credsfile",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::var.credsfile",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cryptorealtime/terraform-setup/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cryptorealtime/terraform-setup/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::__semantic_source__.file.f9448191c81d",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::__semantic_source__.file.f9448191c81d",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cryptorealtime/terraform-setup/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cryptorealtime/terraform-setup/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cryptorealtime/terraform-setup/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cryptorealtime/terraform-setup/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cryptorealtime.terraform-setup"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloudbuild-application-cicd.deploy_to_cloud_run::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloudbuild-application-cicd.deploy_to_cloud_run::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-application-cicd.deploy_to_cloud_run::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-application-cicd/deploy_to_cloud_run/cloud_build_trigger.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-application-cicd.deploy_to_cloud_run"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-application-cicd.deploy_to_cloud_run::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-application-cicd/deploy_to_cloud_run/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-application-cicd.deploy_to_cloud_run"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloudbuild-application-cicd.containerize::var.cicd_project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloudbuild-application-cicd.containerize::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-application-cicd.containerize::var.cicd_project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-application-cicd/containerize/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-application-cicd.containerize"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloudbuild-application-cicd.containerize::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloudbuild-application-cicd/containerize/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloudbuild-application-cicd.containerize"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.ml-audio-content-profiling.terraform::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.ml-audio-content-profiling.terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.ml-audio-content-profiling.terraform::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/ml-audio-content-profiling/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.ml-audio-content-profiling.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.ml-audio-content-profiling.terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/ml-audio-content-profiling/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.ml-audio-content-profiling.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.anthos-service-mesh-multicluster.infrastructure::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.anthos-service-mesh-multicluster.infrastructure::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.anthos-service-mesh-multicluster.infrastructure::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/anthos-service-mesh-multicluster/infrastructure/anthos-service-accounts.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.anthos-service-mesh-multicluster.infrastructure"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.anthos-service-mesh-multicluster.infrastructure::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/anthos-service-mesh-multicluster/infrastructure/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.anthos-service-mesh-multicluster.infrastructure"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.anthos-service-mesh-multicluster.infrastructure::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.anthos-service-mesh-multicluster.infrastructure::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.anthos-service-mesh-multicluster.infrastructure::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/anthos-service-mesh-multicluster/infrastructure/anthos-service-accounts.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.anthos-service-mesh-multicluster.infrastructure"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.anthos-service-mesh-multicluster.infrastructure::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/anthos-service-mesh-multicluster/infrastructure/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.anthos-service-mesh-multicluster.infrastructure"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.spanner-changestreams-bigquery::var.region",
+          "sink": "GoogleCloudPlatform__professional-services.examples.spanner-changestreams-bigquery::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.spanner-changestreams-bigquery::var.region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/spanner-changestreams-bigquery/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.spanner-changestreams-bigquery"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.spanner-changestreams-bigquery::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/spanner-changestreams-bigquery/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.spanner-changestreams-bigquery"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.spanner-changestreams-bigquery::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.spanner-changestreams-bigquery::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.spanner-changestreams-bigquery::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/spanner-changestreams-bigquery/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.spanner-changestreams-bigquery"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.spanner-changestreams-bigquery::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/spanner-changestreams-bigquery/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.spanner-changestreams-bigquery"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.gitlab-kas-gke::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.gitlab-kas-gke::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gitlab-kas-gke::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gitlab-kas-gke/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gitlab-kas-gke"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gitlab-kas-gke::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gitlab-kas-gke/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gitlab-kas-gke"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.gitlab-kas-gke::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.gitlab-kas-gke::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gitlab-kas-gke::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gitlab-kas-gke/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gitlab-kas-gke"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gitlab-kas-gke::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gitlab-kas-gke/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gitlab-kas-gke"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.bq-email-exports.terraform::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.bq-email-exports.terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.bq-email-exports.terraform::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/bq-email-exports/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.bq-email-exports.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.bq-email-exports.terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/bq-email-exports/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.bq-email-exports.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/mcptoolbox-bq-claude-slack-agent/infra/bigquery.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/mcptoolbox-bq-claude-slack-agent/infra/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.tf-netapp-cvs::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.tf-netapp-cvs::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.tf-netapp-cvs::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/tf-netapp-cvs/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.tf-netapp-cvs"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.tf-netapp-cvs::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/tf-netapp-cvs/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.tf-netapp-cvs"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.tf-netapp-cvs::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.tf-netapp-cvs::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.tf-netapp-cvs::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/tf-netapp-cvs/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.tf-netapp-cvs"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.tf-netapp-cvs::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/tf-netapp-cvs/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.tf-netapp-cvs"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.02.network::var.project",
+          "sink": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.02.network::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.02.network::var.project",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataflow-custom-templates/infrastructure/02.network/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.02.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.02.network::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataflow-custom-templates/infrastructure/02.network/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.02.network"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.01.setup::var.project",
+          "sink": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.01.setup::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.01.setup::var.project",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataflow-custom-templates/infrastructure/01.setup/iam.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.01.setup"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.01.setup::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataflow-custom-templates/infrastructure/01.setup/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.01.setup"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.04.template::var.project",
+          "sink": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.04.template::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.04.template::var.project",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataflow-custom-templates/infrastructure/04.template/build.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.04.template"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.04.template::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataflow-custom-templates/infrastructure/04.template/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.04.template"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.03.io::var.project",
+          "sink": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.03.io::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.03.io::var.project",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataflow-custom-templates/infrastructure/03.io/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.03.io"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.03.io::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataflow-custom-templates/infrastructure/03.io/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataflow-custom-templates.infrastructure.03.io"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.dataproc-lifecycle-via-composer::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.dataproc-lifecycle-via-composer::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataproc-lifecycle-via-composer::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataproc-lifecycle-via-composer/composer.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataproc-lifecycle-via-composer"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.dataproc-lifecycle-via-composer::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/dataproc-lifecycle-via-composer/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.dataproc-lifecycle-via-composer"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.composer-shared-vpc::var.terraform_service_account",
+          "sink": "GoogleCloudPlatform__professional-services.examples.composer-shared-vpc::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.composer-shared-vpc::var.terraform_service_account",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/composer-shared-vpc/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.composer-shared-vpc"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.composer-shared-vpc::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/composer-shared-vpc/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.composer-shared-vpc"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.composer-shared-vpc::var.terraform_service_account",
+          "sink": "GoogleCloudPlatform__professional-services.examples.composer-shared-vpc::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.composer-shared-vpc::var.terraform_service_account",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/composer-shared-vpc/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.composer-shared-vpc"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.composer-shared-vpc::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/composer-shared-vpc/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.composer-shared-vpc"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-dns-load-balancing/certificate.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-dns-load-balancing/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-dns-load-balancing/certificate.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-dns-load-balancing/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-dns-load-balancing"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-functions-act-as/function.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-functions-act-as/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-functions-act-as/function.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-functions-act-as/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::var.location",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::var.location",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-functions-act-as/function.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-functions-act-as/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::var.location",
+          "sink": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::var.location",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-functions-act-as/function.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/cloud-functions-act-as/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.cloud-functions-act-as"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gke-control-plane-authority/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gke-control-plane-authority/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gke-control-plane-authority/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/gke-control-plane-authority/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.gke-control-plane-authority"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.vertex_ai_vector_search::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.vertex_ai_vector_search::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.vertex_ai_vector_search::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/vertex_ai_vector_search/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.vertex_ai_vector_search"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.vertex_ai_vector_search::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/vertex_ai_vector_search/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.vertex_ai_vector_search"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.vertex_ai_vector_search::var.region",
+          "sink": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.vertex_ai_vector_search::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.vertex_ai_vector_search::var.region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/vertex_ai_vector_search/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.vertex_ai_vector_search"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.vertex_ai_vector_search::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/vertex_ai_vector_search/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.vertex_ai_vector_search"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.region",
+          "sink": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::var.region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/rag-application-using-vector-search/terraform/application/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.rag-application-using-vector-search.terraform.application"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.vertexai-featurestore-migration-kit.terraform.vertex_ai_feature_store::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.vertexai-featurestore-migration-kit.terraform.vertex_ai_feature_store::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.vertexai-featurestore-migration-kit.terraform.vertex_ai_feature_store::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/vertexai-featurestore-migration-kit/terraform/vertex_ai_feature_store/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.vertexai-featurestore-migration-kit.terraform.vertex_ai_feature_store"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.vertexai-featurestore-migration-kit.terraform.vertex_ai_feature_store::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/vertexai-featurestore-migration-kit/terraform/vertex_ai_feature_store/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.vertexai-featurestore-migration-kit.terraform.vertex_ai_feature_store"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.vertexai-featurestore-migration-kit.terraform.vertex_ai_feature_store::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.vertexai-featurestore-migration-kit.terraform.vertex_ai_feature_store::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.vertexai-featurestore-migration-kit.terraform.vertex_ai_feature_store::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/vertexai-featurestore-migration-kit/terraform/vertex_ai_feature_store/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.vertexai-featurestore-migration-kit.terraform.vertex_ai_feature_store"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.vertexai-featurestore-migration-kit.terraform.vertex_ai_feature_store::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/vertexai-featurestore-migration-kit/terraform/vertex_ai_feature_store/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.vertexai-featurestore-migration-kit.terraform.vertex_ai_feature_store"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/firewall-enforcer/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/firewall-enforcer/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/firewall-enforcer/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/firewall-enforcer/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::var.region",
+          "sink": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::var.region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/firewall-enforcer/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/firewall-enforcer/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::var.region",
+          "sink": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::var.region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/firewall-enforcer/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/firewall-enforcer/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.firewall-enforcer"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::var.azure_subscription_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::provider.azurerm",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::var.azure_subscription_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-azure-ha-vpn/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::provider.azurerm",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-azure-ha-vpn/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::var.gcp_region",
+          "sink": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::var.gcp_region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-azure-ha-vpn/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-azure-ha-vpn/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::var.gcp_project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::var.gcp_project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-azure-ha-vpn/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-azure-ha-vpn/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-azure-ha-vpn"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::var.project",
+          "sink": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::var.project",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/service-account-provider/infrastructure/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/service-account-provider/infrastructure/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::var.project",
+          "sink": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::var.project",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/service-account-provider/infrastructure/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/service-account-provider/infrastructure/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/mongodb-hybrid-dlp/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/mongodb-hybrid-dlp/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp::var.mongodbatlas_public_key",
+          "sink": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp::provider.mongodbatlas",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp::var.mongodbatlas_public_key",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/mongodb-hybrid-dlp/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp::provider.mongodbatlas",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/mongodb-hybrid-dlp/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp::var.mongodbatlas_private_key",
+          "sink": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp::provider.mongodbatlas",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp::var.mongodbatlas_private_key",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/mongodb-hybrid-dlp/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp::provider.mongodbatlas",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/mongodb-hybrid-dlp/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.mongodb-hybrid-dlp"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform::__semantic_source__.file.125f637e0363",
+          "sink": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform::__semantic_source__.file.125f637e0363",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/quota-monitoring-alerting/java/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/quota-monitoring-alerting/java/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/quota-monitoring-alerting/java/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/quota-monitoring-alerting/java/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform::var.region",
+          "sink": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform::var.region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/quota-monitoring-alerting/java/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/quota-monitoring-alerting/java/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.java.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.common::var.project",
+          "sink": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.common::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.common::var.project",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/quota-monitoring-alerting/python/terraform/common/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.common"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.common::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/quota-monitoring-alerting/python/terraform/common/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.common"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.common::var.region",
+          "sink": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.common::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.common::var.region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/quota-monitoring-alerting/python/terraform/common/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.common"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.common::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/quota-monitoring-alerting/python/terraform/common/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.common"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.alerting::var.project",
+          "sink": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.alerting::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.alerting::var.project",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/quota-monitoring-alerting/python/terraform/alerting/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.alerting"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.alerting::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/quota-monitoring-alerting/python/terraform/alerting/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.quota-monitoring-alerting.python.terraform.alerting"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/ipam-autopilot/infrastructure/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/ipam-autopilot/infrastructure/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/ipam-autopilot/infrastructure/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/ipam-autopilot/infrastructure/providers.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/cuds-prioritized-attribution/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/cuds-prioritized-attribution/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/cuds-prioritized-attribution/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/cuds-prioritized-attribution/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.cuds-prioritized-attribution.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::var.gcp_region",
+          "sink": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::var.gcp_region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-aws-ha-vpn/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-aws-ha-vpn/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::var.gcp_project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::var.gcp_project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-aws-ha-vpn/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::provider.google",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-aws-ha-vpn/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::var.aws_region",
+          "sink": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::provider.aws",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::var.aws_region",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-aws-ha-vpn/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn::provider.aws",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/gcp-aws-ha-vpn/provider.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.gcp-aws-ha-vpn"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 7478,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 375,
+      "sink_node_count": 14,
+      "reachable": true,
+      "path_count": 9,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 9
+        },
+        "sink": {
+          "local_exec": 9
+        }
+      },
+      "paths": [
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::null_resource.certificate_file_save.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/certificate-authority-service-hierarchy/cas-template.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::null_resource.certificate_file_save.provisioner.local-exec",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/certificate-authority-service-hierarchy/certificates.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::var.location1",
+          "sink": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::null_resource.certificate_file_save.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::var.location1",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/certificate-authority-service-hierarchy/cas-template.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::null_resource.certificate_file_save.provisioner.local-exec",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/certificate-authority-service-hierarchy/certificates.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::var.sub_pool1_name",
+          "sink": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::null_resource.certificate_file_save.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::var.sub_pool1_name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/certificate-authority-service-hierarchy/certificates.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy::null_resource.certificate_file_save.provisioner.local-exec",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/certificate-authority-service-hierarchy/certificates.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.certificate-authority-service-hierarchy"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::var.backend_svc_name",
+          "sink": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.null_resource.update_backend_env.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::var.backend_svc_name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.backend_svc_name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.var.backend_svc_name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/modules/cloud_run/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.google_cloud_run_service.backend_service.name",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/modules/cloud_run/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.null_resource.update_backend_env.provisioner.local-exec",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/modules/cloud_run/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::var.backend_svc_location",
+          "sink": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.null_resource.update_backend_env.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::var.backend_svc_location",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.backend_svc_location",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.var.backend_svc_location",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/modules/cloud_run/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.google_cloud_run_service.backend_service.location",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/modules/cloud_run/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run.null_resource.update_backend_env.provisioner.local-exec",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/risk-analysis-asset/infra/modules/cloud_run/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.risk-analysis-asset.infra::module.cloud_run"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::null_resource.bq_load_data.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/mcptoolbox-bq-claude-slack-agent/infra/bigquery.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::null_resource.bq_load_data.provisioner.local-exec",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/mcptoolbox-bq-claude-slack-agent/infra/bigquery.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::null_resource.cloud_build_on_change.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/mcptoolbox-bq-claude-slack-agent/infra/bigquery.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra::null_resource.cloud_build_on_change.provisioner.local-exec",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/examples/mcptoolbox-bq-claude-slack-agent/infra/cloudbuild.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.examples.mcptoolbox-bq-claude-slack-agent.infra"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::var.project",
+          "sink": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::null_resource.docker_image.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::var.project",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/service-account-provider/infrastructure/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure::null_resource.docker_image.provisioner.local-exec",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/service-account-provider/infrastructure/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.service-account-provider.infrastructure"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::var.project_id",
+          "sink": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::null_resource.docker_image.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::var.project_id",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/ipam-autopilot/infrastructure/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure"
+            },
+            {
+              "id": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure::null_resource.docker_image.provisioner.local-exec",
+              "source_file": "GoogleCloudPlatform__professional-services_extract_4368n3x1/GoogleCloudPlatform__professional-services/tools/ipam-autopilot/infrastructure/main.tf",
+              "module_path": "GoogleCloudPlatform__professional-services.tools.ipam-autopilot.infrastructure"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 18,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "file_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external|http)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:count|for_each)$"
+        },
+        {
+          "kind": "module_input",
+          "id_regex": "\\.(?:count|for_each)$"
+        }
+      ],
+      "source_node_count": 41,
+      "sink_node_count": 160,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "id_regex": "var\\.[^.]*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)[^.]*$"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:aws_secretsmanager_secret_version|aws_ssm_parameter|azurerm_key_vault_secret|google_secret_manager_secret_version|vault_generic_secret|vault_kv_secret_v2|kubernetes_secret)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external)\\..*\\.(?:outputs|result)\\..*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "(?:random_password|tls_private_key|aws_iam_access_key)\\.[^.]+\\.(?:result|private_key_pem|private_key_openssh|secret|encrypted_secret)$"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        }
+      ],
+      "source_node_count": 21,
+      "sink_node_count": 173,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "2.2",
+    "3.1"
+  ]
+}

@@ -22,6 +22,7 @@ REFERENCE_PREFIXES = (
     "local.",
     "module.",
     "data.",
+    "ephemeral.",
     "path.",
     "terraform.",
     "each.",
@@ -29,9 +30,13 @@ REFERENCE_PREFIXES = (
     "self.",
 )
 
-RESOURCE_REF_RE = re.compile(r"\b[a-z][a-z0-9_]*_[a-z0-9_]+\.[A-Za-z0-9_\-]+(?:\.[A-Za-z0-9_\-\[\]]+)*")
+_INDEX = r"\[(?:[^\[\]\"']+|\"(?:\\.|[^\"\\])*\"|'(?:\\.|[^'\\])*')*\]"
+_SEGMENT = rf"[A-Za-z0-9_\-]+(?:{_INDEX})*"
+RESOURCE_REF_RE = re.compile(
+    rf"\b[a-z][a-z0-9_]*_[a-z0-9_]+\.{_SEGMENT}(?:\.(?:\*|{_SEGMENT}))*"
+)
 BUILTIN_REF_RE = re.compile(
-    r"\b(?:var|local|module|data|path|terraform|each|count|self)\.[A-Za-z0-9_\-]+(?:\.[A-Za-z0-9_\-\[\]]+)*"
+    rf"\b(?:var|local|module|data|ephemeral|path|terraform|each|count|self)\.{_SEGMENT}(?:\.(?:\*|{_SEGMENT}))*"
 )
 FUNCTION_REF_RE = re.compile(r"\b(file|templatefile)\s*\(", re.IGNORECASE)
 REGISTRY_SHORTHAND_RE = re.compile(
@@ -82,6 +87,17 @@ def normalize_hcl_identifier(value: str) -> str:
     return normalize_hcl_string(value)
 
 
+def normalize_declared_type(value: Any) -> Optional[str]:
+    if value is None:
+        return None
+    if isinstance(value, str):
+        normalized = normalize_hcl_string(value).strip()
+        if normalized.startswith("${") and normalized.endswith("}"):
+            normalized = normalized[2:-1].strip()
+        return normalized
+    return json.dumps(value, sort_keys=True, default=str)
+
+
 def resolve_module_source(source: str, current_directory: Path, root_directory: Path) -> Optional[Path]:
     source = normalize_hcl_string(source)
     if not source or is_remote_source(source):
@@ -124,16 +140,38 @@ def is_nested_block_list(value: Any) -> bool:
 def extract_string_references(text: str) -> Set[str]:
     builtin_matches = list(BUILTIN_REF_RE.finditer(text))
     builtin_spans = [(match.start(), match.end()) for match in builtin_matches]
-    refs = {match.group(0) for match in builtin_matches}
+    refs = {_canonicalize_reference(match.group(0)) for match in builtin_matches}
+    for match in builtin_matches:
+        for index_expression in _INDEX_RE.findall(match.group(0)):
+            refs.update(extract_string_references(index_expression[1:-1]))
     for match in RESOURCE_REF_RE.finditer(text):
         start, end = match.start(), match.end()
         if any(start >= span_start and end <= span_end for span_start, span_end in builtin_spans):
             continue
-        candidate = match.group(0)
+        candidate = _canonicalize_reference(match.group(0))
         if _looks_like_file_token(candidate):
             continue
         refs.add(candidate)
     return refs
+
+
+_INDEX_RE = re.compile(_INDEX)
+
+
+def _canonicalize_reference(reference: str) -> str:
+    """Map an HCL traversal to the graph's declaration-level node model."""
+
+    normalized = _INDEX_RE.sub("", reference).replace(".*.", ".")
+    parts = [part for part in normalized.split(".") if part and part != "*"]
+    if len(parts) < 2:
+        return normalized
+    if parts[0] in {"var", "local"}:
+        return ".".join(parts[:2])
+    if parts[0] == "module" and len(parts) >= 3:
+        return ".".join(parts[:3])
+    if parts[0] in {"path", "terraform", "each", "count"}:
+        return ".".join(parts[:2])
+    return ".".join(parts)
 
 
 def _looks_like_file_token(value: str) -> bool:
@@ -286,16 +324,20 @@ class TerraformGraphExtractor:
         directory_resolved = directory.resolve()
         installed_modules_root = (self.root_directory / ".terraform" / "modules").resolve()
         if _is_relative_to(directory_resolved, installed_modules_root):
-            file_paths = list(sorted(directory.glob("*.tf")))
+            file_paths = list(sorted(directory.glob("*.tf"))) + list(sorted(directory.glob("*.tf.json")))
         else:
-            file_paths = [path for path in sorted(directory.glob("*.tf")) if ".terraform" not in path.parts]
+            file_paths = [
+                path
+                for path in list(sorted(directory.glob("*.tf"))) + list(sorted(directory.glob("*.tf.json")))
+                if ".terraform" not in path.parts
+            ]
         summary.source_files = [str(path) for path in file_paths]
 
         module_calls: List[ModuleCall] = []
         for file_path in file_paths:
             try:
                 with file_path.open("r", encoding="utf-8") as handle:
-                    parsed = hcl2.load(handle)
+                    parsed = json.load(handle) if file_path.name.endswith(".tf.json") else hcl2.load(handle)
             except Exception as exc:  # pragma: no cover - defensive parsing guard
                 error = f"Failed to parse {file_path}: {exc}"
                 summary.parse_errors.append(error)
@@ -344,8 +386,12 @@ class TerraformGraphExtractor:
             for variable_name in child_summary.variables:
                 public_input_node = qualify(module_path, f"module.{call.label}.{variable_name}")
                 internal_var_node = qualify(child_module_path, f"var.{variable_name}")
-                self.graph.add_node(public_input_node, "module_input", module_path, str(file_path), call.label)
-                self.graph.add_node(internal_var_node, "variable", child_module_path, str(file_path), variable_name)
+                self.graph.add_node(
+                    public_input_node, "module_input", module_path, call.source_file, call.label
+                )
+                self.graph.add_node(
+                    internal_var_node, "variable", child_module_path, call.source_file, variable_name
+                )
                 self.graph.add_edge(public_input_node, internal_var_node, kind="module-input")
 
         return summary
@@ -377,6 +423,8 @@ class TerraformGraphExtractor:
                 self._handle_resource_or_data_blocks(block_value, module_path, source_file, block_kind="resource")
             elif block_type == "data":
                 self._handle_resource_or_data_blocks(block_value, module_path, source_file, block_kind="data")
+            elif block_type == "ephemeral":
+                self._handle_resource_or_data_blocks(block_value, module_path, source_file, block_kind="ephemeral")
             else:
                 self._walk_generic_value(block_value, module_path, source_file, [], target_node=None)
 
@@ -391,11 +439,33 @@ class TerraformGraphExtractor:
             variable_name = normalize_hcl_identifier(variable_name)
             summary.variables.add(variable_name)
             internal_node = qualify(module_path, f"var.{variable_name}")
-            self.graph.add_node(internal_node, "variable", module_path, str(source_file), variable_name)
+            variable_body = body if isinstance(body, dict) else {}
+            variable_metadata = {
+                "is_root_input": not bool(module_path),
+                "has_default": "default" in variable_body,
+                "has_validation": "validation" in variable_body,
+                "declared_type": normalize_declared_type(variable_body.get("type")),
+            }
+            self.graph.add_node(
+                internal_node,
+                "variable",
+                module_path,
+                str(source_file),
+                variable_name,
+                metadata=variable_metadata,
+                definition=True,
+            )
 
             public_node = internal_node if not module_path else qualify(module_path, variable_name)
             if public_node != internal_node:
-                self.graph.add_node(public_node, "module_input", module_path, str(source_file), variable_name)
+                self.graph.add_node(
+                    public_node,
+                    "module_input",
+                    module_path,
+                    str(source_file),
+                    variable_name,
+                    definition=True,
+                )
                 self.graph.add_edge(public_node, internal_node, kind="module-input")
 
             if isinstance(body, dict) and "default" in body:
@@ -414,7 +484,9 @@ class TerraformGraphExtractor:
             for local_name, expression in body.items():
                 local_name = normalize_hcl_identifier(local_name)
                 target_node = qualify(module_path, f"local.{local_name}")
-                self.graph.add_node(target_node, "local", module_path, str(source_file), local_name)
+                self.graph.add_node(
+                    target_node, "local", module_path, str(source_file), local_name, definition=True
+                )
                 self._add_assignment_edge(expression, target_node, module_path, source_file)
 
     def _handle_output_blocks(
@@ -428,10 +500,19 @@ class TerraformGraphExtractor:
             output_name = normalize_hcl_identifier(output_name)
             summary.outputs.add(output_name)
             internal_node = qualify(module_path, f"output.{output_name}")
-            self.graph.add_node(internal_node, "output", module_path, str(source_file), output_name)
+            self.graph.add_node(
+                internal_node, "output", module_path, str(source_file), output_name, definition=True
+            )
             if module_path:
                 public_node = qualify(module_path, output_name)
-                self.graph.add_node(public_node, "module_output", module_path, str(source_file), output_name)
+                self.graph.add_node(
+                    public_node,
+                    "module_output",
+                    module_path,
+                    str(source_file),
+                    output_name,
+                    definition=True,
+                )
                 self.graph.add_edge(internal_node, public_node, kind="module-output")
 
             if isinstance(body, dict) and "value" in body:
@@ -457,6 +538,14 @@ class TerraformGraphExtractor:
             raw_source = body.get("source")
             source = normalize_hcl_string(raw_source) if isinstance(raw_source, str) else raw_source
             call_module_path = qualify(module_path, f"module.{module_name}")
+            self.graph.add_node(
+                call_module_path,
+                "module",
+                module_path,
+                str(source_file),
+                module_name,
+                definition=True,
+            )
             call_args: Dict[str, Any] = {}
             if isinstance(source, str):
                 source_node = qualify(module_path, f"module.{module_name}.source")
@@ -470,8 +559,32 @@ class TerraformGraphExtractor:
                 normalized_key = normalize_hcl_identifier(key)
                 call_args[normalized_key] = value
                 target_node = qualify(module_path, f"module.{module_name}.{normalized_key}")
-                self.graph.add_node(target_node, "module_input", module_path, str(source_file), normalized_key)
-                self._add_assignment_edge(value, target_node, module_path, source_file)
+                if normalized_key == "depends_on":
+                    self.graph.add_node(
+                        target_node,
+                        "depends_on",
+                        module_path,
+                        str(source_file),
+                        normalized_key,
+                        definition=True,
+                    )
+                    self._add_assignment_edge(
+                        value,
+                        target_node,
+                        module_path,
+                        source_file,
+                        reference_edge_kind="ordering",
+                    )
+                else:
+                    self.graph.add_node(
+                        target_node,
+                        "module_input",
+                        module_path,
+                        str(source_file),
+                        normalized_key,
+                        definition=True,
+                    )
+                    self._add_assignment_edge(value, target_node, module_path, source_file)
 
             module_calls.append(
                 ModuleCall(
@@ -504,11 +617,21 @@ class TerraformGraphExtractor:
                 if block_kind == "resource":
                     base_node = qualify(module_path, f"{outer_label}.{inner_label}")
                     node_kind = "resource"
-                else:
+                elif block_kind == "data":
                     base_node = qualify(module_path, f"data.{outer_label}.{inner_label}")
                     node_kind = "data"
+                else:
+                    base_node = qualify(module_path, f"ephemeral.{outer_label}.{inner_label}")
+                    node_kind = "ephemeral"
 
-                self.graph.add_node(base_node, node_kind, module_path, str(source_file), inner_label)
+                self.graph.add_node(
+                    base_node,
+                    node_kind,
+                    module_path,
+                    str(source_file),
+                    inner_label,
+                    definition=True,
+                )
 
                 for attr_name, attr_value in body.items():
                     if self._handle_special_body_entry(
@@ -588,7 +711,14 @@ class TerraformGraphExtractor:
                     for backend_label, backend_body in self._iter_labelled_blocks(value):
                         backend_label = normalize_hcl_identifier(backend_label)
                         backend_node = qualify(module_path, f"terraform.backend.{backend_label}")
-                        self.graph.add_node(backend_node, "backend_config", module_path, str(source_file), backend_label)
+                        self.graph.add_node(
+                            backend_node,
+                            "backend_config",
+                            module_path,
+                            str(source_file),
+                            backend_label,
+                            definition=True,
+                        )
                         if isinstance(backend_body, dict):
                             self._walk_semantic_body(backend_body, backend_node, module_path, source_file)
                 elif key == "required_providers" and isinstance(value, list):
@@ -605,8 +735,19 @@ class TerraformGraphExtractor:
     def _handle_provider_blocks(self, block_value: Any, module_path: str, source_file: Path) -> None:
         for provider_name, body in self._iter_labelled_blocks(block_value):
             provider_name = normalize_hcl_identifier(provider_name)
-            provider_node = qualify(module_path, f"provider.{provider_name}")
-            self.graph.add_node(provider_node, "provider_config", module_path, str(source_file), provider_name)
+            alias = None
+            if isinstance(body, dict) and isinstance(body.get("alias"), str):
+                alias = normalize_hcl_string(body["alias"])
+            provider_symbol = f"provider.{provider_name}.{alias}" if alias else f"provider.{provider_name}"
+            provider_node = qualify(module_path, provider_symbol)
+            self.graph.add_node(
+                provider_node,
+                "provider_config",
+                module_path,
+                str(source_file),
+                f"{provider_name}.{alias}" if alias else provider_name,
+                definition=True,
+            )
             if isinstance(body, dict):
                 self._walk_semantic_body(body, provider_node, module_path, source_file)
 
@@ -661,7 +802,18 @@ class TerraformGraphExtractor:
             node_kind = SPECIAL_ATTRIBUTE_KIND_BY_NAME[key]
             self.graph.add_node(node_id, node_kind, module_path, str(source_file), key)
             if self_base_node:
-                self.graph.add_edge(node_id, self_base_node, kind="attribute-to-base")
+                edge_kind = "structural" if key == "depends_on" else "attribute-to-base"
+                self.graph.add_edge(node_id, self_base_node, kind=edge_kind)
+            if key == "depends_on":
+                self._add_assignment_edge(
+                    value,
+                    node_id,
+                    module_path,
+                    source_file,
+                    self_base_node,
+                    reference_edge_kind="ordering",
+                )
+                return True
             if isinstance(value, (dict, list)):
                 self._walk_generic_value(
                     value,
@@ -782,20 +934,30 @@ class TerraformGraphExtractor:
         module_path: str,
         source_file: Path,
         self_base_node: Optional[str] = None,
+        reference_edge_kind: str = "reference",
     ) -> None:
         if target_node is None:
             return
 
+        resolved_references: Set[str] = set()
         for ref in self._extract_references(expression):
             if ref.startswith("self.") and self_base_node:
                 resolved = f"{self_base_node}.{ref[len('self.'):] }"
                 self.graph.add_node(resolved, "attribute", module_path, str(source_file), ref)
-                self.graph.add_edge(resolved, target_node, kind="reference")
+                self.graph.add_edge(resolved, target_node, kind=reference_edge_kind)
+                resolved_references.add(resolved)
                 continue
             resolved = self._resolve_reference(ref, module_path)
             if resolved:
-                self.graph.add_node(resolved, self._node_kind_for_reference(resolved), module_path, str(source_file), ref)
-                self.graph.add_edge(resolved, target_node, kind="reference")
+                self.graph.add_node(
+                    resolved,
+                    self._node_kind_for_reference(ref),
+                    module_path,
+                    str(source_file),
+                    ref,
+                )
+                self.graph.add_edge(resolved, target_node, kind=reference_edge_kind)
+                resolved_references.add(resolved)
 
         if isinstance(expression, str) and expression_contains_template_or_file(expression):
             for function_name in ("file", "templatefile"):
@@ -804,6 +966,9 @@ class TerraformGraphExtractor:
                     pseudo_source = pseudo_source_node_name(module_path, function_name, expression)
                     self.graph.add_node(pseudo_source, node_kind, module_path, str(source_file), function_name)
                     self.graph.add_edge(pseudo_source, target_node, kind=function_name)
+                    if function_name == "templatefile":
+                        for resolved in resolved_references:
+                            self.graph.add_edge(resolved, pseudo_source, kind="template-argument")
 
     def _extract_references(self, expression: Any) -> Set[str]:
         refs: Set[str] = set()
@@ -839,6 +1004,8 @@ class TerraformGraphExtractor:
             return "module_output"
         if reference.startswith("data."):
             return "data"
+        if reference.startswith("ephemeral."):
+            return "ephemeral"
         if reference.startswith(("path.", "terraform.", "each.", "count.", "self.")):
             return "builtin"
         return "resource"
@@ -861,10 +1028,9 @@ class TerraformGraphExtractor:
         if isinstance(block_value, list):
             for item in block_value:
                 if isinstance(item, dict):
-                    for _, body in item.items():
-                        yield "locals", body
+                    yield "locals", {key: value for key, value in item.items() if key != "__is_block__"}
         elif isinstance(block_value, dict):
-            yield "locals", block_value
+            yield "locals", {key: value for key, value in block_value.items() if key != "__is_block__"}
 
     def _iter_unlabeled_block_bodies(self, block_value: Any) -> Iterable[Dict[str, Any]]:
         if isinstance(block_value, list):

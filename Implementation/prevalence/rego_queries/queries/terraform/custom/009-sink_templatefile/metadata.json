@@ -1,8 +1,0 @@
-{
-  "id": "009",
-  "queryName": "Terraform templatefile function call (indirect execution sink)",
-  "severity": "INFO",
-  "category": "INFO",
-  "descriptionText": "Detects templatefile() function calls. These render template files with variable-driven arguments, enabling artifact compromise if inputs are attacker-controlled.",
-  "platform": "Terraform"
-}

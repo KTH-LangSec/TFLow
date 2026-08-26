@@ -1,43 +1,38 @@
 {
   "subclasses": [
-    // {
-    //   "id": "1.1",
-    //   "sources": [
-    //     {"kind": "module"}
-    //   ],
-    //   "sinks": [
-    //     {"kind":"resource"},
-    //     {"kind":"provider_config"}
-    //   ]
-    // },
-    // {
-    //   "id": "1.2",
-    //   "sources": [
-    //     {"kind": "provider_config"}
-    //   ],
-    //   "sinks": [
-    //     {"kind": "plugin_load_path"}
-    //   ]
-    // },
     {
       "id": "2.1",
       "sources": [
-        {"kind": "variable"},
-        {"kind": "file_input"}
-      ],
+      {
+        "kind": "variable",
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false
+      },
+      {"kind": "file_input"}
+],
       "sinks": [
-        {"kind": "resource"}
+        {"kind": "attribute" ,
+                "id_regex": "\\.(?:ami|ami_id|image|image_id|source_image_id|role|role_arn|iam_instance_profile|service_account|service_account_id|principal|principals|permission|permissions|actions|cidr_blocks|ipv6_cidr_blocks|source_ranges|source_ips|ingress|egress|security_group_ids|vpc_security_group_ids|network|network_id|subnet_id|subnet_ids|publicly_accessible|public_network_access_enabled|associate_public_ip_address|force_destroy)$"
+
+      }
       ]
     },
     {
       "id": "2.2",
       "sources": [
-        {"kind": "variable"},
-        {"kind": "data"},
+        {
+        "kind": "variable",
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false
+      },
+        {"kind": "data", "id_regex": "data\\.external\\."},
         {"kind": "file_input"}
       ],
       "sinks": [
-        {"kind": "backend_config"}
+        {"kind": "backend_config"},
+        {"kind": "provider_config"}
       ]
     },
     {
@@ -45,34 +40,39 @@
       "sources": [
         {"kind": "data", "id_regex": "data\\.terraform_remote_state\\."},
         {"kind": "attribute", "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."},
-        {"kind": "policy_artifact"},
         {"kind": "data", "id_regex": "data\\.external\\."}
       ],
       "sinks": [
-        {"kind": "resource"}
+        {"kind": "attribute" 
+                // "id_regex": "\\.(?:ami|ami_id|image|image_id|source_image_id|role|role_arn|iam_instance_profile|service_account|service_account_id|principal|principals|permission|permissions|actions|cidr_blocks|ipv6_cidr_blocks|source_ranges|source_ips|ingress|egress|security_group_ids|vpc_security_group_ids|network|network_id|subnet_id|subnet_ids|publicly_accessible|public_network_access_enabled|associate_public_ip_address|force_destroy)$"
+
+      }
       ]
     },
     {
       "id": "3.1",
       "sources": [
-        {"kind": "data"},
-        {"kind": "module_output"},
-        {"kind": "variable"},
-        {"kind": "file_input"}
+        {"kind": "data", "id_regex": "data\\.terraform_remote_state\\."},
+        {"kind": "data", "id_regex": "data\\.external\\."}
+        ,{
+        "kind": "variable",
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false
+      }
+        // {"kind": "module_output"},
+        // {"kind": "variable"},
+        // {"kind": "file_input"}
       ],
       "sinks": [
         {"kind": "local_exec"},
-        {"kind": "data", "id_regex": "data\\.external\\."},
         {"kind": "remote_exec"}
       ]
     },
     {
       "id": "3.2",
-      "sources": [
-        {"kind": "data"},
-        {"kind": "variable"},
-        {"kind": "module_output"},
-        {"kind": "file_input"}
+      "sources": [  
+        {"kind": "data", "id_regex": "data\\.external\\."}
       ],
       "sinks": [
         {"kind": "templatefile"},
@@ -85,35 +85,51 @@
     {
       "id": "3.3",
       "sources": [
-        {"kind": "module_output"}
-      ],
+        {"kind": "file_input"},
+        {"kind": "data", "id_regex": "data\\.(?:terraform_remote_state|external|http)\\."},
+        {
+          "kind": "data", "id_regex": "data\\.external\\."
+        }
+  ],
       "sinks": [
-        {"kind": "depends_on"}
+        {"kind": "attribute", "id_regex": "\\.(?:count|for_each)$"},
+        {"kind": "module_input", "id_regex": "\\.(?:count|for_each)$"}
       ]
     },
     {
       "id": "4.1",
       "sources": [
-        {"kind": "data"},
-        {"kind": "variable"},
-        {"kind": "tfstate_input"},
-        {"kind": "file_input"}
+       {
+          "kind": "variable",
+          "id_regex": "var\\.[^.]*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)[^.]*$"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:aws_secretsmanager_secret_version|aws_ssm_parameter|azurerm_key_vault_secret|google_secret_manager_secret_version|vault_generic_secret|vault_kv_secret_v2|kubernetes_secret)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external)\\..*\\.(?:outputs|result)\\..*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "(?:random_password|tls_private_key|aws_iam_access_key)\\.[^.]+\\.(?:result|private_key_pem|private_key_openssh|secret|encrypted_secret)$"
+        }
       ],
       "sinks": [
-        {"kind": "output"},
-        {"kind": "log_artifact"}
-      ]
-    },
-    {
-      "id": "5.2",
-      "sources": [
-        {"kind": "tfstate_input"},
-        {"kind": "data", "id_regex": "data\\.terraform_remote_state\\."},
-        {"kind": "attribute", "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."}
-      ],
-      "sinks": [
-        {"kind": "resource"}
+        {"kind": "output"}
       ]
     }
+    // { reproducible false positive, see 2.1 
+    //   "id": "5.2",
+    //   "sources": [
+    //     {"kind": "tfstate_input"},
+    //     {"kind": "data", "id_regex": "data\\.terraform_remote_state\\."},
+    //     {"kind": "attribute", "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."}
+    //   ],
+    //   "sinks": [
+    //     {"kind": "attribute", "id_regex": "\\.(?:ami|ami_id|image|image_id|source_image_id|role|role_arn|iam_instance_profile|service_account|service_account_id|principal|principals|permission|permissions|actions|cidr_blocks|ipv6_cidr_blocks|source_ranges|source_ips|ingress|egress|security_group_ids|vpc_security_group_ids|network|network_id|subnet_id|subnet_ids|publicly_accessible|public_network_access_enabled|associate_public_ip_address|force_destroy)$"}
+    //   ]
+    // }
   ]
 }

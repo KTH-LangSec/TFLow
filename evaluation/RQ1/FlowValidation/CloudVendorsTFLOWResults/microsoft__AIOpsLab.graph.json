@@ -1,0 +1,2620 @@
+{
+  "metadata": {
+    "node_count": 152,
+    "edge_count": 192
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::__semantic_source__.file.59c432640971",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "file",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "controller",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.admin_ssh_key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "admin_ssh_key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.admin_ssh_key.public_key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "public_key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.admin_ssh_key.username",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "username",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.admin_username",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "admin_username",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.disable_password_authentication",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "disable_password_authentication",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.network_interface_ids",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "network_interface_ids",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.os_disk",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "os_disk",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.os_disk.caching",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "caching",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.os_disk.disk_size_gb",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "disk_size_gb",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.os_disk.storage_account_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "storage_account_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "size",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.source_image_reference",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "source_image_reference",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.source_image_reference.offer",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "offer",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.source_image_reference.publisher",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "publisher",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.source_image_reference.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.source_image_reference.version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "version",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "workers",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.admin_ssh_key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "admin_ssh_key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.admin_ssh_key.public_key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "public_key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.admin_ssh_key.username",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "username",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.admin_username",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "admin_username",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.disable_password_authentication",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "disable_password_authentication",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.network_interface_ids",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "network_interface_ids",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.os_disk",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "os_disk",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.os_disk.caching",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "caching",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.os_disk.disk_size_gb",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "disk_size_gb",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.os_disk.storage_account_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "storage_account_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "size",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.source_image_reference",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "source_image_reference",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.source_image_reference.offer",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "offer",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.source_image_reference.publisher",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "publisher",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.source_image_reference.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.source_image_reference.version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "version",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "controller",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "azurerm_network_interface.controller.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "ip_configuration",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration.private_ip_address_allocation",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "private_ip_address_allocation",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration.public_ip_address_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "public_ip_address_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration.subnet_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "subnet_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration[0].private_ip_address",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/outputs.tf",
+      "detail": "azurerm_network_interface.controller.ip_configuration[0].private_ip_address",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "workers",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.ip_configuration",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "ip_configuration",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.ip_configuration.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.ip_configuration.private_ip_address_allocation",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "private_ip_address_allocation",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.ip_configuration.public_ip_address_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "public_ip_address_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.ip_configuration.subnet_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "subnet_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.controller",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "controller",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.controller.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.controller.network_interface_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "network_interface_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.controller.network_security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "network_security_group_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "workers",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers.network_interface_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "network_interface_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers.network_security_group_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "network_security_group_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "nsg",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "azurerm_network_security_group.nsg.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "security_rule",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.access",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "access",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.destination_address_prefix",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "destination_address_prefix",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.destination_port_range",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "destination_port_range",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.direction",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "direction",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.priority",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "priority",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "protocol",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.source_address_prefix",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "source_address_prefix",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.source_port_range",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "source_port_range",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "controller",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.allocation_method",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "allocation_method",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "azurerm_public_ip.controller.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.ip_address",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/outputs.tf",
+      "detail": "azurerm_public_ip.controller.ip_address",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.ip_version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "ip_version",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "azurerm_public_ip.workers",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.allocation_method",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "allocation_method",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.ip_version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "ip_version",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "subnet",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.address_prefixes",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "address_prefixes",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "azurerm_subnet.subnet.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.virtual_network_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "virtual_network_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "vnet",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.address_space",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "address_space",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "rg",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.location",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "data.azurerm_resource_group.rg.location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::each.key",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "each.key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::each.value.id",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "each.value.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::id_rsa.pub",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/variables.tf",
+      "detail": "id_rsa.pub",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::output.cluster_info",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/outputs.tf",
+      "detail": "cluster_info",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::output.controller",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/outputs.tf",
+      "detail": "controller",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::output.ssh_config",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/outputs.tf",
+      "detail": "ssh_config",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::output.workers",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/outputs.tf",
+      "detail": "workers",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::provider.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/providers.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::provider.azurerm.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/providers.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/providers.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::terraform.io",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/providers.tf",
+      "detail": "terraform.io",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::terraform.required_providers.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/providers.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::var.admin_username",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "var.admin_username",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::var.nsg_allowed_source",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "var.nsg_allowed_source",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::var.os_disk_type",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "var.os_disk_type",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::var.os_offer",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "var.os_offer",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::var.os_publisher",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "var.os_publisher",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::var.os_sku",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "var.os_sku",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::var.prefix",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "var.prefix",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::var.resource_group_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "var.resource_group_name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::var.ssh_public_key_path",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "var.ssh_public_key_path",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::var.vm_size",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "var.vm_size",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__AIOpsLab.scripts.terraform::var.worker_vm_count",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__AIOpsLab.scripts.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+      "detail": "var.worker_vm_count",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "number"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::__semantic_source__.file.59c432640971",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.admin_ssh_key.public_key",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::__semantic_source__.file.59c432640971",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.admin_ssh_key.public_key",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.__is_block__",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.admin_ssh_key",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.admin_ssh_key.public_key",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.admin_ssh_key.username",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.admin_username",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.disable_password_authentication",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.controller",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.network_interface_ids",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.os_disk",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.os_disk.caching",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.os_disk.disk_size_gb",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.os_disk.storage_account_type",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.resource_group_name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.size",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.source_image_reference",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.source_image_reference.offer",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.source_image_reference.publisher",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.source_image_reference.sku",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.source_image_reference.version",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.workers",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.__is_block__",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.admin_ssh_key",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.admin_ssh_key.public_key",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.admin_ssh_key.username",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.admin_username",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.disable_password_authentication",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.for_each",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.network_interface_ids",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.os_disk",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.os_disk.caching",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.os_disk.disk_size_gb",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.os_disk.storage_account_type",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.resource_group_name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.size",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.source_image_reference",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.source_image_reference.offer",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.source_image_reference.publisher",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.source_image_reference.sku",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.source_image_reference.version",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.__is_block__",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.network_interface_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.controller.network_interface_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration.private_ip_address_allocation",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration.public_ip_address_id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration.subnet_id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration[0].private_ip_address",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.controller",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.resource_group_name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.network_interface_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.workers",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.__is_block__",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.for_each",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.ip_configuration",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.ip_configuration.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.ip_configuration.private_ip_address_allocation",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.ip_configuration.public_ip_address_id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.ip_configuration.subnet_id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.resource_group_name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.controller.__is_block__",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.controller.network_interface_id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.controller.network_security_group_id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers.__is_block__",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers.for_each",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers.network_interface_id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers.network_security_group_id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.__comments__",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.__comments__.value",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.__is_block__",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.controller.network_security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers.network_security_group_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.resource_group_name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.access",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.destination_address_prefix",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.destination_port_range",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.direction",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.priority",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.protocol",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.source_address_prefix",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.source_port_range",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.__is_block__",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.allocation_method",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration.public_ip_address_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.ip_address",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.controller",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.ip_version",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.resource_group_name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.ip_configuration.public_ip_address_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.workers",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.__is_block__",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.allocation_method",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.for_each",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.ip_version",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.resource_group_name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.__is_block__",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.address_prefixes",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.ip_configuration.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.ip_configuration.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.resource_group_name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.virtual_network_name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.__is_block__",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.address_space",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.virtual_network_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.resource_group_name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.__is_block__",
+      "target": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.location",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.cluster_info",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.cluster_info",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::each.key",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::each.key",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.network_interface_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::each.key",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.ip_configuration.public_ip_address_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::each.key",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::each.key",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::each.value.id",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface_security_group_association.workers.network_interface_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::id_rsa.pub",
+      "target": "microsoft__AIOpsLab.scripts.terraform::var.ssh_public_key_path",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::terraform.io",
+      "target": "microsoft__AIOpsLab.scripts.terraform::provider.azurerm.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.admin_username",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.admin_ssh_key.username",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.admin_username",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.admin_username",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.admin_username",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.admin_ssh_key.username",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.admin_username",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.admin_username",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.admin_username",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.controller",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.admin_username",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.ssh_config",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.admin_username",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.workers",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.nsg_allowed_source",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.__comments__.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.nsg_allowed_source",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.security_rule.source_address_prefix",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.os_disk_type",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.os_disk.storage_account_type",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.os_disk_type",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.os_disk.storage_account_type",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.os_offer",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.source_image_reference.offer",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.os_offer",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.source_image_reference.offer",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.os_publisher",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.source_image_reference.publisher",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.os_publisher",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.source_image_reference.publisher",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.os_sku",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.source_image_reference.sku",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.os_sku",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.source_image_reference.sku",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.prefix",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.prefix",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.prefix",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.controller.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.prefix",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.prefix",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_security_group.nsg.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.prefix",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.controller.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.prefix",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.prefix",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_subnet.subnet.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.prefix",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_virtual_network.vnet.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.prefix",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.cluster_info",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.resource_group_name",
+      "target": "microsoft__AIOpsLab.scripts.terraform::data.azurerm_resource_group.rg.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.ssh_public_key_path",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.admin_ssh_key.public_key",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.ssh_public_key_path",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.admin_ssh_key.public_key",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.ssh_public_key_path",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.ssh_config",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.vm_size",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.controller.size",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.vm_size",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.size",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.vm_size",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.cluster_info",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.worker_vm_count",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_linux_virtual_machine.workers.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.worker_vm_count",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_network_interface.workers.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.worker_vm_count",
+      "target": "microsoft__AIOpsLab.scripts.terraform::azurerm_public_ip.workers.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__AIOpsLab.scripts.terraform::var.worker_vm_count",
+      "target": "microsoft__AIOpsLab.scripts.terraform::output.cluster_info",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "microsoft__AIOpsLab.scripts.terraform": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/main.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/outputs.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/providers.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__AIOpsLab_extract_3w0u_ngr/microsoft__AIOpsLab/scripts/terraform/variables.tf"
+      ],
+      "variables": [
+        "admin_username",
+        "nsg_allowed_source",
+        "os_disk_type",
+        "os_offer",
+        "os_publisher",
+        "os_sku",
+        "prefix",
+        "resource_group_name",
+        "ssh_public_key_path",
+        "vm_size",
+        "worker_vm_count"
+      ],
+      "outputs": [
+        "cluster_info",
+        "controller",
+        "ssh_config",
+        "workers"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

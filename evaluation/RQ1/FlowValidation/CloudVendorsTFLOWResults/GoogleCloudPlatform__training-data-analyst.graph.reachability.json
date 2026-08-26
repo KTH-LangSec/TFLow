@@ -1,0 +1,1025 @@
+{
+  "metadata": {
+    "generated_at": "2026-08-11T15:27:22.653753+00:00",
+    "node_count": 1748,
+    "edge_count": 1872
+  },
+  "config_path": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:ami|ami_id|image|image_id|source_image_id|role|role_arn|iam_instance_profile|service_account|service_account_id|principal|principals|permission|permissions|actions|cidr_blocks|ipv6_cidr_blocks|source_ranges|source_ips|ingress|egress|security_group_ids|vpc_security_group_ids|network|network_id|subnet_id|subnet_ids|publicly_accessible|public_network_access_enabled|associate_public_ip_address|force_destroy)$"
+        }
+      ],
+      "source_node_count": 40,
+      "sink_node_count": 189,
+      "reachable": true,
+      "path_count": 22,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 22
+        },
+        "sink": {
+          "attribute": 22
+        }
+      },
+      "paths": [
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::google_compute_firewall.private-allow-ping.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::google_compute_firewall.private-allow-ping.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::google_compute_firewall.private-allow-rdp.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::google_compute_firewall.private-allow-rdp.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::google_compute_firewall.private-allow-ssh.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::google_compute_firewall.private-allow-ssh.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::google_compute_firewall.private-allow-ping.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::google_compute_firewall.private-allow-ping.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::google_compute_firewall.private-allow-rdp.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::google_compute_firewall.private-allow-rdp.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::google_compute_firewall.private-allow-ssh.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::google_compute_firewall.private-allow-ssh.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::google_compute_firewall.private-allow-rdp.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::google_compute_firewall.private-allow-rdp.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::google_compute_firewall.private-allow-ping.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::google_compute_firewall.private-allow-ping.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::google_compute_firewall.private-allow-ssh.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-networks-completed/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::google_compute_firewall.private-allow-ssh.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-networks-completed/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::google_compute_firewall.private-allow-ping.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-networks-completed/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::google_compute_firewall.private-allow-ping.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-networks-completed/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::google_compute_firewall.private-allow-rdp.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-networks-completed/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::google_compute_firewall.private-allow-rdp.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-networks-completed/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::google_compute_firewall.private-allow-rdp.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering-completed/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::google_compute_firewall.private-allow-rdp.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering-completed/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::google_compute_firewall.private-allow-ping.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering-completed/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::google_compute_firewall.private-allow-ping.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering-completed/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::google_compute_firewall.private-allow-ssh.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering-completed/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::google_compute_firewall.private-allow-ssh.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering-completed/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::google_compute_firewall.private-allow-ssh.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::google_compute_firewall.private-allow-ssh.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::google_compute_firewall.private-allow-ping.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::google_compute_firewall.private-allow-ping.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::google_compute_firewall.private-allow-rdp.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::google_compute_firewall.private-allow-rdp.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::google_compute_firewall.private-allow-sql.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::google_compute_firewall.private-allow-sql.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::google_compute_firewall.private-allow-rdp.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::google_compute_firewall.private-allow-rdp.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::google_compute_firewall.private-allow-mysql.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::google_compute_firewall.private-allow-mysql.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::google_compute_firewall.private-allow-ssh.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::google_compute_firewall.private-allow-ssh.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.subnet_cidr_public",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::google_compute_firewall.private-allow-ping.source_ranges",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.subnet_cidr_public",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/variables.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::google_compute_firewall.private-allow-ping.source_ranges",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/vpc-firewall-rules-private.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        },
+        {
+          "kind": "provider_config"
+        }
+      ],
+      "source_node_count": 40,
+      "sink_node_count": 20,
+      "reachable": true,
+      "path_count": 24,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 24
+        },
+        "sink": {
+          "provider_config": 24
+        }
+      },
+      "paths": [
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.understanding_spanner.terraform-spanner::var.region",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.understanding_spanner.terraform-spanner::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.understanding_spanner.terraform-spanner::var.region",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/understanding_spanner/terraform-spanner/main.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.understanding_spanner.terraform-spanner"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.understanding_spanner.terraform-spanner::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/understanding_spanner/terraform-spanner/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.understanding_spanner.terraform-spanner"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.understanding_spanner.terraform-spanner::var.project_id",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.understanding_spanner.terraform-spanner::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.understanding_spanner.terraform-spanner::var.project_id",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/understanding_spanner/terraform-spanner/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.understanding_spanner.terraform-spanner"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.understanding_spanner.terraform-spanner::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/understanding_spanner/terraform-spanner/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.understanding_spanner.terraform-spanner"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform::var.gcp_project_id",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform::var.gcp_project_id",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/ai-agents-with-databases/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/ai-agents-with-databases/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::var.gcp_zone_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::var.gcp_zone_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce/private-test-server-linux.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::var.project_id",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::var.project_id",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::var.gcp_region_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::var.gcp_region_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::var.gcp_zone_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::var.gcp_zone_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering/private-test-server-linux.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::var.project_id",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::var.project_id",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::var.gcp_region_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::var.gcp_region_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::var.gcp_zone_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::var.gcp_zone_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers/private-test-server-linux.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::var.project_id",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::var.project_id",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::var.gcp_region_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::var.gcp_region_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::var.gcp_zone_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::var.gcp_zone_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-networks-completed/private-test-server-linux.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-networks-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::var.project_id",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::var.project_id",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-networks-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-networks-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::var.gcp_region_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::var.gcp_region_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-networks-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-networks-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-networks-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::var.gcp_zone_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::var.gcp_zone_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering-completed/private-test-server-linux.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::var.project_id",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::var.project_id",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::var.gcp_region_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::var.gcp_region_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-create-peering-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-create-peering-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.gcp_zone_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.gcp_zone_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/private-test-server-linux.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.project_id",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.project_id",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.gcp_region_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::var.gcp_region_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-sql-server-on-gce-complete/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-sql-server-on-gce-complete"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.gcp_zone_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.gcp_zone_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/private-test-server-linux.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.project_id",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.project_id",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.gcp_region_1",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::var.gcp_region_1",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed::provider.google",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/db-migration/terraform-clients-servers-completed/provider.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.db-migration.terraform-clients-servers-completed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 1168,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 40,
+      "sink_node_count": 1,
+      "reachable": true,
+      "path_count": 1,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 1
+        },
+        "sink": {
+          "local_exec": 1
+        }
+      },
+      "paths": [
+        {
+          "source": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform::var.gcp_project_id",
+          "sink": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform::null_resource.trigger_spanner_data_load.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform::var.gcp_project_id",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/ai-agents-with-databases/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform::google_storage_bucket.notebook_bucket.name",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/ai-agents-with-databases/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform::null_resource.trigger_spanner_data_load.provisioner.local-exec",
+              "source_file": "GoogleCloudPlatform__training-data-analyst_extract_56vidvf7/GoogleCloudPlatform__training-data-analyst/courses/ai-agents-with-databases/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__training-data-analyst.courses.ai-agents-with-databases.terraform"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 1,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "file_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external|http)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:count|for_each)$"
+        },
+        {
+          "kind": "module_input",
+          "id_regex": "\\.(?:count|for_each)$"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 22,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "id_regex": "var\\.[^.]*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)[^.]*$"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:aws_secretsmanager_secret_version|aws_ssm_parameter|azurerm_key_vault_secret|google_secret_manager_secret_version|vault_generic_secret|vault_kv_secret_v2|kubernetes_secret)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external)\\..*\\.(?:outputs|result)\\..*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "(?:random_password|tls_private_key|aws_iam_access_key)\\.[^.]+\\.(?:result|private_key_pem|private_key_openssh|secret|encrypted_secret)$"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        }
+      ],
+      "source_node_count": 4,
+      "sink_node_count": 76,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "2.2",
+    "3.1"
+  ]
+}

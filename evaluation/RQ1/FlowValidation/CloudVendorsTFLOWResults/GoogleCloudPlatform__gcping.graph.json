@@ -1,0 +1,3763 @@
+{
+  "metadata": {
+    "node_count": 246,
+    "edge_count": 242
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::each.key",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "each.key",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs_object.tf",
+      "detail": "google_cloud_run_service.regions",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "0",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.lifecycle[0].value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "template",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.metadata",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "metadata",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.metadata.__inline_comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "__inline_comments__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.metadata.__inline_comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.metadata.annotations",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "annotations",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.metadata.annotations.\"autoscaling.knative.dev/maxScale\"",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "\"autoscaling.knative.dev/maxScale\"",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.metadata.annotations.\"run.googleapis.com/launch-stage\"",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "\"run.googleapis.com/launch-stage\"",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "spec",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.containers",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "containers",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.containers.env",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "env",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.containers.env.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.containers.env.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.containers.image",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "image",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.service_account_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "service_account_name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.traffic",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "traffic",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.traffic.latest_revision",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "latest_revision",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.traffic.percent",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "percent",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "allUsers",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.member",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "member",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "role",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.service",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "service",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_networking.tf",
+      "detail": "endpoints_backend",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_networking.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.bucket_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_networking.tf",
+      "detail": "bucket_name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_networking.tf",
+      "detail": "description",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.enable_cdn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_networking.tf",
+      "detail": "enable_cdn",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "google_compute_backend_bucket.endpoints_backend.id",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_networking.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "global",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.dynamic.backend",
+      "kind": "dynamic",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "backend",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.dynamic.backend.group",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "group",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.enable_cdn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "enable_cdn",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "google_compute_backend_service.global.id",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.self_link",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "google_compute_backend_service.global.self_link",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "global",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global.address",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "google_compute_global_address.global.address",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "global",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.ip_address",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "ip_address",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.port_range",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "port_range",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.target",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "target",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "https_redirect",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect.ip_address",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "ip_address",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect.port_range",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "port_range",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect.target",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "target",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "global",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "google_compute_managed_ssl_certificate.global.id",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "0",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.managed",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "managed",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.managed.domains",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "domains",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.provider",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "provider",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "google_compute_region_network_endpoint_group.regions",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.cloud_run",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "cloud_run",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.cloud_run.service",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "service",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "0",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.network_endpoint_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "network_endpoint_type",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.region",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "region",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_http_proxy.https_redirect",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "https_redirect",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_http_proxy.https_redirect.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_http_proxy.https_redirect.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "google_compute_target_http_proxy.https_redirect.id",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_http_proxy.https_redirect.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_http_proxy.https_redirect.url_map",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "url_map",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "global",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "google_compute_target_https_proxy.global.id",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.provider",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "provider",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.ssl_certificates",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "ssl_certificates",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.url_map",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "url_map",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "global",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.default_service",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "default_service",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "description",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.host_rule",
+      "kind": "dynamic",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "host_rule",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.host_rule.hosts",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "hosts",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.host_rule.path_matcher",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "path_matcher",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher",
+      "kind": "dynamic",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "path_matcher",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher.default_url_redirect",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "default_url_redirect",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher.default_url_redirect.host_redirect",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "host_redirect",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher.default_url_redirect.https_redirect",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "https_redirect",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher.default_url_redirect.redirect_response_code",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "redirect_response_code",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher.default_url_redirect.strip_query",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "strip_query",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.host_rule",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "host_rule",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.host_rule.hosts",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "hosts",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.host_rule.path_matcher",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "path_matcher",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "google_compute_url_map.global.id",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "path_matcher",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher.default_service",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "default_service",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher.path_rule",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "path_rule",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher.path_rule.paths",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "paths",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher.path_rule.service",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "service",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.provider",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "provider",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.test",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "test",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.test.host",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "host",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.test.path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "path",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.test.service",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "service",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "https_redirect",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.default_url_redirect",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "default_url_redirect",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.default_url_redirect.https_redirect",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "https_redirect",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.default_url_redirect.redirect_response_code",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "redirect_response_code",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.default_url_redirect.strip_query",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "strip_query",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "google_compute_url_map.https_redirect.id",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "gcb_builder",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder.member",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "member",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder.project",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "project",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "role",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "gcb_run_admin",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin.member",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "member",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin.project",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "project",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "role",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "gcb_sa_user",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user.member",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "member",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user.project",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "project",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "role",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.compute",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "compute",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.compute.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.compute.service",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "service",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.gcr",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcr.tf",
+      "detail": "gcr",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.gcr.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcr.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.gcr.service",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcr.tf",
+      "detail": "service",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.iam",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "iam",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.iam.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.iam.service",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "service",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "run",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run.service",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "service",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "gcb",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb.account_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "account_id",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb.display_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "display_name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb.email",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+      "detail": "google_service_account.gcb.email",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.minimal",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_iam.tf",
+      "detail": "minimal",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.minimal.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_iam.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.minimal.account_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_iam.tf",
+      "detail": "account_id",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.minimal.display_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_iam.tf",
+      "detail": "display_name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.minimal.email",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "google_service_account.minimal.email",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_storage.tf",
+      "detail": "cloudbuild_logs",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_storage.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_storage.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_storage.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs.uniform_bucket_level_access",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_storage.tf",
+      "detail": "uniform_bucket_level_access",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+      "detail": "config",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs_object.tf",
+      "detail": "google_storage_bucket.config.id",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.uniform_bucket_level_access",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+      "detail": "uniform_bucket_level_access",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.versioning",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+      "detail": "versioning",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.versioning.enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+      "detail": "enabled",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/release_gcs.tf",
+      "detail": "releases",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/release_gcs.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/release_gcs.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/release_gcs.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases.uniform_bucket_level_access",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/release_gcs.tf",
+      "detail": "uniform_bucket_level_access",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+      "detail": "config_public_access",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+      "detail": "bucket",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access.member",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+      "detail": "member",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+      "detail": "role",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/release_gcs.tf",
+      "detail": "public_access",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/release_gcs.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/release_gcs.tf",
+      "detail": "bucket",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access.member",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/release_gcs.tf",
+      "detail": "member",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/release_gcs.tf",
+      "detail": "role",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs_object.tf",
+      "detail": "endpoints_config",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs_object.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs_object.tf",
+      "detail": "bucket",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.content",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs_object.tf",
+      "detail": "content",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.content_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs_object.tf",
+      "detail": "content_type",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs_object.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::local.image",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+      "detail": "local.image",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::local.managed_domains",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "local.managed_domains",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::local.regions",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs_object.tf",
+      "detail": "local.regions",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::local.release_bucket",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/release_gcs.tf",
+      "detail": "local.release_bucket",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::output.global",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/outputs.tf",
+      "detail": "global",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::output.services",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/outputs.tf",
+      "detail": "services",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::provider.google",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/providers.tf",
+      "detail": "google",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::provider.google-beta",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/providers.tf",
+      "detail": "google-beta",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "certificate",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate.byte_length",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "byte_length",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate.hex",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "random_id.certificate.hex",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate.keepers",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "keepers",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate.keepers.domains",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "domains",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate.prefix",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "prefix",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/main.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::terraform.backend.gcs",
+      "kind": "backend_config",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/main.tf",
+      "detail": "gcs",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::terraform.required_providers.google",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/versions.tf",
+      "detail": "google",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::terraform.required_providers.google-beta",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/versions.tf",
+      "detail": "google-beta",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::var.cloudbuild_logs_bucket_suffix",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_storage.tf",
+      "detail": "var.cloudbuild_logs_bucket_suffix",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::var.domain",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs_object.tf",
+      "detail": "var.domain",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::var.domain_alias",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "var.domain_alias",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::var.domain_alias.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/variables.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::var.domain_alias_flag",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+      "detail": "var.domain_alias_flag",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "bool"
+      }
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::var.image",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/variables.tf",
+      "detail": "image",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::var.project",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+      "detail": "var.project",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::var.release_bucket",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/variables.tf",
+      "detail": "release_bucket",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::var.release_bucket_suffix",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/variables.tf",
+      "detail": "release_bucket_suffix",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "GoogleCloudPlatform__gcping.tools.terraform::var.repository",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "GoogleCloudPlatform__gcping.tools.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/variables.tf",
+      "detail": "repository",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::each.key",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::each.key",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::each.key",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.containers.env.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::each.key",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::each.key",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.service",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::each.key",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.cloud_run.service",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::each.key",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::each.key",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.region",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.service",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.cloud_run.service",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.content",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::output.services",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.depends_on",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.for_each",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.lifecycle[0].value",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.location",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.metadata",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.metadata.__inline_comments__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.metadata.__inline_comments__.value",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.metadata.annotations",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.metadata.annotations.\"autoscaling.knative.dev/maxScale\"",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.metadata.annotations.\"run.googleapis.com/launch-stage\"",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.containers",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.containers.env",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.containers.env.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.containers.env.value",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.containers.image",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.service_account_name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.traffic",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.traffic.latest_revision",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.traffic.percent",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.depends_on",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.for_each",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.location",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.member",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.role",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers.service",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service_iam_member.allUsers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.bucket_name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.description",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.enable_cdn",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.id",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher.path_rule.service",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.id",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.test.service",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.__comments__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.__comments__.value",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.dynamic.backend.group",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.enable_cdn",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.id",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.default_service",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.id",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.test.service",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.self_link",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher.default_service",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global.address",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.ip_address",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global.address",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect.ip_address",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global.address",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::output.global",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global.depends_on",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.depends_on",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.ip_address",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.port_range",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.target",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect.ip_address",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect.port_range",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect.target",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.depends_on",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.id",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.ssl_certificates",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.managed",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.managed.domains",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.provider",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_service.global.dynamic.backend",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.cloud_run",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.cloud_run.service",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.depends_on",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.for_each",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.network_endpoint_type",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.region",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_http_proxy.https_redirect.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_http_proxy.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_http_proxy.https_redirect.id",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.https_redirect.target",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_http_proxy.https_redirect.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_http_proxy.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_http_proxy.https_redirect.url_map",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_http_proxy.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.id",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.target",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.provider",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.ssl_certificates",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.url_map",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.__comments__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.__comments__.value",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.default_service",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.depends_on",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.description",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.host_rule.hosts",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.host_rule.path_matcher",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher.default_url_redirect",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher.default_url_redirect.host_redirect",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher.default_url_redirect.https_redirect",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher.default_url_redirect.redirect_response_code",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher.default_url_redirect.strip_query",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.host_rule",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.host_rule.hosts",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.host_rule.path_matcher",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.id",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_https_proxy.global.url_map",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher.default_service",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher.path_rule",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher.path_rule.paths",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.path_matcher.path_rule.service",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.provider",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.test",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.test.host",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.test.path",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.test.service",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.default_url_redirect",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.default_url_redirect.https_redirect",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.default_url_redirect.redirect_response_code",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.default_url_redirect.strip_query",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.depends_on",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.id",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_target_http_proxy.https_redirect.url_map",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder.member",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder.project",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder.role",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin.member",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin.project",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin.role",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user.member",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user.project",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user.role",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.compute",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_address.global.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.compute",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_global_forwarding_rule.global.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.compute",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.compute",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_region_network_endpoint_group.regions.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.compute",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.compute",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.https_redirect.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.compute.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.compute",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.compute.service",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.compute",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.gcr",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.gcr",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.gcr.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.gcr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.gcr.service",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.gcr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.iam.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.iam",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.iam.service",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.iam",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run.__comments__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run.__comments__.value",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run.depends_on",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run.service",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_service.run",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb.account_id",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb.display_name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb.email",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder.member",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb.email",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin.member",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.gcb.email",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user.member",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.minimal.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.minimal",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.minimal.account_id",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.minimal",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.minimal.display_name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.minimal",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_service_account.minimal.email",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.service_account_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs.location",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs.uniform_bucket_level_access",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.id",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.location",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_backend_bucket.endpoints_backend.bucket_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.uniform_bucket_level_access",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.versioning",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.versioning.enabled",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases.location",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases.uniform_bucket_level_access",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access.bucket",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access.member",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access.role",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.config_public_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access.bucket",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access.member",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access.role",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_iam_member.public_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.bucket",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.content",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.content_type",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.name",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::local.image",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.template.spec.containers.image",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::local.managed_domains",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.managed.domains",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::local.managed_domains",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate.keepers.domains",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::local.regions",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_cloud_run_service.regions.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::local.regions",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.content",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::local.release_bucket",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.releases.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate.__is_block__",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate.byte_length",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate.hex",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_managed_ssl_certificate.global.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate.keepers",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate.keepers.domains",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate.prefix",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::random_id.certificate",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.cloudbuild_logs_bucket_suffix",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.domain",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher.default_url_redirect.host_redirect",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.domain",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.test.host",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.domain",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket_object.endpoints_config.content",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.domain_alias",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.host_rule.hosts",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.domain_alias_flag",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.host_rule",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.domain_alias_flag",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_compute_url_map.global.dynamic.path_matcher",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.project",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_builder.project",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.project",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_run_admin.project",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.project",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_project_iam_member.gcb_sa_user.project",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.project",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.cloudbuild_logs.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.project",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::google_storage_bucket.config.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.project",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::provider.google",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "GoogleCloudPlatform__gcping.tools.terraform::var.project",
+      "target": "GoogleCloudPlatform__gcping.tools.terraform::provider.google-beta",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "GoogleCloudPlatform__gcping.tools.terraform": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_gcs_object.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/endpoints_networking.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_iam.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcb_storage.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/gcr.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/main.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/networking.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/outputs.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/providers.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/release_gcs.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_iam.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/run_services.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/variables.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__gcping_extract_eved9bq4/GoogleCloudPlatform__gcping/tools/terraform/versions.tf"
+      ],
+      "variables": [
+        "cloudbuild_logs_bucket_suffix",
+        "domain",
+        "domain_alias",
+        "domain_alias_flag",
+        "image",
+        "project",
+        "release_bucket",
+        "release_bucket_suffix",
+        "repository"
+      ],
+      "outputs": [
+        "global",
+        "services"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

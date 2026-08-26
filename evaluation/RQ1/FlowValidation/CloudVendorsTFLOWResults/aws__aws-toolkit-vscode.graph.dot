@@ -1,0 +1,6 @@
+digraph terraform_propagation_graph {
+  graph [rankdir=LR];
+  node [shape=box, fontsize=10];
+  "aws__aws-toolkit-vscode.packages.core.src.testFixtures.workspaceFolder.terraform-plain-sam-app.src::execution_context" [label="aws__aws-toolkit-vscode.packages.core.src.testFixtures.workspaceFolder.terraform-plain-sam-app.src::execution_context (execution_context)"];
+  "aws__aws-toolkit-vscode.packages.core.src.testFixtures.workspaceFolder.terraform-plain-sam-app.src::provider.linode" [label="aws__aws-toolkit-vscode.packages.core.src.testFixtures.workspaceFolder.terraform-plain-sam-app.src::provider.linode (provider_config)"];
+}

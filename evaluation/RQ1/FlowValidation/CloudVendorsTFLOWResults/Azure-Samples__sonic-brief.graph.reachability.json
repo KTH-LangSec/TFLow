@@ -1,0 +1,310 @@
+{
+  "metadata": {
+    "generated_at": "2026-08-11T15:27:17.267105+00:00",
+    "node_count": 610,
+    "edge_count": 718
+  },
+  "config_path": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:ami|ami_id|image|image_id|source_image_id|role|role_arn|iam_instance_profile|service_account|service_account_id|principal|principals|permission|permissions|actions|cidr_blocks|ipv6_cidr_blocks|source_ranges|source_ips|ingress|egress|security_group_ids|vpc_security_group_ids|network|network_id|subnet_id|subnet_ids|publicly_accessible|public_network_access_enabled|associate_public_ip_address|force_destroy)$"
+        }
+      ],
+      "source_node_count": 1,
+      "sink_node_count": 6,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        },
+        {
+          "kind": "provider_config"
+        }
+      ],
+      "source_node_count": 1,
+      "sink_node_count": 8,
+      "reachable": true,
+      "path_count": 1,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 1
+        },
+        "sink": {
+          "provider_config": 1
+        }
+      },
+      "paths": [
+        {
+          "source": "Azure-Samples__sonic-brief.infra::var.subscription_id",
+          "sink": "Azure-Samples__sonic-brief.infra::provider.azurerm",
+          "nodes": [
+            {
+              "id": "Azure-Samples__sonic-brief.infra::var.subscription_id",
+              "source_file": "Azure-Samples__sonic-brief_extract_o7mm98bw/Azure-Samples__sonic-brief/infra/az_functions.tf",
+              "module_path": "Azure-Samples__sonic-brief.infra"
+            },
+            {
+              "id": "Azure-Samples__sonic-brief.infra::provider.azurerm",
+              "source_file": "Azure-Samples__sonic-brief_extract_o7mm98bw/Azure-Samples__sonic-brief/infra/providers.tf",
+              "module_path": "Azure-Samples__sonic-brief.infra"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 444,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 1,
+      "sink_node_count": 4,
+      "reachable": true,
+      "path_count": 2,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 2
+        },
+        "sink": {
+          "local_exec": 2
+        }
+      },
+      "paths": [
+        {
+          "source": "Azure-Samples__sonic-brief.infra::var.subscription_id",
+          "sink": "Azure-Samples__sonic-brief.infra::null_resource.publish_backend_app_zip.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "Azure-Samples__sonic-brief.infra::var.subscription_id",
+              "source_file": "Azure-Samples__sonic-brief_extract_o7mm98bw/Azure-Samples__sonic-brief/infra/az_functions.tf",
+              "module_path": "Azure-Samples__sonic-brief.infra"
+            },
+            {
+              "id": "Azure-Samples__sonic-brief.infra::null_resource.publish_backend_app_zip.provisioner.local-exec",
+              "source_file": "Azure-Samples__sonic-brief_extract_o7mm98bw/Azure-Samples__sonic-brief/infra/backend_api.tf",
+              "module_path": "Azure-Samples__sonic-brief.infra"
+            }
+          ]
+        },
+        {
+          "source": "Azure-Samples__sonic-brief.infra::var.subscription_id",
+          "sink": "Azure-Samples__sonic-brief.infra::null_resource.publish_function_call_zip.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "Azure-Samples__sonic-brief.infra::var.subscription_id",
+              "source_file": "Azure-Samples__sonic-brief_extract_o7mm98bw/Azure-Samples__sonic-brief/infra/az_functions.tf",
+              "module_path": "Azure-Samples__sonic-brief.infra"
+            },
+            {
+              "id": "Azure-Samples__sonic-brief.infra::null_resource.publish_function_call_zip.provisioner.local-exec",
+              "source_file": "Azure-Samples__sonic-brief_extract_o7mm98bw/Azure-Samples__sonic-brief/infra/az_functions.tf",
+              "module_path": "Azure-Samples__sonic-brief.infra"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 2,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "file_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external|http)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:count|for_each)$"
+        },
+        {
+          "kind": "module_input",
+          "id_regex": "\\.(?:count|for_each)$"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "id_regex": "var\\.[^.]*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)[^.]*$"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:aws_secretsmanager_secret_version|aws_ssm_parameter|azurerm_key_vault_secret|google_secret_manager_secret_version|vault_generic_secret|vault_kv_secret_v2|kubernetes_secret)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external)\\..*\\.(?:outputs|result)\\..*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "(?:random_password|tls_private_key|aws_iam_access_key)\\.[^.]+\\.(?:result|private_key_pem|private_key_openssh|secret|encrypted_secret)$"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        }
+      ],
+      "source_node_count": 1,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.2",
+    "3.1"
+  ]
+}

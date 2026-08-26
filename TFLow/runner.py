@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Iterable, List, Optional, Set
 
 
-DEFAULT_DATASET_PATH = Path("Default_path_to_dataset_folder")
+DEFAULT_DATASET_PATH = Path("/home/rof13thfloor/work/IaC/1000")
 DEFAULT_OUTPUT_DIR = Path(__file__).resolve().with_name("results")
 DEFAULT_TERRAFORM_TIMEOUT = 30
 DEFAULT_WORKERS = 5
@@ -81,7 +81,7 @@ def parse_args(argv: List[str] | None = None) -> argparse.Namespace:
 		"--reachability-config",
 		type=Path,
 		default=Path(__file__).resolve().with_name("source-sink-pairs.jsonc"),
-		help="Reachability source/sink pairs JSON (default: TFLow/source-sink-pairs.jsonc)",
+		help="Reachability source/sink pairs JSON (default: propagation-graph-extractor/source-sink-pairs.jsonc)",
 	)
 	parser.add_argument(
 		"--resume-from-summary",
@@ -256,10 +256,6 @@ def run_terraform_init(terraform_root: Path, timeout_sec: int) -> bool:
 	except subprocess.CalledProcessError as exc:
 		print(f"[warn] terraform init failed in {terraform_root}: {exc}")
 		return False
-	finally:
-		terraform_dir = terraform_root / ".terraform"
-		if terraform_dir.exists():
-			shutil.rmtree(terraform_dir, ignore_errors=True)
 
 
 def detect_schema(db_path: Path) -> tuple[str, str]:
@@ -386,7 +382,7 @@ def discover_terraform_roots(base_directory: Path) -> List[Path]:
 			continue
 
 		dirnames[:] = [name for name in dirnames if name not in {".terraform", "modules"} and not name.startswith(".")]
-		if any(name.endswith(".tf") for name in filenames):
+		if any(name.endswith(".tf") or name.endswith(".tf.json") for name in filenames):
 			roots.append(current)
 
 	return sorted(roots)
@@ -427,7 +423,7 @@ def run_propagation_extractor(
 	reachability_config: Path | None,
 	reachability_output: Path | None,
 ) -> None:
-	script_path = Path(__file__).resolve().with_name("TFLow.py")
+	script_path = Path(__file__).resolve().with_name("propagation_graph_extractor.py")
 	print(f"[run] graph extractor for {root_directory} -> {output_path}")
 	command = [
 		sys.executable,
@@ -530,13 +526,12 @@ def process_archive(
 	terra_timeout: int,
 ) -> Path:
 	app_id = archive_id(archive_path)
-	try:
-		repo_id = int(app_id)
-	except ValueError as exc:
-		raise RuntimeError(f"Archive id '{app_id}' is not a numeric repository id") from exc
-
 	module_paths = None
 	if not skip_terraform_init:
+		try:
+			repo_id = int(app_id)
+		except ValueError as exc:
+			raise RuntimeError(f"Archive id '{app_id}' is not a numeric repository id") from exc
 		if module_paths_by_repo is None:
 			raise RuntimeError("Module paths lookup not available; set --db or use --skip-terraform-init")
 		module_paths = module_paths_by_repo.get(repo_id)

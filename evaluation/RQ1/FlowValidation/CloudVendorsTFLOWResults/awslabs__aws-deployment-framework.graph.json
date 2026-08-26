@@ -1,0 +1,350 @@
+{
+  "metadata": {
+    "node_count": 23,
+    "edge_count": 16
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+      "detail": "s3",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3.acl",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+      "detail": "acl",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+      "detail": "bucket",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+      "detail": "aws_s3_bucket.s3.id",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+      "detail": "s3-public-block",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block.block_public_acls",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+      "detail": "block_public_acls",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block.block_public_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+      "detail": "block_public_policy",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+      "detail": "bucket",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block.ignore_public_acls",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+      "detail": "ignore_public_acls",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block.restrict_public_buckets",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+      "detail": "restrict_public_buckets",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::data.aws_partition.current",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/main.tf",
+      "detail": "current",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::data.aws_partition.current.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/main.tf",
+      "detail": "aws",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::provider.aws.role_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/main.tf",
+      "detail": "role_arn",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/backend.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::terraform.backend.s3",
+      "kind": "backend_config",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/backend.tf",
+      "detail": "s3",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::terraform.required_providers.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/main.tf",
+      "detail": "aws",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::var.TARGET_ACCOUNT_ID",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/main.tf",
+      "detail": "var.TARGET_ACCOUNT_ID",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::var.TARGET_ACCOUNT_ROLE",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/main.tf",
+      "detail": "var.TARGET_ACCOUNT_ROLE",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::var.TARGET_REGION",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__aws-deployment-framework.samples.sample-terraform.tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+      "detail": "var.TARGET_REGION",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3.__is_block__",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3.acl",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3.bucket",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3.id",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block.__is_block__",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block.block_public_acls",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block.block_public_policy",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block.bucket",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block.ignore_public_acls",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block.restrict_public_buckets",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket_public_access_block.s3-public-block",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::data.aws_partition.current",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::provider.aws.role_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::data.aws_partition.current.__is_block__",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::data.aws_partition.current",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::var.TARGET_ACCOUNT_ID",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::var.TARGET_ACCOUNT_ID",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::provider.aws.role_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::var.TARGET_ACCOUNT_ROLE",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::provider.aws.role_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::var.TARGET_REGION",
+      "target": "awslabs__aws-deployment-framework.samples.sample-terraform.tf::aws_s3_bucket.s3.bucket",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "awslabs__aws-deployment-framework.samples.sample-terraform.tf": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/backend.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/main.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/s3.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__aws-deployment-framework_extract_cpn214bo/awslabs__aws-deployment-framework/samples/sample-terraform/tf/variables.tf"
+      ],
+      "variables": [
+        "TARGET_ACCOUNT_ID",
+        "TARGET_ACCOUNT_ROLE",
+        "TARGET_REGION"
+      ],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

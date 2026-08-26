@@ -1,8 +1,0 @@
-{
-  "id": "011",
-  "queryName": "GCP metadata_startup_script (bootstrapping sink)",
-  "severity": "INFO",
-  "category": "INFO",
-  "descriptionText": "Detects metadata_startup_script in GCP compute instances. Startup scripts execute at boot time and can be compromised if variable-driven.",
-  "platform": "Terraform"
-}

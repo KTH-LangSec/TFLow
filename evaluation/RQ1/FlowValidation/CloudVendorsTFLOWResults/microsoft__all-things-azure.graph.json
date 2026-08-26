@@ -1,0 +1,3494 @@
+{
+  "metadata": {
+    "node_count": 226,
+    "edge_count": 227
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azapi_resource_azure_monitor_workspace.tf",
+      "detail": "azure_monitor_workspace",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azapi_resource_azure_monitor_workspace.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.body",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azapi_resource_azure_monitor_workspace.tf",
+      "detail": "body",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "azapi_resource.azure_monitor_workspace.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azapi_resource_azure_monitor_workspace.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azapi_resource_azure_monitor_workspace.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.parent_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azapi_resource_azure_monitor_workspace.tf",
+      "detail": "parent_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azapi_resource_azure_monitor_workspace.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "azurerm_container_registry.default",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-container-registry.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.admin_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-container-registry.tf",
+      "detail": "admin_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-container-registry.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-container-registry.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.public_network_access_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-container-registry.tf",
+      "detail": "public_network_access_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-container-registry.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-container-registry.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-dashboard-grafana.tf",
+      "detail": "stormbreaker-grafana",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-dashboard-grafana.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.api_key_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-dashboard-grafana.tf",
+      "detail": "api_key_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.deterministic_outbound_ip_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-dashboard-grafana.tf",
+      "detail": "deterministic_outbound_ip_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "azurerm_dashboard_grafana.stormbreaker-grafana.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.identity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-dashboard-grafana.tf",
+      "detail": "identity",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.identity.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-dashboard-grafana.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-dashboard-grafana.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-dashboard-grafana.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.public_network_access_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-dashboard-grafana.tf",
+      "detail": "public_network_access_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-dashboard-grafana.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-dashboard-grafana.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.tags.Environment",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-dashboard-grafana.tf",
+      "detail": "Environment",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "stormbreaker-external-dns-identity",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.audience",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "audience",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.issuer",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "issuer",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.parent_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "parent_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.subject",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "subject",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "stormbreaker",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.plan",
+      "kind": "plan_artifact",
+      "semantic_role": "artifact",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "plan",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.plan.product",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "product",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.plan.publisher",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "publisher",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.solution_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "solution_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.workspace_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "workspace_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.workspace_resource_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "workspace_resource_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "aks",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "azurerm_log_analytics_workspace.aks.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.retention_in_days",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "retention_in_days",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "acr",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "azurerm_private_dns_zone.acr.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "private-zone-link",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link.private_dns_zone_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "private_dns_zone_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link.virtual_network_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "virtual_network_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-resource-group.tf",
+      "detail": "default",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-resource-group.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.location",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-container-registry.tf",
+      "detail": "azurerm_resource_group.default.location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "azurerm_resource_group.default.name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azapi_resource_azure_monitor_workspace.tf",
+      "detail": "rg_azure_monitor_workspace",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azapi_resource_azure_monitor_workspace.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azapi_resource_azure_monitor_workspace.tf",
+      "detail": "azurerm_resource_group.rg_azure_monitor_workspace.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azapi_resource_azure_monitor_workspace.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azapi_resource_azure_monitor_workspace.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "storage_blob_data_owner",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner.principal_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "principal_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner.role_definition_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "role_definition_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner.scope",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "scope",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "storage_contributor",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor.principal_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "principal_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor.role_definition_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "role_definition_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor.scope",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "scope",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "stormbreaker-private-dns-zone",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone.principal_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "principal_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone.role_definition_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "role_definition_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone.scope",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "scope",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "stormbreaker-servicebus",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus.principal_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "principal_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus.role_definition_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "role_definition_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus.scope",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "scope",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "stormbreaker-storage-account",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account.principal_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "principal_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account.role_definition_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "role_definition_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account.scope",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "scope",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "stormbreaker-servicebus",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "azurerm_servicebus_namespace.stormbreaker-servicebus.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "azurerm_servicebus_namespace.stormbreaker-servicebus.name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "delete",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete.enable_partitioning",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "enable_partitioning",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete.namespace_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "namespace_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "dispatch",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch.enable_partitioning",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "enable_partitioning",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch.namespace_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "namespace_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "running",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running.enable_partitioning",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "enable_partitioning",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running.namespace_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+      "detail": "namespace_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "stormbreaker",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.account_kind",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "account_kind",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.account_replication_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "account_replication_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.account_tier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "account_tier",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "azurerm_storage_account.stormbreaker.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.is_hns_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "is_hns_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "azurerm_storage_account.stormbreaker.name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.network_rules",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "network_rules",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.network_rules.bypass",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "bypass",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.network_rules.default_action",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "default_action",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.network_rules.ip_rules",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "ip_rules",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.network_rules.virtual_network_subnet_ids",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "virtual_network_subnet_ids",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.nfsv3_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "nfsv3_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "filesystem",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "filesystem-out",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out.storage_account_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "storage_account_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem.name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "azurerm_storage_data_lake_gen2_filesystem.filesystem.name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem.storage_account_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "storage_account_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "acr",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.address_prefixes",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "address_prefixes",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.private_endpoint_network_policies_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "private_endpoint_network_policies_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.virtual_network_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "virtual_network_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "stormbreaker-cluster",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.address_prefixes",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "address_prefixes",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "azurerm_subnet.stormbreaker-cluster.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.private_endpoint_network_policies_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "private_endpoint_network_policies_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.service_endpoints",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "service_endpoints",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.virtual_network_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "virtual_network_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_user_assigned_identity.managed-id.client_id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "azurerm_user_assigned_identity.managed-id.client_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_user_assigned_identity.managed-id.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "azurerm_user_assigned_identity.managed-id.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_user_assigned_identity.managed-id.name",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "azurerm_user_assigned_identity.managed-id.name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_user_assigned_identity.managed-id.principal_id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "azurerm_user_assigned_identity.managed-id.principal_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "stormbreaker-vnet",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.address_space",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "address_space",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+      "detail": "azurerm_virtual_network.stormbreaker-vnet.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::data.azurerm_client_config.current",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "current",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::data.azurerm_client_config.current.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::data.azurerm_client_config.current.object_id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "data.azurerm_client_config.current.object_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::data.azurerm_subscription.current",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "current",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::data.azurerm_subscription.current.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::data.http.myip",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "myip",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::data.http.myip.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::data.http.myip.response_body",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+      "detail": "data.http.myip.response_body",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::data.http.myip.url",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "url",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::module.aks.cluster_name",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "module.aks.cluster_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::module.aks.kube_config",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "module.aks.kube_config",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::module.aks.oidc_url",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "module.aks.oidc_url",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::output.acr",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "acr",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::output.aks_cluster_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "aks_cluster_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::output.aks_managed_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "aks_managed_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::output.aks_oidc_url",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "aks_oidc_url",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::output.azure_monitor_workspace_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "azure_monitor_workspace_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::output.azure_subscription",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "azure_subscription",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::output.container_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "container_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::output.grafana_resource_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "grafana_resource_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::output.kubeconfig",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "kubeconfig",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::output.resource_group_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::output.servicebus_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "servicebus_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::output.storage_account_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+      "detail": "storage_account_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::provider.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::provider.azurerm.resource_group",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "resource_group",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::provider.azurerm.resource_group.prevent_deletion_if_contains_resources",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "prevent_deletion_if_contains_resources",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::random_password.cert_password",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "cert_password",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::random_password.cert_password.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::random_password.cert_password.length",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "length",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::random_password.cert_password.override_special",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "override_special",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::random_password.cert_password.special",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "special",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "suffix",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix.length",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "length",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix.lower",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "lower",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix.numeric",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "numeric",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix.special",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "special",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix.upper",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "upper",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::terraform.required_providers.azapi",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "azapi",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::terraform.required_providers.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::var.acr_subnet_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/000-variables.tf",
+      "detail": "acr_subnet_id",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::var.admin_password",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/000-variables.tf",
+      "detail": "admin_password",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::var.admin_username",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/000-variables.tf",
+      "detail": "admin_username",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::var.aks_admin_group_object_ids",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/000-variables.tf",
+      "detail": "aks_admin_group_object_ids",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "list(any)"
+      }
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::var.custom_domain",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/000-variables.tf",
+      "detail": "custom_domain",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::var.location",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/000-variables.tf",
+      "detail": "location",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::var.prefix",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/000-variables.tf",
+      "detail": "prefix",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__all-things-azure.project-stormbreaker.default::var.suffix",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__all-things-azure.project-stormbreaker.default",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/000-variables.tf",
+      "detail": "suffix",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.body",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::output.azure_monitor_workspace_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.parent_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.type",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::output.acr",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.admin_enabled",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.public_network_access_enabled",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.resource_group_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.sku",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.api_key_enabled",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.deterministic_outbound_ip_enabled",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::output.grafana_resource_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.identity",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.identity.type",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.public_network_access_enabled",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.resource_group_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.tags",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.tags.Environment",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.audience",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.issuer",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.parent_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.resource_group_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.subject",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.plan",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.plan.product",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.plan.publisher",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.resource_group_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.solution_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.workspace_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.workspace_resource_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.workspace_resource_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.workspace_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.resource_group_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.retention_in_days",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.sku",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone.scope",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link.private_dns_zone_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr.resource_group_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link.private_dns_zone_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link.resource_group_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link.virtual_network_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_solution.stormbreaker.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone.acr.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::output.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.parent_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner.principal_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner.role_definition_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner.scope",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor.principal_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor.role_definition_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor.scope",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone.principal_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone.role_definition_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone.scope",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus.principal_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus.role_definition_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus.scope",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account.principal_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account.role_definition_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account.scope",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus.scope",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete.namespace_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch.namespace_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running.namespace_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::output.servicebus_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.resource_group_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.sku",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete.enable_partitioning",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete.namespace_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.delete",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch.enable_partitioning",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch.namespace_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.dispatch",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running.enable_partitioning",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running.namespace_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_queue.running",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.account_kind",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.account_replication_type",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.account_tier",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner.scope",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor.scope",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account.scope",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out.storage_account_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem.storage_account_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.is_hns_enabled",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::output.storage_account_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.network_rules",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.network_rules.bypass",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.network_rules.default_action",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.network_rules.ip_rules",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.network_rules.virtual_network_subnet_ids",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.nfsv3_enabled",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.resource_group_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out.depends_on",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out.storage_account_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem-out",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem.depends_on",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::output.container_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem.storage_account_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_data_lake_gen2_filesystem.filesystem",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.address_prefixes",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.private_endpoint_network_policies_enabled",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.resource_group_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.virtual_network_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.address_prefixes",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.network_rules.virtual_network_subnet_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.private_endpoint_network_policies_enabled",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.resource_group_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.service_endpoints",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.virtual_network_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_user_assigned_identity.managed-id.client_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::output.aks_managed_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_user_assigned_identity.managed-id.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.parent_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_user_assigned_identity.managed-id.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::output.aks_managed_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_user_assigned_identity.managed-id.principal_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-private-dns-zone.principal_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_user_assigned_identity.managed-id.principal_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-servicebus.principal_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_user_assigned_identity.managed-id.principal_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.stormbreaker-storage-account.principal_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.address_space",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_private_dns_zone_virtual_network_link.private-zone-link.virtual_network_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.acr.virtual_network_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_subnet.stormbreaker-cluster.virtual_network_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet.resource_group_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_virtual_network.stormbreaker-vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::data.azurerm_client_config.current.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::data.azurerm_client_config.current",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::data.azurerm_client_config.current.object_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_blob_data_owner.principal_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::data.azurerm_client_config.current.object_id",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_role_assignment.storage_contributor.principal_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::data.azurerm_subscription.current",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::output.azure_subscription",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::data.azurerm_subscription.current.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::data.azurerm_subscription.current",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::data.http.myip.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::data.http.myip",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::data.http.myip.response_body",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.network_rules.ip_rules",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::data.http.myip.url",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::data.http.myip",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::module.aks.cluster_name",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::output.aks_cluster_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::module.aks.kube_config",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::output.kubeconfig",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::module.aks.oidc_url",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_federated_identity_credential.stormbreaker-external-dns-identity.issuer",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::module.aks.oidc_url",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::output.aks_oidc_url",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::random_password.cert_password.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::random_password.cert_password",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::random_password.cert_password.length",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::random_password.cert_password",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::random_password.cert_password.override_special",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::random_password.cert_password",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::random_password.cert_password.special",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::random_password.cert_password",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix.__is_block__",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix.length",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix.lower",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix.numeric",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix.special",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix.upper",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::var.location",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::var.prefix",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azapi_resource.azure_monitor_workspace.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::var.prefix",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_container_registry.default.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::var.prefix",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_log_analytics_workspace.aks.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::var.prefix",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::var.prefix",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::var.suffix",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_dashboard_grafana.stormbreaker-grafana.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::var.suffix",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.default.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::var.suffix",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_resource_group.rg_azure_monitor_workspace.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::var.suffix",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_servicebus_namespace.stormbreaker-servicebus.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__all-things-azure.project-stormbreaker.default::var.suffix",
+      "target": "microsoft__all-things-azure.project-stormbreaker.default::azurerm_storage_account.stormbreaker.name",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "microsoft__all-things-azure.project-stormbreaker.default": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/000-variables.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/010-main.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/999-outputs.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azapi_resource_azure_monitor_workspace.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-container-registry.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-dashboard-grafana.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-private-dns-zone.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-resource-group.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-servicebus.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-storage-account.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm-virtual-network.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__all-things-azure_extract_tmolo8eh/microsoft__all-things-azure/project-stormbreaker/default/azurerm_log_analytics_solution.tf"
+      ],
+      "variables": [
+        "acr_subnet_id",
+        "admin_password",
+        "admin_username",
+        "aks_admin_group_object_ids",
+        "custom_domain",
+        "location",
+        "prefix",
+        "suffix"
+      ],
+      "outputs": [
+        "acr",
+        "aks_cluster_name",
+        "aks_managed_id",
+        "aks_oidc_url",
+        "azure_monitor_workspace_id",
+        "azure_subscription",
+        "container_name",
+        "grafana_resource_id",
+        "kubeconfig",
+        "resource_group_name",
+        "servicebus_name",
+        "storage_account_name"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

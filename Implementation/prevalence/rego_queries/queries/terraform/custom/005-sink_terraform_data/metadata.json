@@ -1,8 +1,0 @@
-{
-  "id": "005",
-  "queryName": "Terraform terraform_data resource is used (sink candidate)",
-  "severity": "INFO",
-  "category": "INFO",
-  "descriptionText": "Detects terraform_data resource usage. terraform_data can act as a carrier/glue node and is frequently combined with provisioners or external operations.",
-  "platform": "Terraform"
-}

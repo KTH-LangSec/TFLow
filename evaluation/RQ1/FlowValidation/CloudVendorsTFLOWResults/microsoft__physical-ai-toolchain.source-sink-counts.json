@@ -1,0 +1,91 @@
+{
+  "app_id": "microsoft__physical-ai-toolchain",
+  "reachability_summary": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/results/microsoft__physical-ai-toolchain.graph.reachability.json",
+  "totals": {
+    "source_node_count": 43,
+    "sink_node_count": 1513
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 14,
+      "sink_node_count": 34,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 14,
+      "sink_node_count": 28,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 0,
+      "sink_node_count": 1247,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 13,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 0,
+      "sink_node_count": 4,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 1,
+      "sink_node_count": 104,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 1,
+      "sink_node_count": 96,
+      "reachable": true,
+      "path_count": 3,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 3
+        },
+        "sink": {
+          "output": 3
+        }
+      }
+    }
+  ]
+}

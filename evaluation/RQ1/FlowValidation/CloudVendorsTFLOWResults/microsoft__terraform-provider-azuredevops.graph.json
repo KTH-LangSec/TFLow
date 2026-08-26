@@ -1,0 +1,2102 @@
+{
+  "metadata": {
+    "node_count": 142,
+    "edge_count": 130
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "build",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "path",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.project_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "project_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.repository",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "repository",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.repository.branch_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "branch_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.repository.repo_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "repo_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.repository.repo_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "repo_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.repository.yml_path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "yml_path",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.variable_groups",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "variable_groups",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "repository",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.default_branch",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "azuredevops_git_repository.repository.default_branch",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "azuredevops_git_repository.repository.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.initialization",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "initialization",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.initialization.init_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "init_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.project_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "project_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_group_membership.membership",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "membership",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_group_membership.membership.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_group_membership.membership.group",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "group",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_group_membership.membership.members",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "members",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "project",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "azuredevops_project.project.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.version_control",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "version_control",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.visibility",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "visibility",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.work_item_template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "work_item_template",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "bitbucket_account_authorization",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization.authorized",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "authorized",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization.project_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "project_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization.resource_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "resource_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "endpoint1",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.azurerm_spn_tenantid",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "azurerm_spn_tenantid",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.azurerm_subscription_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "azurerm_subscription_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.azurerm_subscription_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "azurerm_subscription_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.credentials",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "credentials",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.credentials.serviceprincipalid",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "serviceprincipalid",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.credentials.serviceprincipalkey",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "serviceprincipalkey",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.project_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "project_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.service_endpoint_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "service_endpoint_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "bitbucket_account",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "description",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "azuredevops_serviceendpoint_bitbucket.bitbucket_account.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.password",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "password",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.project_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "project_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.service_endpoint_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "service_endpoint_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.username",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "username",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "kubeendpoint1",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.apiserver_url",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "apiserver_url",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.authorization_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "authorization_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "azure_subscription",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.cluster_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "cluster_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.namespace",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "namespace",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.resourcegroup_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "resourcegroup_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.subscription_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "subscription_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.subscription_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "subscription_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.tenant_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "tenant_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.project_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "project_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.service_endpoint_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "service_endpoint_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "kubeendpoint2",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.apiserver_url",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "apiserver_url",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.authorization_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "authorization_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.kubeconfig",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "kubeconfig",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.kubeconfig.accept_untrusted_certs",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "accept_untrusted_certs",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.kubeconfig.cluster_context",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "cluster_context",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.kubeconfig.kube_config",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "kube_config",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.project_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "project_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.service_endpoint_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "service_endpoint_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "serviceendpoint",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.apiserver_url",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "apiserver_url",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.authorization_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "authorization_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.project_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "project_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.service_account",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "service_account",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.service_account.ca_cert",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "ca_cert",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.service_account.token",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "token",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.service_endpoint_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "service_endpoint_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "users",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users.account_license_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "account_license_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users.principal_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "principal_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "vg",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.allow_access",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "allow_access",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "description",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "azuredevops_variable_group.vg.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.project_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "project_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.variable",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "variable",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.variable.is_secret",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "is_secret",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.variable.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.variable.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::data.azuredevops_group.group",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "group",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::data.azuredevops_group.group.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::data.azuredevops_group.group.descriptor",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "data.azuredevops_group.group.descriptor",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::data.azuredevops_group.group.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::data.azuredevops_group.group.project_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "project_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::each.value",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "each.value",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::terraform.required_providers.azuredevops",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "azuredevops",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::var.aad_users",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+      "detail": "var.aad_users",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "list(string)"
+      }
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "nightly_build",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.agent_pool_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "agent_pool_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "path",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.project_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "project_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.repository",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "repository",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.repository.branch_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "branch_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.repository.repo_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "repo_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.repository.repo_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "repo_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.repository.service_connection_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "service_connection_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.repository.yml_path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "yml_path",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "project",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "azuredevops_project.project.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project.version_control",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "version_control",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project.visibility",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "visibility",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project.work_item_template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "work_item_template",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "github_serviceendpoint",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint.auth_oauth",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "auth_oauth",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint.auth_oauth.oauth_configuration_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "oauth_configuration_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "azuredevops_serviceendpoint_github.github_serviceendpoint.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint.project_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "project_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint.service_endpoint_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "service_endpoint_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::terraform.required_providers.azuredevops",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf",
+      "detail": "azuredevops",
+      "metadata": {}
+    }
+  ],
+  "edges": [
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.path",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.project_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.repository",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.repository.branch_name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.repository.repo_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.repository.repo_type",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.repository.yml_path",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.variable_groups",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.default_branch",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.repository.branch_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.repository.repo_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.initialization",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.initialization.init_type",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.project_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_group_membership.membership.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_group_membership.membership",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_group_membership.membership.group",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_group_membership.membership",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_group_membership.membership.members",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_group_membership.membership",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.project_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_git_repository.repository.project_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization.project_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.project_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.project_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.project_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.project_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.project_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::data.azuredevops_group.group.project_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.version_control",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.visibility",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project.work_item_template",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_project.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization.authorized",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization.project_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization.resource_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.azurerm_spn_tenantid",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.azurerm_subscription_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.azurerm_subscription_name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.credentials",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.credentials.serviceprincipalid",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.credentials.serviceprincipalkey",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.project_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1.service_endpoint_name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_azurerm.endpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.description",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_resource_authorization.bitbucket_account_authorization.resource_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.password",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.project_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.service_endpoint_name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account.username",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_bitbucket.bitbucket_account",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.apiserver_url",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.authorization_type",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.__comments__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.__comments__.value",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.cluster_name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.namespace",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.resourcegroup_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.subscription_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.subscription_name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.azure_subscription.tenant_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.project_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1.service_endpoint_name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint1",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.apiserver_url",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.authorization_type",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.kubeconfig",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.kubeconfig.accept_untrusted_certs",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.kubeconfig.cluster_context",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.kubeconfig.kube_config",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.project_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2.service_endpoint_name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.kubeendpoint2",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.apiserver_url",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.authorization_type",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.project_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.service_account",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.service_account.ca_cert",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.service_account.token",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint.service_endpoint_name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_serviceendpoint_kubernetes.serviceendpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_group_membership.membership.members",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users.account_license_type",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users.for_each",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users.principal_name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.allow_access",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.description",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_build_definition.build.variable_groups",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.project_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.variable",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.variable.is_secret",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.variable.name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg.variable.value",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_variable_group.vg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::data.azuredevops_group.group.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::data.azuredevops_group.group",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::data.azuredevops_group.group.descriptor",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_group_membership.membership.group",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::data.azuredevops_group.group.name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::data.azuredevops_group.group",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::data.azuredevops_group.group.project_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::data.azuredevops_group.group",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::each.value",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users.principal_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::var.aad_users",
+      "target": "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd::azuredevops_user_entitlement.users.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.agent_pool_name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.path",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.project_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.repository",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.repository.branch_name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.repository.repo_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.repository.repo_type",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.repository.service_connection_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.repository.yml_path",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.project_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint.project_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project.name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project.version_control",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project.visibility",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project.work_item_template",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_project.project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint.__is_block__",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint.auth_oauth",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint.auth_oauth.oauth_configuration_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint.id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_build_definition.nightly_build.repository.service_connection_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint.project_id",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint.service_endpoint_name",
+      "target": "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple::azuredevops_serviceendpoint_github.github_serviceendpoint",
+      "kind": "attribute-to-base",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "microsoft__terraform-provider-azuredevops.examples.azdo-based-cicd": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/main.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/azdo-based-cicd/variables.tf"
+      ],
+      "variables": [
+        "aad_users"
+      ],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": []
+    },
+    "microsoft__terraform-provider-azuredevops.examples.github-based-cicd-simple": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__terraform-provider-azuredevops_extract_m3f2w9vy/microsoft__terraform-provider-azuredevops/examples/github-based-cicd-simple/main.tf"
+      ],
+      "variables": [],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

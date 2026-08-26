@@ -1,0 +1,2604 @@
+{
+  "metadata": {
+    "node_count": 156,
+    "edge_count": 174
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "jmeter_controller",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "container",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.commands",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "commands",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.cpu",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "cpu",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.image",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "image",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.memory",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "memory",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.ports",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "ports",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.ports.port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "port",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.ports.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "protocol",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "volume",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.mount_path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "mount_path",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.read_only",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "read_only",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.share_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "share_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.storage_account_key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "storage_account_key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.storage_account_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "storage_account_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.image_registry_credential",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "image_registry_credential",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.image_registry_credential.password",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "password",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.image_registry_credential.server",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "server",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.image_registry_credential.username",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "username",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.ip_address",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "azurerm_container_group.jmeter_controller.ip_address",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.ip_address_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "ip_address_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.network_profile_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "network_profile_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.os_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "os_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.restart_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "restart_policy",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "jmeter_workers",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "container",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.commands",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "commands",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.cpu",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "cpu",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.image",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "image",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.memory",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "memory",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.ports",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "ports",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.ports.port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "port",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.ports.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "protocol",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "volume",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.mount_path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "mount_path",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.read_only",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "read_only",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.share_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "share_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.storage_account_key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "storage_account_key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.storage_account_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "storage_account_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "count",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.image_registry_credential",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "image_registry_credential",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.image_registry_credential.password",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "password",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.image_registry_credential.server",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "server",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.image_registry_credential.username",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "username",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.ip_address_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "ip_address_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.network_profile_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "network_profile_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.os_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "os_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "jmeter_net_profile",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.container_network_interface",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "container_network_interface",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.container_network_interface.ip_configuration",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "ip_configuration",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.container_network_interface.ip_configuration.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.container_network_interface.ip_configuration.subnet_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "subnet_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.container_network_interface.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "azurerm_network_profile.jmeter_net_profile.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "jmeter_rg",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "jmeter_storage",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.account_replication_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "account_replication_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.account_tier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "account_tier",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.network_rules",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "network_rules",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.network_rules.default_action",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "default_action",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.network_rules.virtual_network_subnet_ids",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "virtual_network_subnet_ids",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.primary_access_key",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "azurerm_storage_account.jmeter_storage.primary_access_key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "jmeter_share",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.quota",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "quota",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.storage_account_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "storage_account_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.url",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "azurerm_storage_share.jmeter_share.url",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "jmeter_subnet",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.address_prefix",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "address_prefix",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.delegation",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "delegation",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.delegation.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.delegation.service_delegation",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "service_delegation",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.delegation.service_delegation.actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "actions",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.delegation.service_delegation.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "azurerm_subnet.jmeter_subnet.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.service_endpoints",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "service_endpoints",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.virtual_network_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "virtual_network_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "jmeter_vnet",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.address_space",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "address_space",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::count.index",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "count.index",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "jmeter_acr",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.admin_password",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "data.azurerm_container_registry.jmeter_acr.admin_password",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.admin_username",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "data.azurerm_container_registry.jmeter_acr.admin_username",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.login_server",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "data.azurerm_container_registry.jmeter_acr.login_server",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_controller_ip",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "jmeter_controller_ip",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_controller_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "jmeter_controller_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_dashboard_folder",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "jmeter_dashboard_folder",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_results_file",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "jmeter_results_file",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_workers_ip_list",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "jmeter_workers_ip_list",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_workers_ips",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "jmeter_workers_ips",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_workers_names",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "jmeter_workers_names",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.resource_group_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.storage_account_key",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "storage_account_key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.storage_account_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "storage_account_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.storage_file_share_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "storage_file_share_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.storage_file_share_url",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+      "detail": "storage_file_share_url",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::provider.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/provider.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::provider.random",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/provider.tf",
+      "detail": "random",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::random_id.random",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "random",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::random_id.random.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::random_id.random.byte_length",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "byte_length",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::random_id.random.hex",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "random_id.random.hex",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_ACR_NAME",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_ACR_NAME",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_ACR_RESOURCE_GROUP_NAME",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_ACR_RESOURCE_GROUP_NAME",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_CONTROLLER_CPU",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_CONTROLLER_CPU",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_CONTROLLER_MEMORY",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_CONTROLLER_MEMORY",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_DASHBOARD_FOLDER",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_DASHBOARD_FOLDER",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_DOCKER_IMAGE",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_DOCKER_IMAGE",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_DOCKER_PORT",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_DOCKER_PORT",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "number"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_EXTRA_CLI_ARGUMENTS",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_EXTRA_CLI_ARGUMENTS",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_JMX_FILE",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_JMX_FILE",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_RESULTS_FILE",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_RESULTS_FILE",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_STORAGE_QUOTA_GIGABYTES",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_STORAGE_QUOTA_GIGABYTES",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "number"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_WORKERS_COUNT",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_WORKERS_COUNT",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "number"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_WORKER_CPU",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_WORKER_CPU",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_WORKER_MEMORY",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.JMETER_WORKER_MEMORY",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.LOCATION",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.LOCATION",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.PREFIX",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.PREFIX",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.RESOURCE_GROUP_NAME",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.RESOURCE_GROUP_NAME",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.SUBNET_ADDRESS_PREFIX",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.SUBNET_ADDRESS_PREFIX",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.VNET_ADDRESS_SPACE",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+      "detail": "var.VNET_ADDRESS_SPACE",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.__is_block__",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.commands",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.cpu",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.image",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.memory",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.ports",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.ports.port",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.ports.protocol",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.mount_path",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.read_only",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.share_name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.storage_account_key",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.storage_account_name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.image_registry_credential",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.image_registry_credential.password",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.image_registry_credential.server",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.image_registry_credential.username",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.ip_address",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_controller_ip",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.ip_address_type",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.location",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_controller_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.network_profile_id",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.os_type",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.resource_group_name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.restart_policy",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.commands",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_workers_ip_list",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_workers_ips",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_workers_names",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.__is_block__",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.commands",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.cpu",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.image",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.memory",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.ports",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.ports.port",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.ports.protocol",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.mount_path",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.read_only",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.share_name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.storage_account_key",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.storage_account_name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.count",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.image_registry_credential",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.image_registry_credential.password",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.image_registry_credential.server",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.image_registry_credential.username",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.ip_address_type",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.location",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.network_profile_id",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.os_type",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.resource_group_name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.__is_block__",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.container_network_interface",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.container_network_interface.ip_configuration",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.container_network_interface.ip_configuration.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.container_network_interface.ip_configuration.subnet_id",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.container_network_interface.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.id",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.network_profile_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.id",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.network_profile_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.location",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.resource_group_name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.__is_block__",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.location",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.location",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.location",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.location",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.location",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.location",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.__is_block__",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.account_replication_type",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.account_tier",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.location",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.storage_account_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.storage_account_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.storage_account_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.storage_account_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.network_rules",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.network_rules.default_action",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.network_rules.virtual_network_subnet_ids",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.primary_access_key",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.storage_account_key",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.primary_access_key",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.storage_account_key",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.primary_access_key",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.storage_account_key",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.resource_group_name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.__is_block__",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.volume.share_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.volume.share_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.storage_file_share_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.quota",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.storage_account_name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.url",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.storage_file_share_url",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.__is_block__",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.address_prefix",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.delegation",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.delegation.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.delegation.service_delegation",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.delegation.service_delegation.actions",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.delegation.service_delegation.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.id",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.container_network_interface.ip_configuration.subnet_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.id",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.network_rules.virtual_network_subnet_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.resource_group_name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.service_endpoints",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.virtual_network_name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.__is_block__",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.address_space",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.location",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.virtual_network_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.resource_group_name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::count.index",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.__is_block__",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.admin_password",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.image_registry_credential.password",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.admin_password",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.image_registry_credential.password",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.admin_username",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.image_registry_credential.username",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.admin_username",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.image_registry_credential.username",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.login_server",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.image_registry_credential.server",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.login_server",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.image_registry_credential.server",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.resource_group_name",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::random_id.random.__is_block__",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::random_id.random",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::random_id.random.byte_length",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::random_id.random",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::random_id.random.hex",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_ACR_NAME",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_ACR_RESOURCE_GROUP_NAME",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::data.azurerm_container_registry.jmeter_acr.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_CONTROLLER_CPU",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.cpu",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_CONTROLLER_MEMORY",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.memory",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_DASHBOARD_FOLDER",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.commands",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_DASHBOARD_FOLDER",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_dashboard_folder",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_DOCKER_IMAGE",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.image",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_DOCKER_IMAGE",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.image",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_DOCKER_PORT",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.ports.port",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_DOCKER_PORT",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.ports.port",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_EXTRA_CLI_ARGUMENTS",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.commands",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_JMX_FILE",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.commands",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_RESULTS_FILE",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.container.commands",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_RESULTS_FILE",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::output.jmeter_results_file",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_STORAGE_QUOTA_GIGABYTES",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_share.jmeter_share.quota",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_WORKERS_COUNT",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.count",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_WORKER_CPU",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.cpu",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.JMETER_WORKER_MEMORY",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.container.memory",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.LOCATION",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.PREFIX",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_controller.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.PREFIX",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_container_group.jmeter_workers.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.PREFIX",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.container_network_interface.ip_configuration.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.PREFIX",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.container_network_interface.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.PREFIX",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_network_profile.jmeter_net_profile.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.PREFIX",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_storage_account.jmeter_storage.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.PREFIX",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.PREFIX",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.RESOURCE_GROUP_NAME",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_resource_group.jmeter_rg.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.SUBNET_ADDRESS_PREFIX",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_subnet.jmeter_subnet.address_prefix",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::var.VNET_ADDRESS_SPACE",
+      "target": "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform::azurerm_virtual_network.jmeter_vnet.address_space",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "microsoft__Dynamics-365-FastTrack-Implementation-Assets.ERP.Commerce.CommercePerfTestSample.ACI.terraform": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/main.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/output.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/provider.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__Dynamics-365-FastTrack-Implementation-Assets_extract_px_n27ke/microsoft__Dynamics-365-FastTrack-Implementation-Assets/ERP/Commerce/CommercePerfTestSample/ACI/terraform/variables.tf"
+      ],
+      "variables": [
+        "JMETER_ACR_NAME",
+        "JMETER_ACR_RESOURCE_GROUP_NAME",
+        "JMETER_CONTROLLER_CPU",
+        "JMETER_CONTROLLER_MEMORY",
+        "JMETER_DASHBOARD_FOLDER",
+        "JMETER_DOCKER_IMAGE",
+        "JMETER_DOCKER_PORT",
+        "JMETER_EXTRA_CLI_ARGUMENTS",
+        "JMETER_JMX_FILE",
+        "JMETER_RESULTS_FILE",
+        "JMETER_STORAGE_QUOTA_GIGABYTES",
+        "JMETER_WORKERS_COUNT",
+        "JMETER_WORKER_CPU",
+        "JMETER_WORKER_MEMORY",
+        "LOCATION",
+        "PREFIX",
+        "RESOURCE_GROUP_NAME",
+        "SUBNET_ADDRESS_PREFIX",
+        "VNET_ADDRESS_SPACE"
+      ],
+      "outputs": [
+        "jmeter_controller_ip",
+        "jmeter_controller_name",
+        "jmeter_dashboard_folder",
+        "jmeter_results_file",
+        "jmeter_workers_ip_list",
+        "jmeter_workers_ips",
+        "jmeter_workers_names",
+        "resource_group_name",
+        "storage_account_key",
+        "storage_account_name",
+        "storage_file_share_name",
+        "storage_file_share_url"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

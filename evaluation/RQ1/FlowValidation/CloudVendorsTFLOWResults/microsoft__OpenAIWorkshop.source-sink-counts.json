@@ -1,0 +1,91 @@
+{
+  "app_id": "microsoft__OpenAIWorkshop",
+  "reachability_summary": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/results/microsoft__OpenAIWorkshop.graph.reachability.json",
+  "totals": {
+    "source_node_count": 4,
+    "sink_node_count": 468
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 1,
+      "sink_node_count": 8,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 1,
+      "sink_node_count": 7,
+      "reachable": true,
+      "path_count": 1,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 1
+        },
+        "sink": {
+          "provider_config": 1
+        }
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 0,
+      "sink_node_count": 413,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 1,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 0,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 0,
+      "sink_node_count": 19,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 1,
+      "sink_node_count": 21,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    }
+  ]
+}

@@ -1,0 +1,971 @@
+{
+  "metadata": {
+    "generated_at": "2026-08-11T15:27:35.903241+00:00",
+    "node_count": 14769,
+    "edge_count": 16022
+  },
+  "config_path": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:ami|ami_id|image|image_id|source_image_id|role|role_arn|iam_instance_profile|service_account|service_account_id|principal|principals|permission|permissions|actions|cidr_blocks|ipv6_cidr_blocks|source_ranges|source_ips|ingress|egress|security_group_ids|vpc_security_group_ids|network|network_id|subnet_id|subnet_ids|publicly_accessible|public_network_access_enabled|associate_public_ip_address|force_destroy)$"
+        }
+      ],
+      "source_node_count": 358,
+      "sink_node_count": 153,
+      "reachable": true,
+      "path_count": 30,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 30
+        },
+        "sink": {
+          "attribute": 30
+        }
+      },
+      "paths": [
+        {
+          "source": "microsoft__AzureTRE.templates.workspace_services.openai.terraform::var.is_exposed_externally",
+          "sink": "microsoft__AzureTRE.templates.workspace_services.openai.terraform::azurerm_cognitive_account.openai.public_network_access_enabled",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.openai.terraform::var.is_exposed_externally",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/openai/terraform/openai.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.openai.terraform"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.openai.terraform::azurerm_cognitive_account.openai.public_network_access_enabled",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/openai/terraform/openai.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.openai.terraform"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspace_services.databricks.terraform::var.is_exposed_externally",
+          "sink": "microsoft__AzureTRE.templates.workspace_services.databricks.terraform::azurerm_databricks_workspace.databricks.public_network_access_enabled",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.databricks.terraform::var.is_exposed_externally",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/databricks/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.databricks.terraform"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.databricks.terraform::azurerm_databricks_workspace.databricks.public_network_access_enabled",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/databricks/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.databricks.terraform"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspace_services.guacamole.terraform::var.is_exposed_externally",
+          "sink": "microsoft__AzureTRE.templates.workspace_services.guacamole.terraform::azurerm_linux_web_app.guacamole.public_network_access_enabled",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.terraform::var.is_exposed_externally",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/terraform/variables.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.terraform"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.terraform::azurerm_linux_web_app.guacamole.public_network_access_enabled",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/terraform/web_app.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.terraform"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspaces.base.terraform.azure-monitor::var.workspace_subnet_id",
+          "sink": "microsoft__AzureTRE.templates.workspaces.base.terraform.azure-monitor::azurerm_private_endpoint.azure_monitor_private_endpoint.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform.azure-monitor::var.workspace_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/azure-monitor/azure-monitor.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform.azure-monitor"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform.azure-monitor::azurerm_private_endpoint.azure_monitor_private_endpoint.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/azure-monitor/azure-monitor.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform.azure-monitor"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::var.services_subnet_id",
+          "sink": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::azurerm_private_endpoint.export_blocked_pe.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::var.services_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::azurerm_private_endpoint.export_blocked_pe.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::var.services_subnet_id",
+          "sink": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::azurerm_private_endpoint.export_rejected_pe.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::var.services_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::azurerm_private_endpoint.export_rejected_pe.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::var.services_subnet_id",
+          "sink": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::azurerm_private_endpoint.export_inprogress_pe.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::var.services_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::azurerm_private_endpoint.export_inprogress_pe.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::var.services_subnet_id",
+          "sink": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::azurerm_private_endpoint.export_internal_pe.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::var.services_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::azurerm_private_endpoint.export_internal_pe.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::var.services_subnet_id",
+          "sink": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::azurerm_private_endpoint.import_approved_pe.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::var.services_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock::azurerm_private_endpoint.import_approved_pe.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.azure-monitor::var.shared_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.azure-monitor::azurerm_private_endpoint.azure_monitor_private_endpoint.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.azure-monitor::var.shared_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/azure-monitor/azure-monitor.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.azure-monitor"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.azure-monitor::azurerm_private_endpoint.azure_monitor_private_endpoint.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/azure-monitor/azure-monitor.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.azure-monitor"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::var.resource_processor_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::azurerm_private_endpoint.mgmtblobpe.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::var.resource_processor_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/resource_processor/vmss_porter/main.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::azurerm_private_endpoint.mgmtblobpe.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/resource_processor/vmss_porter/main.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::var.resource_processor_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::azurerm_linux_virtual_machine_scale_set.vm_linux.network_interface.ip_configuration.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::var.resource_processor_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/resource_processor/vmss_porter/main.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::azurerm_linux_virtual_machine_scale_set.vm_linux.network_interface.ip_configuration.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/resource_processor/vmss_porter/main.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.appgateway::var.app_gw_subnet",
+          "sink": "microsoft__AzureTRE.core.terraform.appgateway::azurerm_application_gateway.agw.gateway_ip_configuration.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.appgateway::var.app_gw_subnet",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/appgateway/appgateway.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.appgateway"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.appgateway::azurerm_application_gateway.agw.gateway_ip_configuration.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/appgateway/appgateway.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.appgateway"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.appgateway::var.shared_subnet",
+          "sink": "microsoft__AzureTRE.core.terraform.appgateway::azurerm_private_endpoint.webpe.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.appgateway::var.shared_subnet",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/appgateway/staticweb.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.appgateway"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.appgateway::azurerm_private_endpoint.webpe.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/appgateway/staticweb.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.appgateway"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.enable_local_debugging",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_eventgrid_topic.step_result.public_network_access_enabled",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.enable_local_debugging",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/airlock_processor.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_eventgrid_topic.step_result.public_network_access_enabled",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/eventgrid_topics.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.enable_local_debugging",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_eventgrid_topic.data_deletion.public_network_access_enabled",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.enable_local_debugging",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/airlock_processor.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_eventgrid_topic.data_deletion.public_network_access_enabled",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/eventgrid_topics.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.enable_local_debugging",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_eventgrid_topic.airlock_notification.public_network_access_enabled",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.enable_local_debugging",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/airlock_processor.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_eventgrid_topic.airlock_notification.public_network_access_enabled",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/eventgrid_topics.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.enable_local_debugging",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_eventgrid_topic.status_changed.public_network_access_enabled",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.enable_local_debugging",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/airlock_processor.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_eventgrid_topic.status_changed.public_network_access_enabled",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/eventgrid_topics.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_storage_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.stg_import_external_pe.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_storage_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/airlock_processor.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.stg_import_external_pe.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_storage_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.stg_import_rejected_pe.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_storage_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/airlock_processor.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.stg_import_rejected_pe.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_storage_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.stg_import_blocked_pe.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_storage_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/airlock_processor.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.stg_import_blocked_pe.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_storage_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.stg_import_inprogress_pe.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_storage_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/airlock_processor.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.stg_import_inprogress_pe.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_storage_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.function_storage.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_storage_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/airlock_processor.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.function_storage.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/airlock_processor.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_storage_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.stg_export_approved_pe.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_storage_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/airlock_processor.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.stg_export_approved_pe.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/storage_accounts.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_events_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.eg_airlock_notification.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_events_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/eventgrid_topics.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.eg_airlock_notification.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/eventgrid_topics.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_events_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.eg_status_changed.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_events_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/eventgrid_topics.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.eg_status_changed.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/eventgrid_topics.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_events_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.eg_data_deletion.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_events_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/eventgrid_topics.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.eg_data_deletion.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/eventgrid_topics.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_events_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.eg_step_result.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::var.airlock_events_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/eventgrid_topics.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.airlock::azurerm_private_endpoint.eg_step_result.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/airlock/eventgrid_topics.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.airlock"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.firewall::var.firewall_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.firewall::azurerm_firewall.fw.ip_configuration.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.firewall::var.firewall_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/firewall/firewall.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.firewall"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.firewall::azurerm_firewall.fw.ip_configuration.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/firewall/firewall.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.firewall"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.firewall::var.firewall_management_subnet_id",
+          "sink": "microsoft__AzureTRE.core.terraform.firewall::azurerm_firewall.fw.dynamic.management_ip_configuration.subnet_id",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.firewall::var.firewall_management_subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/firewall/firewall.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.firewall"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.firewall::azurerm_firewall.fw.dynamic.management_ip_configuration.subnet_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/firewall/firewall.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.firewall"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        },
+        {
+          "kind": "provider_config"
+        }
+      ],
+      "source_node_count": 358,
+      "sink_node_count": 168,
+      "reachable": true,
+      "path_count": 9,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 9
+        },
+        "sink": {
+          "provider_config": 9
+        }
+      },
+      "paths": [
+        {
+          "source": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform::var.auth_client_id",
+          "sink": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform::provider.azuread",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform::var.auth_client_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/user_resources/guacamole-azure-linuxvm/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform::provider.azuread",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/user_resources/guacamole-azure-linuxvm/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform::var.auth_client_secret",
+          "sink": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform::provider.azuread",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform::var.auth_client_secret",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/user_resources/guacamole-azure-linuxvm/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform::provider.azuread",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/user_resources/guacamole-azure-linuxvm/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform::var.auth_tenant_id",
+          "sink": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform::provider.azuread",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform::var.auth_tenant_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/user_resources/guacamole-azure-linuxvm/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform::provider.azuread",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/user_resources/guacamole-azure-linuxvm/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-linuxvm.terraform"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform::var.auth_client_id",
+          "sink": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform::provider.azuread",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform::var.auth_client_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/user_resources/guacamole-azure-windowsvm/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform::provider.azuread",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/user_resources/guacamole-azure-windowsvm/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform::var.auth_client_secret",
+          "sink": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform::provider.azuread",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform::var.auth_client_secret",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/user_resources/guacamole-azure-windowsvm/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform::provider.azuread",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/user_resources/guacamole-azure-windowsvm/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform::var.auth_tenant_id",
+          "sink": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform::provider.azuread",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform::var.auth_tenant_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/user_resources/guacamole-azure-windowsvm/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform::provider.azuread",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspace_services/guacamole/user_resources/guacamole-azure-windowsvm/terraform/main.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspace_services.guacamole.user_resources.guacamole-azure-windowsvm.terraform"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspaces.base.terraform::var.auth_tenant_id",
+          "sink": "microsoft__AzureTRE.templates.workspaces.base.terraform::provider.azuread",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform::var.auth_tenant_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/keyvault.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform::provider.azuread",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/providers.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspaces.base.terraform::var.auth_client_id",
+          "sink": "microsoft__AzureTRE.templates.workspaces.base.terraform::provider.azuread",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform::var.auth_client_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/providers.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform::provider.azuread",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/providers.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.templates.workspaces.base.terraform::var.auth_client_secret",
+          "sink": "microsoft__AzureTRE.templates.workspaces.base.terraform::provider.azuread",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform::var.auth_client_secret",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/providers.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform"
+            },
+            {
+              "id": "microsoft__AzureTRE.templates.workspaces.base.terraform::provider.azuread",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/templates/workspaces/base/terraform/providers.tf",
+              "module_path": "microsoft__AzureTRE.templates.workspaces.base.terraform"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 9688,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 354,
+      "sink_node_count": 12,
+      "reachable": true,
+      "path_count": 4,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 4
+        },
+        "sink": {
+          "local_exec": 4
+        }
+      },
+      "paths": [
+        {
+          "source": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::var.tre_id",
+          "sink": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::terraform_data.vm_linux_reimage.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::var.tre_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/resource_processor/vmss_porter/locals.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::azurerm_linux_virtual_machine_scale_set.vm_linux.name",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/resource_processor/vmss_porter/main.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::terraform_data.vm_linux_reimage.provisioner.local-exec",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/resource_processor/vmss_porter/main.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::var.resource_group_name",
+          "sink": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::terraform_data.vm_linux_reimage.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::var.resource_group_name",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/resource_processor/vmss_porter/main.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter::terraform_data.vm_linux_reimage.provisioner.local-exec",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/resource_processor/vmss_porter/main.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.resource_processor.vmss_porter"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.appgateway::var.tre_id",
+          "sink": "microsoft__AzureTRE.core.terraform.appgateway::azurerm_web_application_firewall_policy.waf.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.appgateway::var.tre_id",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/appgateway/appgateway.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.appgateway"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.appgateway::azurerm_web_application_firewall_policy.waf.name",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/appgateway/appgateway.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.appgateway"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.appgateway::azurerm_web_application_firewall_policy.waf.provisioner.local-exec",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/appgateway/appgateway.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.appgateway"
+            }
+          ]
+        },
+        {
+          "source": "microsoft__AzureTRE.core.terraform.appgateway::var.resource_group_name",
+          "sink": "microsoft__AzureTRE.core.terraform.appgateway::azurerm_web_application_firewall_policy.waf.provisioner.local-exec",
+          "nodes": [
+            {
+              "id": "microsoft__AzureTRE.core.terraform.appgateway::var.resource_group_name",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/appgateway/appgateway.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.appgateway"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.appgateway::azurerm_web_application_firewall_policy.waf.resource_group_name",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/appgateway/appgateway.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.appgateway"
+            },
+            {
+              "id": "microsoft__AzureTRE.core.terraform.appgateway::azurerm_web_application_firewall_policy.waf.provisioner.local-exec",
+              "source_file": "microsoft__AzureTRE_extract_bc8mgzny/microsoft__AzureTRE/core/terraform/appgateway/appgateway.tf",
+              "module_path": "microsoft__AzureTRE.core.terraform.appgateway"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 22,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "file_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external|http)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:count|for_each)$"
+        },
+        {
+          "kind": "module_input",
+          "id_regex": "\\.(?:count|for_each)$"
+        }
+      ],
+      "source_node_count": 5,
+      "sink_node_count": 177,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "id_regex": "var\\.[^.]*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)[^.]*$"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:aws_secretsmanager_secret_version|aws_ssm_parameter|azurerm_key_vault_secret|google_secret_manager_secret_version|vault_generic_secret|vault_kv_secret_v2|kubernetes_secret)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external)\\..*\\.(?:outputs|result)\\..*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "(?:random_password|tls_private_key|aws_iam_access_key)\\.[^.]+\\.(?:result|private_key_pem|private_key_openssh|secret|encrypted_secret)$"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        }
+      ],
+      "source_node_count": 47,
+      "sink_node_count": 276,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "2.2",
+    "3.1"
+  ]
+}

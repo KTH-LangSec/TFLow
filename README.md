@@ -3,26 +3,55 @@
 This repository contains the artifacts used in paper "Playing with Fire: A Systematic Study of Infrastructure-as-Code Security and its Ecosystem". 
 It includes the evaluation results, the implementation of KICS queries using OPA, the confirmed proof-of-concept examples, and the TFLow analysis tooling that supports the paper's findings.
 
-## What is included in this repository
+## Repository structure
 
-- evaluation/
-  - Experimental outputs for the paper's research questions.
-  - Includes prevalence summaries, raw KICS results for defense mechanisms, and reachability artifacts used to compare findings across dataset.
+```text
+.
+├── PoCs/                              # Proof-of-concept Terraform configurations
+│   ├── Class-2&3/
+│   │   ├── injection-data-source/
+│   │   ├── injection-remote-state/
+│   │   └── injection-tfvars/
+│   ├── class-4/
+│   ├── class-5/
+│   └── README.md
+├── TFLow/                             # Terraform data-flow analysis tool
+│   ├── pg_extractor/                   
+│   ├── TerraDS-data/                   
+│   ├── tests/                          # Unit tests and Terraform fixtures for RQ1
+│   ├── results/                        
+│   ├── TFLow.py                        
+│   ├── runner.py                       
+│   ├── source-sink-pairs.jsonc         
+│   ├── terrads_materialize_modules.py  
+│   ├── requirements.txt
+│   └── README.md
+├── evaluation/                       # Artifacts organized by research question
+│   ├── RQ1/
+│   │   ├── Correctness/                  # TFLow correctness tests and fixtures
+│   │   ├── FlowValidation/               # Manually validated TFLow results
+│   │   └── UpstreamReported/             # Findings reported to upstream vendors
+│   ├── RQ2/
+│   │   └── reachability/                 # Reachability summaries and sample graphs
+│   └── RQ3/
+│       ├── KICS-REGO/
+│       │   └── defense/                    # KICS/Rego defense-mechanism detector
+│       ├── results_rq2_split_1/         # Partitioned KICS evaluation outputs
+│       ├── results_rq2_split_2/
+│       ├── results_rq2_split_3/
+│       ├── results_rq2_split_4/
+│       ├── results_rq2_split_5/
+│       └── results_rq2_split_6/
+└── README.md
+```
 
-- Implementation/
-  - Scripts and detector logic used for prevalence analysis and defense-mechanism checks.
-
-- PoCs/
-  - PoCs that illustrate the threat classes discussed in the paper.
-  - This includes the Class 2/3, Class 4, and Class 5 demonstrations used to explain the threats in practice.
-
-- TFLow/
-  - The Terraform dataflow analysis tool. 
-  - Contains the extractor, graph logic, runner scripts used for data-flow and reachability experiments.
+- `evaluation/` contains the experimental outputs used to answer the paper's research questions, including correctness checks, validated flows, reachability artifacts, upstream reports, and KICS results.
+- `PoCs/` contains demonstrations for threat Classes 2/3, 4, and 5.
+- `TFLow/` contains the extractor, graph model, semantic analysis, runners, tests, and reachability configuration for the Terraform data-flow analysis tool.
 
 ## Notes
 
-Each folder contains a README with more details on the contents and how to run the code. 
+Additional README files in `PoCs/`, `TFLow/`, and the relevant evaluation subdirectories provide usage and artifact-specific details.
 
 ## Updated TerraDS Dataset
-We use updated version of the TerraDS dataset in evaluation. This dataset is accessible at [TerraDS Repository](https://figshare.com/s/c17bcc090520e61bf714). All IDs in the evaluation results correspond to the IDs in this updated dataset. 
+We use an updated version of the TerraDS dataset in the evaluation. This dataset is accessible at the [TerraDS Repository](https://figshare.com/s/c17bcc090520e61bf714). All IDs in the evaluation results correspond to the IDs in this updated dataset.

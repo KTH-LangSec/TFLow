@@ -1,0 +1,95 @@
+{
+  "app_id": "GoogleCloudPlatform__data-analytics-golden-demo",
+  "reachability_summary": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/results/GoogleCloudPlatform__data-analytics-golden-demo.graph.reachability.json",
+  "totals": {
+    "source_node_count": 1049,
+    "sink_node_count": 10020
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 348,
+      "sink_node_count": 431,
+      "reachable": true,
+      "path_count": 7,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 7
+        },
+        "sink": {
+          "attribute": 7
+        }
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 348,
+      "sink_node_count": 85,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 0,
+      "sink_node_count": 8786,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 346,
+      "sink_node_count": 129,
+      "reachable": true,
+      "path_count": 198,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 198
+        },
+        "sink": {
+          "local_exec": 198
+        }
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 0,
+      "sink_node_count": 296,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 2,
+      "sink_node_count": 60,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 5,
+      "sink_node_count": 233,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    }
+  ]
+}

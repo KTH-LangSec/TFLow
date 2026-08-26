@@ -1,0 +1,91 @@
+{
+  "app_id": "GoogleCloudPlatform__cloud-foundation-fabric",
+  "reachability_summary": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/results/GoogleCloudPlatform__cloud-foundation-fabric.graph.reachability.json",
+  "totals": {
+    "source_node_count": 171,
+    "sink_node_count": 36235
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 56,
+      "sink_node_count": 1543,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 56,
+      "sink_node_count": 457,
+      "reachable": true,
+      "path_count": 1,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 1
+        },
+        "sink": {
+          "provider_config": 1
+        }
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 0,
+      "sink_node_count": 29742,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 39,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 0,
+      "sink_node_count": 8,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 17,
+      "sink_node_count": 3045,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 3,
+      "sink_node_count": 1440,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    }
+  ]
+}

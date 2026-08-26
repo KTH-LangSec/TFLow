@@ -1,0 +1,91 @@
+{
+  "app_id": "awslabs__genai-idp-terraform",
+  "reachability_summary": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/results/awslabs__genai-idp-terraform.graph.reachability.json",
+  "totals": {
+    "source_node_count": 215,
+    "sink_node_count": 53078
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 65,
+      "sink_node_count": 3063,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 69,
+      "sink_node_count": 755,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 4,
+      "sink_node_count": 43887,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 7,
+      "sink_node_count": 373,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 4,
+      "sink_node_count": 406,
+      "reachable": true,
+      "path_count": 2,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "data": 2
+        },
+        "sink": {
+          "data": 2
+        }
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 66,
+      "sink_node_count": 2598,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 0,
+      "sink_node_count": 1996,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    }
+  ]
+}

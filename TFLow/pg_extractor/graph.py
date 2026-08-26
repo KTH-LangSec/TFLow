@@ -24,6 +24,8 @@ class PropagationGraph:
         source_file: Optional[str] = None,
         detail: Optional[str] = None,
         semantic_role: Optional[str] = None,
+        metadata: Optional[Dict[str, Any]] = None,
+        definition: bool = False,
     ) -> Node:
         node = self.nodes.get(node_id)
         if node is None:
@@ -34,8 +36,28 @@ class PropagationGraph:
                 module_path=module_path,
                 source_file=source_file,
                 detail=detail,
+                metadata=dict(metadata or {}),
             )
             self.nodes[node_id] = node
+        elif definition:
+            merged_metadata = dict(node.metadata)
+            merged_metadata.update(metadata or {})
+            node = replace(
+                node,
+                kind=kind,
+                semantic_role=semantic_role or semantic_role_for_kind(kind),
+                module_path=module_path,
+                source_file=source_file or node.source_file,
+                detail=detail if detail is not None else node.detail,
+                metadata=merged_metadata,
+            )
+            self.nodes[node_id] = node
+        elif metadata:
+            merged_metadata = dict(node.metadata)
+            merged_metadata.update(metadata)
+            if merged_metadata != node.metadata:
+                node = replace(node, metadata=merged_metadata)
+                self.nodes[node_id] = node
         return node
 
     def add_edge(
@@ -67,7 +89,12 @@ class PropagationGraph:
         for node in self.nodes.values():
             node_id = f"{prefix}::{node.id}"
             module_path = f"{prefix}::{node.module_path}" if node.module_path else prefix
-            prefixed.nodes[node_id] = replace(node, id=node_id, module_path=module_path)
+            prefixed.nodes[node_id] = replace(
+                node,
+                id=node_id,
+                module_path=module_path,
+                metadata=dict(node.metadata),
+            )
 
         for edge in self.edges.values():
             prefixed.edges[(f"{prefix}::{edge.source}", f"{prefix}::{edge.target}", edge.kind, edge.detail)] = replace(
@@ -105,6 +132,7 @@ class PropagationGraph:
                     "module_path": node.module_path,
                     "source_file": node.source_file,
                     "detail": node.detail,
+                    "metadata": dict(node.metadata),
                 }
                 for node in sorted(self.nodes.values(), key=lambda item: item.id)
             ],

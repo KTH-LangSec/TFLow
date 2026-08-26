@@ -1,0 +1,1171 @@
+{
+  "metadata": {
+    "generated_at": "2026-08-11T15:27:19.077010+00:00",
+    "node_count": 1443,
+    "edge_count": 1282
+  },
+  "config_path": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:ami|ami_id|image|image_id|source_image_id|role|role_arn|iam_instance_profile|service_account|service_account_id|principal|principals|permission|permissions|actions|cidr_blocks|ipv6_cidr_blocks|source_ranges|source_ips|ingress|egress|security_group_ids|vpc_security_group_ids|network|network_id|subnet_id|subnet_ids|publicly_accessible|public_network_access_enabled|associate_public_ip_address|force_destroy)$"
+        }
+      ],
+      "source_node_count": 51,
+      "sink_node_count": 29,
+      "reachable": true,
+      "path_count": 8,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 8
+        },
+        "sink": {
+          "attribute": 8
+        }
+      },
+      "paths": [
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.deployment_name",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.google_compute_firewall.allow_http_rule.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.var.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.google_compute_network.hosting_vpc.name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.google_compute_firewall.allow_http_rule.network",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.deployment_name",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.google_compute_firewall.allow_ssh_rule.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.var.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.google_compute_network.hosting_vpc.name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.google_compute_firewall.allow_ssh_rule.network",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.deployment_name",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.google_compute_subnetwork.hosting_subnetwork.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.var.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.google_compute_network.hosting_vpc.name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.google_compute_subnetwork.hosting_subnetwork.network",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.deployment_name",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.google_compute_firewall.allow_https_rule.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.var.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.google_compute_network.hosting_vpc.name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network.google_compute_firewall.allow_https_rule.network",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::module.network"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::var.deployment_name",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::google_compute_firewall.allow_https_rule.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::var.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::google_compute_network.hosting_vpc.name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::google_compute_firewall.allow_https_rule.network",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::var.deployment_name",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::google_compute_firewall.allow_ssh_rule.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::var.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::google_compute_network.hosting_vpc.name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::google_compute_firewall.allow_ssh_rule.network",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::var.deployment_name",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::google_compute_subnetwork.hosting_subnetwork.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::var.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::google_compute_network.hosting_vpc.name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::google_compute_subnetwork.hosting_subnetwork.network",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::var.deployment_name",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::google_compute_firewall.allow_http_rule.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::var.deployment_name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::google_compute_network.hosting_vpc.name",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network::google_compute_firewall.allow_http_rule.network",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/network/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf.network"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        },
+        {
+          "kind": "provider_config"
+        }
+      ],
+      "source_node_count": 53,
+      "sink_node_count": 50,
+      "reachable": true,
+      "path_count": 38,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 38
+        },
+        "sink": {
+          "provider_config": 38
+        }
+      },
+      "paths": [
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::var.project_id",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::var.project_id",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/one/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/one/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::var.project_id",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::var.project_id",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/one/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/one/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::var.region",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::var.region",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/one/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/one/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::var.region",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::var.region",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/one/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/one/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::var.zone",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::var.zone",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/one/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/one/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::var.zone",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::var.zone",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/one/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/one/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.one"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::var.project_id",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::var.project_id",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::var.project_id",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::var.project_id",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::var.region",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::var.region",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::var.region",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::var.region",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::var.zone",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::var.zone",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::var.zone",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::var.zone",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_tf/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_tf.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::var.project_id",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::var.project_id",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/versioned_blueprint/primary/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/versioned_blueprint/primary/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::var.project_id",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::var.project_id",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/versioned_blueprint/primary/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/versioned_blueprint/primary/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::var.region",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::var.region",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/versioned_blueprint/primary/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/versioned_blueprint/primary/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::var.region",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::var.region",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/versioned_blueprint/primary/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/versioned_blueprint/primary/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::var.zone",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::var.zone",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/versioned_blueprint/primary/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/versioned_blueprint/primary/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::var.zone",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::var.zone",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/versioned_blueprint/primary/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/versioned_blueprint/primary/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.versioned_blueprint.primary"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::var.project_id",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::var.project_id",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_pkr/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_pkr/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::var.project_id",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::var.project_id",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_pkr/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_pkr/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::var.region",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::var.region",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_pkr/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_pkr/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::var.region",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::var.region",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_pkr/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_pkr/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::var.zone",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::var.zone",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_pkr/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_pkr/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::var.zone",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::var.zone",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_pkr/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/igc_pkr/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.igc_pkr.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::var.project_id",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::var.project_id",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/merge_flatten/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/merge_flatten/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::var.project_id",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::var.project_id",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/merge_flatten/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/merge_flatten/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::var.region",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::var.region",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/merge_flatten/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/merge_flatten/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::var.region",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::var.region",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/merge_flatten/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/merge_flatten/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::var.zone",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::var.zone",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/merge_flatten/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/merge_flatten/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::var.zone",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::var.zone",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/merge_flatten/zero/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/validate_configs/golden_copies/expectations/merge_flatten/zero/providers.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.validate_configs.golden_copies.expectations.merge_flatten.zero"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.infrastructure_files.vpc_tf.GCP::var.project",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.infrastructure_files.vpc_tf.GCP::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.infrastructure_files.vpc_tf.GCP::var.project",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/infrastructure_files/vpc_tf/GCP/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.infrastructure_files.vpc_tf.GCP"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.infrastructure_files.vpc_tf.GCP::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/infrastructure_files/vpc_tf/GCP/versions.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.infrastructure_files.vpc_tf.GCP"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.infrastructure_files.vpc_tf.GCP::var.region",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.infrastructure_files.vpc_tf.GCP::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.infrastructure_files.vpc_tf.GCP::var.region",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/infrastructure_files/vpc_tf/GCP/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.infrastructure_files.vpc_tf.GCP"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.infrastructure_files.vpc_tf.GCP::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/infrastructure_files/vpc_tf/GCP/versions.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.infrastructure_files.vpc_tf.GCP"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.project_id",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.project_id",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/provider.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.project_id",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.project_id",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/provider.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.region",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.region",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/provider.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.region",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.region",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/provider.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.zone",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.zone",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::provider.google",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/provider.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.zone",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::provider.google-beta",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::var.zone",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/main.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf::provider.google-beta",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/community/front-end/ofe/tf/provider.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.community.front-end.ofe.tf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute"
+        }
+      ],
+      "source_node_count": 2,
+      "sink_node_count": 634,
+      "reachable": true,
+      "path_count": 2,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "data": 2
+        },
+        "sink": {
+          "attribute": 2
+        }
+      },
+      "paths": [
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::data.external.list_tests_midnight.result",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::google_cloudbuild_trigger.pr_test.for_each",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::data.external.list_tests_midnight.result",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/cloud-build/provision/daily-tests.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::google_cloudbuild_trigger.pr_test.for_each",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/cloud-build/provision/pr-tests.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::data.external.list_tests_midnight.result",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::google_cloudbuild_trigger.daily_test.for_each",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::data.external.list_tests_midnight.result",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/cloud-build/provision/daily-tests.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::google_cloudbuild_trigger.daily_test.for_each",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/cloud-build/provision/daily-tests.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 51,
+      "sink_node_count": 3,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 2,
+      "sink_node_count": 2,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "file_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external|http)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:count|for_each)$"
+        },
+        {
+          "kind": "module_input",
+          "id_regex": "\\.(?:count|for_each)$"
+        }
+      ],
+      "source_node_count": 4,
+      "sink_node_count": 19,
+      "reachable": true,
+      "path_count": 3,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "data": 3
+        },
+        "sink": {
+          "attribute": 2,
+          "module_input": 1
+        }
+      },
+      "paths": [
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::data.external.list_tests_midnight.result",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::google_cloudbuild_trigger.pr_test.for_each",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::data.external.list_tests_midnight.result",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/cloud-build/provision/daily-tests.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::google_cloudbuild_trigger.pr_test.for_each",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/cloud-build/provision/pr-tests.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::data.external.list_tests_midnight.result",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::module.daily_test_schedule.for_each",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::data.external.list_tests_midnight.result",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/cloud-build/provision/daily-tests.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::module.daily_test_schedule.for_each",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/cloud-build/provision/daily-tests.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::data.external.list_tests_midnight.result",
+          "sink": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::google_cloudbuild_trigger.daily_test.for_each",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::data.external.list_tests_midnight.result",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/cloud-build/provision/daily-tests.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision"
+            },
+            {
+              "id": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision::google_cloudbuild_trigger.daily_test.for_each",
+              "source_file": "GoogleCloudPlatform__cluster-toolkit_extract_tszjj7l6/GoogleCloudPlatform__cluster-toolkit/tools/cloud-build/provision/daily-tests.tf",
+              "module_path": "GoogleCloudPlatform__cluster-toolkit.tools.cloud-build.provision"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "id_regex": "var\\.[^.]*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)[^.]*$"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:aws_secretsmanager_secret_version|aws_ssm_parameter|azurerm_key_vault_secret|google_secret_manager_secret_version|vault_generic_secret|vault_kv_secret_v2|kubernetes_secret)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external)\\..*\\.(?:outputs|result)\\..*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "(?:random_password|tls_private_key|aws_iam_access_key)\\.[^.]+\\.(?:result|private_key_pem|private_key_openssh|secret|encrypted_secret)$"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        }
+      ],
+      "source_node_count": 1,
+      "sink_node_count": 15,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "3.3"
+  ]
+}

@@ -1,0 +1,638 @@
+{
+  "metadata": {
+    "generated_at": "2026-08-11T15:27:19.530622+00:00",
+    "node_count": 2342,
+    "edge_count": 2657
+  },
+  "config_path": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:ami|ami_id|image|image_id|source_image_id|role|role_arn|iam_instance_profile|service_account|service_account_id|principal|principals|permission|permissions|actions|cidr_blocks|ipv6_cidr_blocks|source_ranges|source_ips|ingress|egress|security_group_ids|vpc_security_group_ids|network|network_id|subnet_id|subnet_ids|publicly_accessible|public_network_access_enabled|associate_public_ip_address|force_destroy)$"
+        }
+      ],
+      "source_node_count": 34,
+      "sink_node_count": 109,
+      "reachable": true,
+      "path_count": 8,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 8
+        },
+        "sink": {
+          "attribute": 8
+        }
+      },
+      "paths": [
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::var.cicd_runner_project_id",
+          "sink": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::google_cloud_run_v2_service.app_staging.template.service_account",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::var.cicd_runner_project_id",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/apis.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::google_project_service.cicd_services.project",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/apis.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::google_project_service.cicd_services",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/apis.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::google_service_account.app_sa.depends_on",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/service_accounts.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::google_service_account.app_sa",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/build_triggers.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::google_cloud_run_v2_service.app_staging.template.service_account",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/service.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::var.cicd_runner_project_id",
+          "sink": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::google_cloud_run_v2_service.app_prod.template.service_account",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::var.cicd_runner_project_id",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/apis.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::google_project_service.cicd_services.project",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/apis.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::google_project_service.cicd_services",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/apis.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::google_service_account.app_sa.depends_on",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/service_accounts.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::google_service_account.app_sa",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/build_triggers.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::google_cloud_run_v2_service.app_prod.template.service_account",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/service.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform::var.project_id",
+          "sink": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform::google_alloydb_cluster.rma_cluster.network_config.network",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform::var.project_id",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/alloydb-permissions/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform::google_alloydb_cluster.rma_cluster.network_config.network",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/alloydb-permissions/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform::var.cloud_run_image",
+          "sink": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform::google_cloud_run_service.auth_issue_demo.template.spec.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform::var.cloud_run_image",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/alloydb-permissions/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform::google_cloud_run_service.auth_issue_demo.template.spec.containers.image",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/alloydb-permissions/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::var.backend_image",
+          "sink": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::google_cloud_run_v2_service.backend_east4.template.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::var.backend_image",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/cross-region-demo/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::google_cloud_run_v2_service.backend_east4.template.containers.image",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/cross-region-demo/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::var.backend_image",
+          "sink": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::google_cloud_run_v2_service.backend.template.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::var.backend_image",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/cross-region-demo/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::google_cloud_run_v2_service.backend.template.containers.image",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/cross-region-demo/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::var.backend_image",
+          "sink": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::google_cloud_run_v2_service.backend_europe_west1.template.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::var.backend_image",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/cross-region-demo/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::google_cloud_run_v2_service.backend_europe_west1.template.containers.image",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/cross-region-demo/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::var.frontend_image",
+          "sink": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::google_cloud_run_v2_service.frontend.template.containers.image",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::var.frontend_image",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/cross-region-demo/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform::google_cloud_run_v2_service.frontend.template.containers.image",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/cross-region-demo/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.cross-region-demo.terraform"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        },
+        {
+          "kind": "provider_config"
+        }
+      ],
+      "source_node_count": 34,
+      "sink_node_count": 47,
+      "reachable": true,
+      "path_count": 13,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 13
+        },
+        "sink": {
+          "provider_config": 13
+        }
+      },
+      "paths": [
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.high_complexity::var.project",
+          "sink": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.high_complexity::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.high_complexity::var.project",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/other/train-to-cloud-city/terraform/high_complexity/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.high_complexity"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.high_complexity::provider.google",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/other/train-to-cloud-city/terraform/high_complexity/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.high_complexity"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.medium_complexity::var.project",
+          "sink": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.medium_complexity::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.medium_complexity::var.project",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/other/train-to-cloud-city/terraform/medium_complexity/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.medium_complexity"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.medium_complexity::provider.google",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/other/train-to-cloud-city/terraform/medium_complexity/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.medium_complexity"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.low_complexity::var.project",
+          "sink": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.low_complexity::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.low_complexity::var.project",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/other/train-to-cloud-city/terraform/low_complexity/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.low_complexity"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.low_complexity::provider.google",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/other/train-to-cloud-city/terraform/low_complexity/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.other.train-to-cloud-city.terraform.low_complexity"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::var.staging_project_id",
+          "sink": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::var.staging_project_id",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/build_triggers.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/providers.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::var.prod_project_id",
+          "sink": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::var.prod_project_id",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/build_triggers.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/providers.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::var.repository_owner",
+          "sink": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::provider.github",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::var.repository_owner",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/github.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform::provider.github",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/github.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform.dev::var.dev_project_id",
+          "sink": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform.dev::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform.dev::var.dev_project_id",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/dev/apis.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform.dev"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform.dev::provider.google",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/ai-ml/agent-factory-antigravity-nano-banana-pro/slides-agent-demo/deployment/terraform/dev/providers.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.ai-ml.agent-factory-antigravity-nano-banana-pro.slides-agent-demo.deployment.terraform.dev"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.app-dev.github-actions-wif-cloudrun::var.project_id",
+          "sink": "GoogleCloudPlatform__devrel-demos.app-dev.github-actions-wif-cloudrun::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.app-dev.github-actions-wif-cloudrun::var.project_id",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/app-dev/github-actions-wif-cloudrun/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.app-dev.github-actions-wif-cloudrun"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.app-dev.github-actions-wif-cloudrun::provider.google",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/app-dev/github-actions-wif-cloudrun/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.app-dev.github-actions-wif-cloudrun"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.security.model-armor.integration-setup-terraform::var.project_id",
+          "sink": "GoogleCloudPlatform__devrel-demos.security.model-armor.integration-setup-terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.security.model-armor.integration-setup-terraform::var.project_id",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/security/model-armor/integration-setup-terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.security.model-armor.integration-setup-terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.security.model-armor.integration-setup-terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/security/model-armor/integration-setup-terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.security.model-armor.integration-setup-terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.data-analytics.governance-context.terraform::var.project_id",
+          "sink": "GoogleCloudPlatform__devrel-demos.data-analytics.governance-context.terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.data-analytics.governance-context.terraform::var.project_id",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/data-analytics/governance-context/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.data-analytics.governance-context.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.data-analytics.governance-context.terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/data-analytics/governance-context/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.data-analytics.governance-context.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.data-analytics.governance-context.terraform::var.region",
+          "sink": "GoogleCloudPlatform__devrel-demos.data-analytics.governance-context.terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.data-analytics.governance-context.terraform::var.region",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/data-analytics/governance-context/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.data-analytics.governance-context.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.data-analytics.governance-context.terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/data-analytics/governance-context/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.data-analytics.governance-context.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform::var.project_id",
+          "sink": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform::var.project_id",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/alloydb-permissions/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/alloydb-permissions/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-permissions.terraform"
+            }
+          ]
+        },
+        {
+          "source": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-management-function.terraform::var.project_id",
+          "sink": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-management-function.terraform::provider.google",
+          "nodes": [
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-management-function.terraform::var.project_id",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/alloydb-management-function/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-management-function.terraform"
+            },
+            {
+              "id": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-management-function.terraform::provider.google",
+              "source_file": "GoogleCloudPlatform__devrel-demos_extract_dycv68ig/GoogleCloudPlatform__devrel-demos/infrastructure/alloydb-management-function/terraform/main.tf",
+              "module_path": "GoogleCloudPlatform__devrel-demos.infrastructure.alloydb-management-function.terraform"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 1676,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 33,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 2,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "file_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external|http)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:count|for_each)$"
+        },
+        {
+          "kind": "module_input",
+          "id_regex": "\\.(?:count|for_each)$"
+        }
+      ],
+      "source_node_count": 1,
+      "sink_node_count": 44,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "id_regex": "var\\.[^.]*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)[^.]*$"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:aws_secretsmanager_secret_version|aws_ssm_parameter|azurerm_key_vault_secret|google_secret_manager_secret_version|vault_generic_secret|vault_kv_secret_v2|kubernetes_secret)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external)\\..*\\.(?:outputs|result)\\..*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "(?:random_password|tls_private_key|aws_iam_access_key)\\.[^.]+\\.(?:result|private_key_pem|private_key_openssh|secret|encrypted_secret)$"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        }
+      ],
+      "source_node_count": 4,
+      "sink_node_count": 10,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1",
+    "2.2"
+  ]
+}

@@ -1,8 +1,0 @@
-{
-  "id": "001",
-  "queryName": "Terraform data.external is used (sink candidate)",
-  "severity": "INFO",
-  "category": "INFO",
-  "descriptionText": "Detects Terraform data.external usage. data.external can execute external programs and becomes a candidate sink for injection-style issues when combined with untrusted input.",
-  "platform": "Terraform"
-}

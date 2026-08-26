@@ -1,0 +1,795 @@
+{
+  "metadata": {
+    "node_count": 50,
+    "edge_count": 49
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application.eb_app",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "eb_app",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application.eb_app.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application.eb_app.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "description",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application.eb_app.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "eb_app_version",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.application",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "application",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "bucket",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "key",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "eb_env",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.application",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "application",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.cname_prefix",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "cname_prefix",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.setting",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "setting",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.setting.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.setting.namespace",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "namespace",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.setting.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.solution_stack_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "solution_stack_name",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.tier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "tier",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.version_label",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "version_label",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "eb_app_bucket",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "bucket",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "aws_s3_bucket.eb_app_bucket.id",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.server_side_encryption_configuration",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "server_side_encryption_configuration",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.server_side_encryption_configuration.rule",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "rule",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.server_side_encryption_configuration.rule.apply_server_side_encryption_by_default",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "apply_server_side_encryption_by_default",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.server_side_encryption_configuration.rule.apply_server_side_encryption_by_default.sse_algorithm",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "sse_algorithm",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.versioning",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "versioning",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.versioning.enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "enabled",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "eb_app_package",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "bucket",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "aws_s3_bucket_object.eb_app_package.id",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package.key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "key",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package.source",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "source",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_public_access_block.bucket_access",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "bucket_access",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_public_access_block.bucket_access.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_public_access_block.bucket_access.bucket",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "bucket",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_public_access_block.bucket_access.restrict_public_buckets",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "restrict_public_buckets",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "aws",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::terraform.required_providers.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "aws",
+      "metadata": {}
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::var.bucket_key",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "var.bucket_key",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::var.region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "var.region",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::var.resource_prefix",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "var.resource_prefix",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": null
+      }
+    },
+    {
+      "id": "aws__aws-xray-sdk-go.terraform::var.source_path",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "aws__aws-xray-sdk-go.terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+      "detail": "var.source_path",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application.eb_app.__is_block__",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application.eb_app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application.eb_app.description",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application.eb_app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application.eb_app.name",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application.eb_app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application.eb_app.name",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.application",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application.eb_app.name",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.application",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.__is_block__",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.application",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.bucket",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.key",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.name",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.name",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.version_label",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.__is_block__",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.application",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.cname_prefix",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.name",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.setting",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.setting.name",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.setting.namespace",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.setting.value",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.solution_stack_name",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.tier",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.version_label",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.__is_block__",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.bucket",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.id",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.id",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.id",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_public_access_block.bucket_access.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.server_side_encryption_configuration",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.server_side_encryption_configuration.rule",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.server_side_encryption_configuration.rule.apply_server_side_encryption_by_default",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.server_side_encryption_configuration.rule.apply_server_side_encryption_by_default.sse_algorithm",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.versioning",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.versioning.enabled",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package.__is_block__",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package.bucket",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package.id",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.key",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package.key",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package.source",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_public_access_block.bucket_access.__is_block__",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_public_access_block.bucket_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_public_access_block.bucket_access.bucket",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_public_access_block.bucket_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_public_access_block.bucket_access.restrict_public_buckets",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_public_access_block.bucket_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::var.bucket_key",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package.key",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::var.region",
+      "target": "aws__aws-xray-sdk-go.terraform::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::var.resource_prefix",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application.eb_app.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::var.resource_prefix",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_application_version.eb_app_version.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::var.resource_prefix",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.cname_prefix",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::var.resource_prefix",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_elastic_beanstalk_environment.eb_env.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::var.resource_prefix",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket.eb_app_bucket.bucket",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "aws__aws-xray-sdk-go.terraform::var.source_path",
+      "target": "aws__aws-xray-sdk-go.terraform::aws_s3_bucket_object.eb_app_package.source",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "aws__aws-xray-sdk-go.terraform": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/eb.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/aws__aws-xray-sdk-go_extract_azwnu30s/aws__aws-xray-sdk-go/terraform/variables.tf"
+      ],
+      "variables": [
+        "bucket_key",
+        "region",
+        "resource_prefix",
+        "source_path"
+      ],
+      "outputs": [],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

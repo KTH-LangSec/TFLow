@@ -1,0 +1,1174 @@
+{
+  "metadata": {
+    "node_count": 81,
+    "edge_count": 57
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/.terraform/modules/modules.json",
+    "Remote module source not resolved: terraform-redhat/rosa-hcp/rhcs (module key hcp)",
+    "Remote module source not resolved: terraform-redhat/rosa-hcp/rhcs//modules/vpc (module key vpc)"
+  ],
+  "nodes": [
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_policy.csi_driver_s3_express_policy",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "csi_driver_s3_express_policy",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_policy.csi_driver_s3_express_policy.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_policy.csi_driver_s3_express_policy.arn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "aws_iam_policy.csi_driver_s3_express_policy.arn",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_policy.csi_driver_s3_express_policy.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_policy.csi_driver_s3_express_policy.policy",
+      "kind": "policy_artifact",
+      "semantic_role": "artifact",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "policy",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "csi_driver_irsa",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa.assume_role_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "assume_role_policy",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_express_full_access",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "csi_driver_s3_express_full_access",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_express_full_access.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_express_full_access.policy_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "policy_arn",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_express_full_access.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "role",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_full_access",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "csi_driver_s3_full_access",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_full_access.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_full_access.policy_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "policy_arn",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_full_access.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "role",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "ecr_readonly_worker_attachment",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment.policy_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "policy_arn",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "role",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "openshift_credentials",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "aws_secretsmanager_secret.openshift_credentials.id",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials.recovery_window_in_days",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "recovery_window_in_days",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "secret_version",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version.secret_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "secret_id",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version.secret_string",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "secret_string",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::data.aws_caller_identity.current",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "current",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::data.aws_caller_identity.current.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::data.aws_caller_identity.current.account_id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "data.aws_caller_identity.current.account_id",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "module.hcp",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.aws_availability_zones",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "aws_availability_zones",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.aws_billing_account_id",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "aws_billing_account_id",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.aws_subnet_ids",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "aws_subnet_ids",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.cluster_admin_password",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "module.hcp.cluster_admin_password",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.cluster_admin_username",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "module.hcp.cluster_admin_username",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.cluster_api_url",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "module.hcp.cluster_api_url",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.cluster_name",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "cluster_name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.compute_machine_type",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "compute_machine_type",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.create_account_roles",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "create_account_roles",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.create_admin_user",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "create_admin_user",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.create_oidc",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "create_oidc",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.create_operator_roles",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "create_operator_roles",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.ec2_metadata_http_tokens",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "ec2_metadata_http_tokens",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.machine_cidr",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "machine_cidr",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.oidc_endpoint_url",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "module.hcp.oidc_endpoint_url",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.openshift_version",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "openshift_version",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.replicas",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "replicas",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.source",
+      "kind": "module_source",
+      "semantic_role": "artifact",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "hcp",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc.availability_zones",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "module.vpc.availability_zones",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc.availability_zones_count",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "availability_zones_count",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc.cidr_block",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "module.vpc.cidr_block",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc.name_prefix",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "name_prefix",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc.private_subnets",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "module.vpc.private_subnets",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc.public_subnets",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "module.vpc.public_subnets",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc.source",
+      "kind": "module_source",
+      "semantic_role": "artifact",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "vpc",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "aws",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::provider.rhcs",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "rhcs",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform.backend.s3",
+      "kind": "backend_config",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "s3",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform.required_providers.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "aws",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform.required_providers.rhcs",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "rhcs",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform_data.cluster_creation_time",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "cluster_creation_time",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform_data.cluster_creation_time.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform_data.cluster_creation_time.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform_data.cluster_creation_time.input",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "input",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform_data.cluster_creation_time.lifecycle[0]",
+      "kind": "lifecycle",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "0",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.aws_region",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "var.aws_region",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.billing_account_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "var.billing_account_id",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.cluster_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "var.cluster_name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.compute_machine_type",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "var.compute_machine_type",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.openshift_version",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "var.openshift_version",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.replicas",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "var.replicas",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "number"
+      }
+    },
+    {
+      "id": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.rhcs_token",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+      "detail": "var.rhcs_token",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_policy.csi_driver_s3_express_policy.__is_block__",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_policy.csi_driver_s3_express_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_policy.csi_driver_s3_express_policy.arn",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_express_full_access.policy_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_policy.csi_driver_s3_express_policy.name",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_policy.csi_driver_s3_express_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_policy.csi_driver_s3_express_policy.policy",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_policy.csi_driver_s3_express_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa.__is_block__",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa.assume_role_policy",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa.name",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa.name",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_express_full_access.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa.name",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_full_access.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_express_full_access.__is_block__",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_express_full_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_express_full_access.policy_arn",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_express_full_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_express_full_access.role",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_express_full_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_full_access.__is_block__",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_full_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_full_access.policy_arn",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_full_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_full_access.role",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.csi_driver_s3_full_access",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment.__is_block__",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment.depends_on",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment.policy_arn",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment.role",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials.__comments__",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials.__comments__.value",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials.__is_block__",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials.id",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version.secret_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials.name",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials.recovery_window_in_days",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version.__is_block__",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version.secret_id",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version.secret_string",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::data.aws_caller_identity.current.__is_block__",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::data.aws_caller_identity.current",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::data.aws_caller_identity.current.account_id",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa.assume_role_policy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform_data.cluster_creation_time.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.cluster_admin_password",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version.secret_string",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.cluster_admin_username",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version.secret_string",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.cluster_api_url",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret_version.secret_version.secret_string",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.oidc_endpoint_url",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa.assume_role_policy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.source",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp",
+      "kind": "module-source",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc.availability_zones",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.aws_availability_zones",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc.cidr_block",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.machine_cidr",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc.private_subnets",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.aws_subnet_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc.public_subnets",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.aws_subnet_ids",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc.source",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc",
+      "kind": "module-source",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform_data.cluster_creation_time.__is_block__",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform_data.cluster_creation_time",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform_data.cluster_creation_time.depends_on",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform_data.cluster_creation_time",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform_data.cluster_creation_time.input",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::terraform_data.cluster_creation_time",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.aws_region",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::provider.aws",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.billing_account_id",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.aws_billing_account_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.cluster_name",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_policy.csi_driver_s3_express_policy.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.cluster_name",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role.csi_driver_irsa.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.cluster_name",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_iam_role_policy_attachment.ecr_readonly_worker_attachment.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.cluster_name",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::aws_secretsmanager_secret.openshift_credentials.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.cluster_name",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.cluster_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.cluster_name",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.vpc.name_prefix",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.compute_machine_type",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.compute_machine_type",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.openshift_version",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.openshift_version",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.replicas",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::module.hcp.replicas",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::var.rhcs_token",
+      "target": "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa::provider.rhcs",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "awslabs__mountpoint-s3-csi-driver.tests.e2e-kubernetes.rosa": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/variables.tf"
+      ],
+      "variables": [
+        "aws_region",
+        "billing_account_id",
+        "cluster_name",
+        "compute_machine_type",
+        "openshift_version",
+        "replicas",
+        "rhcs_token"
+      ],
+      "outputs": [],
+      "module_calls": [
+        {
+          "label": "hcp",
+          "source": "terraform-redhat/rosa-hcp/rhcs",
+          "args": [
+            "aws_availability_zones",
+            "aws_billing_account_id",
+            "aws_subnet_ids",
+            "cluster_name",
+            "compute_machine_type",
+            "create_account_roles",
+            "create_admin_user",
+            "create_oidc",
+            "create_operator_roles",
+            "ec2_metadata_http_tokens",
+            "machine_cidr",
+            "openshift_version",
+            "replicas"
+          ],
+          "module_path": "module.hcp",
+          "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf"
+        },
+        {
+          "label": "vpc",
+          "source": "terraform-redhat/rosa-hcp/rhcs//modules/vpc",
+          "args": [
+            "availability_zones_count",
+            "name_prefix"
+          ],
+          "module_path": "module.vpc",
+          "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__mountpoint-s3-csi-driver_extract_toe4xv26/awslabs__mountpoint-s3-csi-driver/tests/e2e-kubernetes/rosa/main.tf"
+        }
+      ],
+      "parse_errors": []
+    }
+  }
+}

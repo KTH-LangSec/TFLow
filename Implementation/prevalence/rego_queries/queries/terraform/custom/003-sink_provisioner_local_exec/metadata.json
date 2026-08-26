@@ -1,8 +1,0 @@
-{
-  "id": "003",
-  "queryName": "Terraform local-exec provisioner is used (sink candidate)",
-  "severity": "INFO",
-  "category": "INFO",
-  "descriptionText": "Detects local-exec provisioner usage. local-exec runs commands on the machine executing Terraform; it is a primary injection sink when command strings include variable/resource outputs.",
-  "platform": "Terraform"
-}

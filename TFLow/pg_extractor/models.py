@@ -15,6 +15,7 @@ class Node:
     module_path: str
     source_file: Optional[str] = None
     detail: Optional[str] = None
+    metadata: Dict[str, Any] = field(default_factory=dict)
 
 
 @dataclass(frozen=True)

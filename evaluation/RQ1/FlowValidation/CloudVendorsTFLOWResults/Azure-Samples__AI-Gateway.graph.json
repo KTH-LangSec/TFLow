@@ -1,0 +1,2942 @@
+{
+  "metadata": {
+    "node_count": 188,
+    "edge_count": 189
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::__semantic_source__.file.6f2d16632d67",
+      "kind": "file_input",
+      "semantic_role": "artifact",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "file",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "ai-project",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.body",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "body",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.body.properties",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "properties",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.identity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "identity",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.identity.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.parent_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "parent_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "ai-services",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "body",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.kind",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "kind",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.properties",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "properties",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.properties.allowProjectManagement",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "allowProjectManagement",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.properties.customSubDomainName",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "customSubDomainName",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.properties.disableLocalAuth",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "disableLocalAuth",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.properties.publicNetworkAccess",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "publicNetworkAccess",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.sku.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.identity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "identity",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.identity.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.parent_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "parent_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "apim-backend",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "apim-backend-pool-openai",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "body",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body.properties",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "properties",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body.properties.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "description",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body.properties.pool",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "pool",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body.properties.pool.services",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "services",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body.properties.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.parent_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "parent_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.schema_validation_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "schema_validation_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "body",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "properties",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "circuitBreaker",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "rules",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.acceptRetryAfter",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "acceptRetryAfter",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "failureCondition",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition.count",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "count",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition.errorReasons",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "errorReasons",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition.interval",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "interval",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition.statusCodeRanges",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "statusCodeRanges",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition.statusCodeRanges.max",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "max",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition.statusCodeRanges.min",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "min",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.tripDuration",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "tripDuration",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "description",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.protocol",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "protocol",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.url",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "url",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.parent_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "parent_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "apim",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.gateway_url",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/output.tf",
+      "detail": "azurerm_api_management.apim.gateway_url",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "azurerm_api_management.apim.id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.identity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "identity",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.identity.0.principal_id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "azurerm_api_management.apim.identity.0.principal_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.identity.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.public_network_access_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "public_network_access_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.publisher_email",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "publisher_email",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.publisher_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "publisher_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.sku_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "sku_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.virtual_network_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "virtual_network_type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "apim-api-openai",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.api_management_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "api_management_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.api_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "api_type",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "description",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.display_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "display_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "azurerm_api_management_api.apim-api-openai.id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.import",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "import",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.import.content_format",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "content_format",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.import.content_value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "content_value",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "path",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.protocols",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "protocols",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.revision",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "revision",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.service_url",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "service_url",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.subscription_key_parameter_names",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "subscription_key_parameter_names",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.subscription_key_parameter_names.header",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "header",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.subscription_key_parameter_names.query",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "query",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.subscription_required",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "subscription_required",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "apim-openai-policy-openai",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.api_management_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "api_management_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.api_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "api_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.xml_content",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "xml_content",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "apim-api-subscription-openai",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.allow_tracing",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "allow_tracing",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.api_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "api_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.api_management_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "api_management_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.display_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "display_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.primary_key",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/output.tf",
+      "detail": "azurerm_api_management_subscription.apim-api-subscription-openai.primary_key",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.state",
+      "kind": "tfstate_input",
+      "semantic_role": "artifact",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "state",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "gpt-4o",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.cognitive_account_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "cognitive_account_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.model",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "model",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.model.format",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "format",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.model.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.model.version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "version",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.sku.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.sku.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.sku.capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "capacity",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.sku.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "rg",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "azurerm_resource_group.rg.id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "Azure-AI-Project-Manager",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.principal_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "principal_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.role_definition_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "role_definition_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.scope",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "scope",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "Cognitive-Services-User",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.for_each",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "for_each",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.principal_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "principal_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.role_definition_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "role_definition_name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.scope",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "scope",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::data.azurerm_client_config.current",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "current",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::data.azurerm_client_config.current.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::data.azurerm_client_config.current.object_id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "data.azurerm_client_config.current.object_id",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.key",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "each.key",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.value.location",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "each.value.location",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.value.name",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "each.value.name",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::output.apim_resource_gateway_url",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/output.tf",
+      "detail": "apim_resource_gateway_url",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::output.apim_subscription_key",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/output.tf",
+      "detail": "apim_subscription_key",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::provider.azapi",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/providers.tf",
+      "detail": "azapi",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::provider.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/providers.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::provider.azurerm.resource_group",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/providers.tf",
+      "detail": "resource_group",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::provider.azurerm.resource_group.prevent_deletion_if_contains_resources",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/providers.tf",
+      "detail": "prevent_deletion_if_contains_resources",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::provider.random",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/providers.tf",
+      "detail": "random",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "random",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.length",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "length",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.lower",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "lower",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.result",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "random_string.random.result",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.special",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "special",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.upper",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "upper",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/providers.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::terraform.required_providers.azapi",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/providers.tf",
+      "detail": "azapi",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::terraform.required_providers.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/providers.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::terraform.required_providers.random",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/providers.tf",
+      "detail": "random",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.aiservices_backend_pool_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/variables.tf",
+      "detail": "aiservices_backend_pool_name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.aiservices_config",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "var.aiservices_config",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": null
+      }
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.aiservices_sku",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/variables.tf",
+      "detail": "aiservices_sku",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.apim_resource_location",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/variables.tf",
+      "detail": "apim_resource_location",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.apim_resource_location.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/variables.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.apim_resource_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "var.apim_resource_name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.apim_sku",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/variables.tf",
+      "detail": "apim_sku",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.model_api_spec_url",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "var.model_api_spec_url",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.model_api_version",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/variables.tf",
+      "detail": "model_api_version",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.model_capacity",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "var.model_capacity",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "number"
+      }
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.model_deployment_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "var.model_deployment_name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.model_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "var.model_name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.model_version",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "var.model_version",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.resource_group_location",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "var.resource_group_location",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.resource_group_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+      "detail": "var.resource_group_name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::__semantic_source__.file.6f2d16632d67",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.xml_content",
+      "kind": "file",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.body",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.body.properties",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.for_each",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.identity",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.identity.type",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.location",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.parent_id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.type",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.parent_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.url",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.cognitive_account_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.scope",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.scope",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.kind",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.properties",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.properties.allowProjectManagement",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.properties.customSubDomainName",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.properties.disableLocalAuth",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.properties.publicNetworkAccess",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.sku",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.sku.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.for_each",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.identity",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.identity.type",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.location",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.parent_id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.type",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body.properties.pool.services",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body.properties",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body.properties.description",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body.properties.pool",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body.properties.pool.services",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body.properties.type",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.xml_content",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.parent_id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.schema_validation_enabled",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.type",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.acceptRetryAfter",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition.count",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition.errorReasons",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition.interval",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition.statusCodeRanges",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition.statusCodeRanges.max",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.failureCondition.statusCodeRanges.min",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.circuitBreaker.rules.tripDuration",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.description",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.protocol",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.url",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.for_each",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.parent_id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.type",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.__comments__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.__comments__.value",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.gateway_url",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::output.apim_resource_gateway_url",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.parent_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.parent_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.identity",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.identity.0.principal_id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.principal_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.identity.type",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.location",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.api_management_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.api_management_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.public_network_access_enabled",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.publisher_email",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.publisher_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.resource_group_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.sku_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.virtual_network_type",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.api_management_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.api_management_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.api_management_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.api_type",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.description",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.display_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.api_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.import",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.import.content_format",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.import.content_value",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.api_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.path",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.protocols",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.resource_group_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.resource_group_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.revision",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.service_url",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.subscription_key_parameter_names",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.subscription_key_parameter_names.header",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.subscription_key_parameter_names.query",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.subscription_required",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.api_management_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.api_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.resource_group_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai.xml_content",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api_policy.apim-openai-policy-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.allow_tracing",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.api_id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.api_management_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.display_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.primary_key",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::output.apim_subscription_key",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.resource_group_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.state",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.cognitive_account_id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.for_each",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.model",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.model.format",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.model.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.model.version",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.sku",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.sku.__comments__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.sku.__comments__.value",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.sku.capacity",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.sku.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.parent_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.location",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.location",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_subscription.apim-api-subscription-openai.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.for_each",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.principal_id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.role_definition_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.scope",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.for_each",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.principal_id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.role_definition_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.scope",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::data.azurerm_client_config.current.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::data.azurerm_client_config.current",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::data.azurerm_client_config.current.object_id",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.principal_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.key",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.key",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.parent_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.key",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.body.properties.url",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.key",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.key",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.cognitive_account_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.key",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.scope",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.key",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.scope",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.value.location",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.value.location",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.value.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.properties.customSubDomainName",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::each.value.name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.__is_block__",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.length",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.lower",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.result",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.body.properties.customSubDomainName",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.result",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.result",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.special",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random.upper",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::random_string.random",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.aiservices_config",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-project.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.aiservices_config",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.ai-services.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.aiservices_config",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend-pool-openai.body.properties.pool.services",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.aiservices_config",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azapi_resource.apim-backend.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.aiservices_config",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.aiservices_config",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Azure-AI-Project-Manager.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.aiservices_config",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_role_assignment.Cognitive-Services-User.for_each",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.apim_resource_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management.apim.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.model_api_spec_url",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_api_management_api.apim-api-openai.import.content_value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.model_capacity",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.sku.capacity",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.model_deployment_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.model_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.model.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.model_version",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_cognitive_deployment.gpt-4o.model.version",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.resource_group_location",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::var.resource_group_name",
+      "target": "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf::azurerm_resource_group.rg.name",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "Azure-Samples__AI-Gateway.labs.backend-pool-load-balancing-tf": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/main.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/output.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/providers.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/Azure-Samples__AI-Gateway_extract_f3cz23e6/Azure-Samples__AI-Gateway/labs/backend-pool-load-balancing-tf/variables.tf"
+      ],
+      "variables": [
+        "aiservices_backend_pool_name",
+        "aiservices_config",
+        "aiservices_sku",
+        "apim_resource_location",
+        "apim_resource_name",
+        "apim_sku",
+        "model_api_spec_url",
+        "model_api_version",
+        "model_capacity",
+        "model_deployment_name",
+        "model_name",
+        "model_version",
+        "resource_group_location",
+        "resource_group_name"
+      ],
+      "outputs": [
+        "apim_resource_gateway_url",
+        "apim_subscription_key"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

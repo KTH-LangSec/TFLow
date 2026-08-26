@@ -1,0 +1,100 @@
+{
+  "app_id": "GoogleCloudPlatform__professional-services",
+  "reachability_summary": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/results/GoogleCloudPlatform__professional-services.graph.reachability.json",
+  "totals": {
+    "source_node_count": 1269,
+    "sink_node_count": 8357
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 416,
+      "sink_node_count": 351,
+      "reachable": true,
+      "path_count": 38,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 38
+        },
+        "sink": {
+          "attribute": 38
+        }
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 416,
+      "sink_node_count": 163,
+      "reachable": true,
+      "path_count": 67,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 65,
+          "file_input": 2
+        },
+        "sink": {
+          "provider_config": 67
+        }
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 0,
+      "sink_node_count": 7478,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 375,
+      "sink_node_count": 14,
+      "reachable": true,
+      "path_count": 9,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 9
+        },
+        "sink": {
+          "local_exec": 9
+        }
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 0,
+      "sink_node_count": 18,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 41,
+      "sink_node_count": 160,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 21,
+      "sink_node_count": 173,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    }
+  ]
+}

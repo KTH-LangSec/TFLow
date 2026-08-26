@@ -1,0 +1,514 @@
+{
+  "metadata": {
+    "generated_at": "2026-08-11T15:27:28.375061+00:00",
+    "node_count": 2309,
+    "edge_count": 2446
+  },
+  "config_path": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/source-sink-pairs.jsonc",
+  "subclasses": [
+    {
+      "id": "2.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:ami|ami_id|image|image_id|source_image_id|role|role_arn|iam_instance_profile|service_account|service_account_id|principal|principals|permission|permissions|actions|cidr_blocks|ipv6_cidr_blocks|source_ranges|source_ips|ingress|egress|security_group_ids|vpc_security_group_ids|network|network_id|subnet_id|subnet_ids|publicly_accessible|public_network_access_enabled|associate_public_ip_address|force_destroy)$"
+        }
+      ],
+      "source_node_count": 10,
+      "sink_node_count": 63,
+      "reachable": true,
+      "path_count": 8,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 8
+        },
+        "sink": {
+          "attribute": 8
+        }
+      },
+      "paths": [
+        {
+          "source": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+          "sink": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.bedrock_permissions.role",
+          "nodes": [
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.var.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/bedrock-agentcore-policy.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role.bedrock_agentcore_role.name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.bedrock_permissions.role",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            }
+          ]
+        },
+        {
+          "source": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+          "sink": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.bedrock_services_permissions.role",
+          "nodes": [
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.var.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/bedrock-agentcore-policy.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role.bedrock_agentcore_role.name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.bedrock_services_permissions.role",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            }
+          ]
+        },
+        {
+          "source": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+          "sink": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.ecr_permissions.role",
+          "nodes": [
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.var.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/bedrock-agentcore-policy.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role.bedrock_agentcore_role.name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.ecr_permissions.role",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            }
+          ]
+        },
+        {
+          "source": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+          "sink": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.config_permissions.role",
+          "nodes": [
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.var.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/bedrock-agentcore-policy.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role.bedrock_agentcore_role.name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.config_permissions.role",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            }
+          ]
+        },
+        {
+          "source": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+          "sink": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.logging_permissions.role",
+          "nodes": [
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.var.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/bedrock-agentcore-policy.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role.bedrock_agentcore_role.name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.logging_permissions.role",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            }
+          ]
+        },
+        {
+          "source": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+          "sink": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.agentcore_permissions.role",
+          "nodes": [
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.var.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/bedrock-agentcore-policy.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role.bedrock_agentcore_role.name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.agentcore_permissions.role",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            }
+          ]
+        },
+        {
+          "source": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+          "sink": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.monitoring_permissions.role",
+          "nodes": [
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.bedrock_role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.var.role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/bedrock-agentcore-policy.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role.bedrock_agentcore_role.name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role.aws_iam_role_policy_attachment.monitoring_permissions.role",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/agentcore-iam-role/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.bedrock_role"
+            }
+          ]
+        },
+        {
+          "source": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.kb_stack_name",
+          "sink": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.kb_stack.module.knowledge_base.aws_iam_role_policy.bedrock_kb_sample_kb_model.role",
+          "nodes": [
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::var.kb_stack_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.kb_stack.name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.kb_stack.var.name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/kb-stack/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.kb_stack"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.kb_stack.aws_iam_role.bedrock_role.name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/kb-stack/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.kb_stack"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.kb_stack.module.knowledge_base.bedrock_role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/kb-stack/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.kb_stack"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.kb_stack.module.knowledge_base.var.bedrock_role_name",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/knowledge-base/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.kb_stack.module.knowledge_base"
+            },
+            {
+              "id": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.kb_stack.module.knowledge_base.aws_iam_role_policy.bedrock_kb_sample_kb_model.role",
+              "source_file": "awslabs__agentcore-samples_extract_or8anzhi/awslabs__agentcore-samples/05-blueprints/end-to-end-customer-service-agent/infra/modules/knowledge-base/main.tf",
+              "module_path": "awslabs__agentcore-samples.05-blueprints.end-to-end-customer-service-agent.infra::module.kb_stack.module.knowledge_base"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "sources": [
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "file_input"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "backend_config"
+        },
+        {
+          "kind": "provider_config"
+        }
+      ],
+      "source_node_count": 10,
+      "sink_node_count": 29,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "2.3",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "attribute",
+          "id_regex": "data\\.terraform_remote_state\\..*\\.outputs\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute"
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 1347,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.1",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.terraform_remote_state\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        },
+        {
+          "kind": "variable",
+          "is_root_input": true,
+          "has_default": false,
+          "has_validation": false
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "local_exec"
+        },
+        {
+          "kind": "remote_exec"
+        }
+      ],
+      "source_node_count": 5,
+      "sink_node_count": 9,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.2",
+      "sources": [
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "templatefile"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "terraform_data\\."
+        },
+        {
+          "kind": "custom_data"
+        },
+        {
+          "kind": "null_resource_triggers"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "source_node_count": 0,
+      "sink_node_count": 9,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "3.3",
+      "sources": [
+        {
+          "kind": "file_input"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external|http)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.external\\."
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "attribute",
+          "id_regex": "\\.(?:count|for_each)$"
+        },
+        {
+          "kind": "module_input",
+          "id_regex": "\\.(?:count|for_each)$"
+        }
+      ],
+      "source_node_count": 5,
+      "sink_node_count": 3,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    },
+    {
+      "id": "4.1",
+      "sources": [
+        {
+          "kind": "variable",
+          "id_regex": "var\\.[^.]*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)[^.]*$"
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:aws_secretsmanager_secret_version|aws_ssm_parameter|azurerm_key_vault_secret|google_secret_manager_secret_version|vault_generic_secret|vault_kv_secret_v2|kubernetes_secret)\\."
+        },
+        {
+          "kind": "data",
+          "id_regex": "data\\.(?:terraform_remote_state|external)\\..*\\.(?:outputs|result)\\..*?(?:secret|password|passwd|token|private_key|api_key|access_key|credential|connection_string)"
+        },
+        {
+          "kind": "resource",
+          "id_regex": "(?:random_password|tls_private_key|aws_iam_access_key)\\.[^.]+\\.(?:result|private_key_pem|private_key_openssh|secret|encrypted_secret)$"
+        }
+      ],
+      "sinks": [
+        {
+          "kind": "output"
+        }
+      ],
+      "source_node_count": 4,
+      "sink_node_count": 139,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      },
+      "paths": []
+    }
+  ],
+  "reachable_subclasses": [
+    "2.1"
+  ]
+}

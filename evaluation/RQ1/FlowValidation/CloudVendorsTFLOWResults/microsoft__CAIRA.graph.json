@@ -1,0 +1,3449 @@
+{
+  "metadata": {
+    "node_count": 226,
+    "edge_count": 208
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/.terraform/modules/modules.json",
+    "Remote module source not resolved: Azure/avm-ptn-aiml-ai-foundry/azurerm (module key foundry)"
+  ],
+  "nodes": [
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "api",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.container_app_environment_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "container_app_environment_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.identity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "identity",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.identity.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "ingress",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress.external_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "external_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress.target_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "target_port",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress.traffic_weight",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "traffic_weight",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress.traffic_weight.latest_revision",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "latest_revision",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress.traffic_weight.percentage",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "percentage",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress.transport",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "transport",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress[0].fqdn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/outputs.tf",
+      "detail": "azurerm_container_app.api.ingress[0].fqdn",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.revision_mode",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "revision_mode",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "template",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "container",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.cpu",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "cpu",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.dynamic.env",
+      "kind": "dynamic",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "env",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.dynamic.env.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.dynamic.env.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.image",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "image",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.memory",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "memory",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.max_replicas",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "max_replicas",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.min_replicas",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "min_replicas",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "frontend",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.container_app_environment_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "container_app_environment_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.identity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "identity",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.identity.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "ingress",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.dynamic.ip_security_restriction",
+      "kind": "dynamic",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "ip_security_restriction",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.dynamic.ip_security_restriction.action",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "action",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.dynamic.ip_security_restriction.description",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "description",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.dynamic.ip_security_restriction.ip_address_range",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "ip_address_range",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.dynamic.ip_security_restriction.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.external_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "external_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.target_port",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "target_port",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.traffic_weight",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "traffic_weight",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.traffic_weight.latest_revision",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "latest_revision",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.traffic_weight.percentage",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "percentage",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.transport",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "transport",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress[0].fqdn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/outputs.tf",
+      "detail": "azurerm_container_app.frontend.ingress[0].fqdn",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.revision_mode",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "revision_mode",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "template",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "container",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.cpu",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "cpu",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.dynamic.env",
+      "kind": "dynamic",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "env",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.dynamic.env.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.dynamic.env.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.image",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "image",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.memory",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "memory",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.max_replicas",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "max_replicas",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.min_replicas",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "min_replicas",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "this",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "azurerm_container_app_environment.this.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.log_analytics_workspace_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "log_analytics_workspace_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "this",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.admin_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "admin_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.login_server",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/outputs.tf",
+      "detail": "azurerm_container_registry.this.login_server",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "this",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "azurerm_log_analytics_workspace.this.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.retention_in_days",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "retention_in_days",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "this",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::ip_security_restriction.value",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "ip_security_restriction.value",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::local.api_env",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "local.api_env",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::local.frontend_env",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "local.frontend_env",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::local.name_prefix",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "local.name_prefix",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::output.api_fqdn",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/outputs.tf",
+      "detail": "api_fqdn",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::output.container_app_environment_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/outputs.tf",
+      "detail": "container_app_environment_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::output.container_registry_login_server",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/outputs.tf",
+      "detail": "container_registry_login_server",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::output.frontend_url",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/outputs.tf",
+      "detail": "frontend_url",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::output.resource_group_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/outputs.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::provider.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/versions.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "suffix",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix.length",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "length",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix.lower",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "lower",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix.numeric",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "numeric",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix.special",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "special",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix.upper",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "upper",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/versions.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::terraform.required_providers.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/versions.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::terraform.required_providers.random",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/versions.tf",
+      "detail": "random",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.agent_model",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/variables.tf",
+      "detail": "agent_model",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.api_env",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/variables.tf",
+      "detail": "api_env",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "map(string)"
+      }
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.api_image",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "var.api_image",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.azure_openai_endpoint",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/variables.tf",
+      "detail": "azure_openai_endpoint",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.frontend_allowed_cidrs",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "var.frontend_allowed_cidrs",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "list(string)"
+      }
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.frontend_env",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/variables.tf",
+      "detail": "frontend_env",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "map(string)"
+      }
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.frontend_image",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "var.frontend_image",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.location",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "var.location",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.project_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/variables.tf",
+      "detail": "project_name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.container-apps",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+      "detail": "var.tags",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "map(string)"
+      }
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "appinsights_connection",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "body",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "properties",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.authType",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "authType",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.category",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "category",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.credentials",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "credentials",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.credentials.key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.isSharedToAll",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "isSharedToAll",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.metadata",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "metadata",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.metadata.ApiType",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "ApiType",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.metadata.ResourceId",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "ResourceId",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.target",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "target",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.parent_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "parent_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.schema_validation_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "schema_validation_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "purge_ai_foundry",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.method",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "method",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.resource_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "resource_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.when",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "when",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "this",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.application_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "application_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.connection_string",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "azurerm_application_insights.this.connection_string",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "azurerm_application_insights.this.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.workspace_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "workspace_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "this",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "azurerm_log_analytics_workspace.this.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.retention_in_days",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "retention_in_days",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "this",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "azurerm_resource_group.this.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.tags",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::data.azurerm_client_config.current",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "current",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::data.azurerm_client_config.current.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::data.azurerm_client_config.current.subscription_id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "data.azurerm_client_config.current.subscription_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::local.avm_base_name",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "local.avm_base_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::local.base_name",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "local.base_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::local.gpt-5-mini",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "gpt-5-mini",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::local.model_deployments",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "local.model_deployments",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "module.foundry",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_foundry",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "ai_foundry",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_foundry_id",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "module.foundry.ai_foundry_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_foundry_name",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+      "detail": "module.foundry.ai_foundry_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_foundry_project_id[",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+      "detail": "module.foundry.ai_foundry_project_id[",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_foundry_project_name[",
+      "kind": "module_output",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+      "detail": "module.foundry.ai_foundry_project_name[",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_model_deployments",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "ai_model_deployments",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_projects",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "ai_projects",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.base_name",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "base_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.create_byor",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "create_byor",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.create_private_endpoints",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "create_private_endpoints",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.depends_on",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.diagnostic_settings",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "diagnostic_settings",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.enable_telemetry",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "enable_telemetry",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.location",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.resource_group_resource_id",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "resource_group_resource_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.source",
+      "kind": "module_source",
+      "semantic_role": "artifact",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "foundry",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.tags",
+      "kind": "module_input",
+      "semantic_role": "reference",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "tags",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::output.ai_foundry_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+      "detail": "ai_foundry_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::output.ai_foundry_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+      "detail": "ai_foundry_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::output.application_insights_connection_string",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+      "detail": "application_insights_connection_string",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::output.application_insights_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+      "detail": "application_insights_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::output.azure_openai_endpoint",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+      "detail": "azure_openai_endpoint",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::output.default_model_deployment",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+      "detail": "default_model_deployment",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::output.default_project_id",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+      "detail": "default_project_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::output.default_project_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+      "detail": "default_project_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::output.log_analytics_workspace_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+      "detail": "log_analytics_workspace_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::output.resource_group_name",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::provider.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/versions.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::provider.azurerm.cognitive_account",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/versions.tf",
+      "detail": "cognitive_account",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::provider.azurerm.cognitive_account.purge_soft_delete_on_destroy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/versions.tf",
+      "detail": "purge_soft_delete_on_destroy",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::provider.azurerm.resource_group",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/versions.tf",
+      "detail": "resource_group",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::provider.azurerm.resource_group.prevent_deletion_if_contains_resources",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/versions.tf",
+      "detail": "prevent_deletion_if_contains_resources",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/versions.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::terraform.required_providers.azapi",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/versions.tf",
+      "detail": "azapi",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::terraform.required_providers.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/versions.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::terraform.required_providers.time",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/versions.tf",
+      "detail": "time",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::time_sleep.wait_before_purge_foundry",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "wait_before_purge_foundry",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::time_sleep.wait_before_purge_foundry.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::time_sleep.wait_before_purge_foundry.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::time_sleep.wait_before_purge_foundry.destroy_duration",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "destroy_duration",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::var.enable_telemetry",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "var.enable_telemetry",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "bool"
+      }
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::var.location",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "var.location",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::var.project_name",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/variables.tf",
+      "detail": "project_name",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    },
+    {
+      "id": "microsoft__CAIRA.reference-architectures.iac.foundry::var.tags",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__CAIRA.reference-architectures.iac.foundry",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+      "detail": "var.tags",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": true,
+        "has_validation": false,
+        "declared_type": "map(string)"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.container_app_environment_id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.identity",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.identity.type",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress.external_enabled",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress.target_port",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress.traffic_weight",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress.traffic_weight.latest_revision",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress.traffic_weight.percentage",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress.transport",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.ingress[0].fqdn",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::output.api_fqdn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.resource_group_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.revision_mode",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.cpu",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.dynamic.env.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.dynamic.env.value",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.image",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.memory",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.max_replicas",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.min_replicas",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.container_app_environment_id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.identity",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.identity.type",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.dynamic.ip_security_restriction.action",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.dynamic.ip_security_restriction.description",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.dynamic.ip_security_restriction.ip_address_range",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.dynamic.ip_security_restriction.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.external_enabled",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.target_port",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.traffic_weight",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.traffic_weight.latest_revision",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.traffic_weight.percentage",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.transport",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress[0].fqdn",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::output.frontend_url",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.resource_group_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.revision_mode",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.cpu",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.dynamic.env.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.dynamic.env.value",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.image",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.memory",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.max_replicas",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.min_replicas",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.container_app_environment_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.container_app_environment_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.log_analytics_workspace_id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::output.container_app_environment_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.resource_group_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.admin_enabled",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.login_server",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::output.container_registry_login_server",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.resource_group_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.sku",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.log_analytics_workspace_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.resource_group_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.retention_in_days",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.sku",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::output.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::ip_security_restriction.value",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.dynamic.ip_security_restriction.ip_address_range",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::ip_security_restriction.value",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.dynamic.ip_security_restriction.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::local.api_env",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.dynamic.env",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::local.frontend_env",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.dynamic.env",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::local.name_prefix",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::local.name_prefix",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::local.name_prefix",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::local.name_prefix",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::local.name_prefix",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::local.name_prefix",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix.length",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix.lower",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix.numeric",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix.special",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix.upper",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.api_image",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.template.container.image",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.frontend_allowed_cidrs",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.ingress.dynamic.ip_security_restriction",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.frontend_image",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.template.container.image",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.api.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app.frontend.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_app_environment.this.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_container_registry.this.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_log_analytics_workspace.this.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.container-apps::var.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.container-apps::azurerm_resource_group.this.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.authType",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.category",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.credentials",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.credentials.key",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.isSharedToAll",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.metadata",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.metadata.ApiType",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.metadata.ResourceId",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.target",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.depends_on",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.parent_id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.schema_validation_enabled",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.type",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::time_sleep.wait_before_purge_foundry.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.method",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.resource_id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.type",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.when",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.application_type",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.connection_string",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.credentials.key",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.connection_string",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::output.application_insights_connection_string",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.metadata.ResourceId",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.properties.target",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.body.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::output.application_insights_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.resource_group_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.workspace_id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.workspace_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.diagnostic_settings",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::output.log_analytics_workspace_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.resource_group_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.retention_in_days",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.sku",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.resource_group_resource_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.resource_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::output.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::data.azurerm_client_config.current.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::data.azurerm_client_config.current",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::data.azurerm_client_config.current.subscription_id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.resource_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::local.avm_base_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.base_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::local.base_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.resource_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::local.base_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::local.base_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::local.base_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::local.base_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_foundry",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::local.model_deployments",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_model_deployments",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_foundry_id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource.appinsights_connection.parent_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_foundry_id",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::output.ai_foundry_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_foundry_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::output.ai_foundry_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_foundry_name",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::output.azure_openai_endpoint",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_foundry_project_id[",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::output.default_project_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.ai_foundry_project_name[",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::output.default_project_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.source",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry",
+      "kind": "module-source",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::time_sleep.wait_before_purge_foundry",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::time_sleep.wait_before_purge_foundry.__is_block__",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::time_sleep.wait_before_purge_foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::time_sleep.wait_before_purge_foundry.depends_on",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::time_sleep.wait_before_purge_foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::time_sleep.wait_before_purge_foundry.destroy_duration",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::time_sleep.wait_before_purge_foundry",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::var.enable_telemetry",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.enable_telemetry",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::var.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azapi_resource_action.purge_ai_foundry.resource_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::var.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::var.location",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::var.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_application_insights.this.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::var.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_log_analytics_workspace.this.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::var.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::azurerm_resource_group.this.tags",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__CAIRA.reference-architectures.iac.foundry::var.tags",
+      "target": "microsoft__CAIRA.reference-architectures.iac.foundry::module.foundry.tags",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "microsoft__CAIRA.reference-architectures.iac.container-apps": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/main.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/outputs.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/variables.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/container-apps/versions.tf"
+      ],
+      "variables": [
+        "agent_model",
+        "api_env",
+        "api_image",
+        "azure_openai_endpoint",
+        "frontend_allowed_cidrs",
+        "frontend_env",
+        "frontend_image",
+        "location",
+        "project_name",
+        "tags"
+      ],
+      "outputs": [
+        "api_fqdn",
+        "container_app_environment_name",
+        "container_registry_login_server",
+        "frontend_url",
+        "resource_group_name"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    },
+    "microsoft__CAIRA.reference-architectures.iac.foundry": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/outputs.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/variables.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/versions.tf"
+      ],
+      "variables": [
+        "enable_telemetry",
+        "location",
+        "project_name",
+        "tags"
+      ],
+      "outputs": [
+        "ai_foundry_id",
+        "ai_foundry_name",
+        "application_insights_connection_string",
+        "application_insights_name",
+        "azure_openai_endpoint",
+        "default_model_deployment",
+        "default_project_id",
+        "default_project_name",
+        "log_analytics_workspace_name",
+        "resource_group_name"
+      ],
+      "module_calls": [
+        {
+          "label": "foundry",
+          "source": "Azure/avm-ptn-aiml-ai-foundry/azurerm",
+          "args": [
+            "ai_foundry",
+            "ai_model_deployments",
+            "ai_projects",
+            "base_name",
+            "create_byor",
+            "create_private_endpoints",
+            "depends_on",
+            "diagnostic_settings",
+            "enable_telemetry",
+            "location",
+            "resource_group_resource_id",
+            "tags"
+          ],
+          "module_path": "module.foundry",
+          "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__CAIRA_extract_t26b7rxr/microsoft__CAIRA/reference-architectures/iac/foundry/main.tf"
+        }
+      ],
+      "parse_errors": []
+    }
+  }
+}

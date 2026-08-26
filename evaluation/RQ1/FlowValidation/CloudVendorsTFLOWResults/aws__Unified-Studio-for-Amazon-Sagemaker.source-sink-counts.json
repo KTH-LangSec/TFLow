@@ -1,0 +1,91 @@
+{
+  "app_id": "aws__Unified-Studio-for-Amazon-Sagemaker",
+  "reachability_summary": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/results/aws__Unified-Studio-for-Amazon-Sagemaker.graph.reachability.json",
+  "totals": {
+    "source_node_count": 144,
+    "sink_node_count": 1469
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 48,
+      "sink_node_count": 31,
+      "reachable": true,
+      "path_count": 5,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 5
+        },
+        "sink": {
+          "attribute": 5
+        }
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 48,
+      "sink_node_count": 6,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 0,
+      "sink_node_count": 1349,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 48,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 0,
+      "sink_node_count": 0,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 0,
+      "sink_node_count": 8,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 0,
+      "sink_node_count": 75,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    }
+  ]
+}

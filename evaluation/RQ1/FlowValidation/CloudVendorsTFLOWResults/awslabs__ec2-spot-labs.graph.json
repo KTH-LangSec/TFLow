@@ -1,0 +1,2138 @@
+{
+  "metadata": {
+    "node_count": 143,
+    "edge_count": 137
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/.terraform/modules/modules.json"
+  ],
+  "nodes": [
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "ecs_od_asg",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.arn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "aws_autoscaling_group.ecs_od_asg.arn",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.default_cooldown",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "default_cooldown",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.desired_capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "desired_capacity",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.force_delete",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "force_delete",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.health_check_grace_period",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "health_check_grace_period",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.max_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "max_size",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.min_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "min_size",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "mixed_instances_policy",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.instances_distribution",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "instances_distribution",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.instances_distribution.on_demand_base_capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "on_demand_base_capacity",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.instances_distribution.on_demand_percentage_above_base_capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "on_demand_percentage_above_base_capacity",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.instances_distribution.spot_allocation_strategy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "spot_allocation_strategy",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.launch_template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "launch_template",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.launch_template.launch_template_specification",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "launch_template_specification",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.launch_template.launch_template_specification.launch_template_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "launch_template_id",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.launch_template.launch_template_specification.version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "version",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.launch_template.override",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "override",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.launch_template.override.instance_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "instance_type",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.protect_from_scale_in",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "protect_from_scale_in",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.tag",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "tag",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.tag.key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "key",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.tag.propagate_at_launch",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "propagate_at_launch",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.tag.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.vpc_zone_identifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "vpc_zone_identifier",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "ecs_spot_asg",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.arn",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "aws_autoscaling_group.ecs_spot_asg.arn",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.default_cooldown",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "default_cooldown",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.desired_capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "desired_capacity",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.force_delete",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "force_delete",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.health_check_grace_period",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "health_check_grace_period",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.max_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "max_size",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.min_size",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "min_size",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "mixed_instances_policy",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.instances_distribution",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "instances_distribution",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.instances_distribution.on_demand_base_capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "on_demand_base_capacity",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.instances_distribution.on_demand_percentage_above_base_capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "on_demand_percentage_above_base_capacity",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.instances_distribution.spot_allocation_strategy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "spot_allocation_strategy",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.launch_template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "launch_template",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.launch_template.launch_template_specification",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "launch_template_specification",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.launch_template.launch_template_specification.launch_template_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "launch_template_id",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.launch_template.launch_template_specification.version",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "version",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.launch_template.override",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "override",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.launch_template.override.instance_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "instance_type",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.protect_from_scale_in",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "protect_from_scale_in",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.tag",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "tag",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.tag.key",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "key",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.tag.propagate_at_launch",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "propagate_at_launch",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.tag.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.vpc_zone_identifier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "vpc_zone_identifier",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "cp_od",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.auto_scaling_group_provider",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "auto_scaling_group_provider",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.auto_scaling_group_provider.auto_scaling_group_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "auto_scaling_group_arn",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.auto_scaling_group_provider.managed_scaling",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "managed_scaling",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.auto_scaling_group_provider.managed_scaling.status",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "status",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.auto_scaling_group_provider.managed_scaling.target_capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "target_capacity",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.auto_scaling_group_provider.managed_termination_protection",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "managed_termination_protection",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "cp_spot",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.auto_scaling_group_provider",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "auto_scaling_group_provider",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.auto_scaling_group_provider.auto_scaling_group_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "auto_scaling_group_arn",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.auto_scaling_group_provider.managed_scaling",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "managed_scaling",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.auto_scaling_group_provider.managed_scaling.status",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "status",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.auto_scaling_group_provider.managed_scaling.target_capacity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "target_capacity",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.auto_scaling_group_provider.managed_termination_protection",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "managed_termination_protection",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "ecs_cluster",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.__comments__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__comments__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.__comments__.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.capacity_providers",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "capacity_providers",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.default_capacity_provider_strategy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "default_capacity_provider_strategy",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.default_capacity_provider_strategy.capacity_provider",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "capacity_provider",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.default_capacity_provider_strategy.weight",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "weight",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.setting",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "setting",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.setting.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.setting.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_instance_profile.ecs_instance_profile",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "ecs_instance_profile",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_instance_profile.ecs_instance_profile.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_instance_profile.ecs_instance_profile.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_instance_profile.ecs_instance_profile.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "role",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "ecs_instance_role",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role.assume_role_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "assume_role_policy",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "aws_iam_role.ecs_instance_role.id",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role.path",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "path",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role_policy_attachment.ecs_instance_role_attachment",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "ecs_instance_role_attachment",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role_policy_attachment.ecs_instance_role_attachment.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role_policy_attachment.ecs_instance_role_attachment.policy_arn",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "policy_arn",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role_policy_attachment.ecs_instance_role_attachment.role",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "role",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "ecs_lt",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.iam_instance_profile",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "iam_instance_profile",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.iam_instance_profile.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "aws_launch_template.ecs_lt.id",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.image_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "image_id",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.user_data",
+      "kind": "user_data",
+      "semantic_role": "sink",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "user_data",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "amazon_linux2_ecs",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.filter",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "filter",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.filter.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.filter.values",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "values",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "data.aws_ami.amazon_linux2_ecs.id",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.most_recent",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "most_recent",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.owners",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "owners",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "ecs_instance_policy",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.json",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "data.aws_iam_policy_document.ecs_instance_policy.json",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.statement",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "statement",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.statement.actions",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "actions",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.statement.principals",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "principals",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.statement.principals.identifiers",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "identifiers",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.statement.principals.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_subnet_ids.subnets",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "subnets",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_subnet_ids.subnets.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_subnet_ids.subnets.ids",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "data.aws_subnet_ids.subnets.ids",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_subnet_ids.subnets.vpc_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "vpc_id",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_vpc.default",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "default",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_vpc.default.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_vpc.default.default",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "default",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_vpc.default.id",
+      "kind": "data",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "data.aws_vpc.default.id",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::local.cluster_name",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "local.cluster_name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::local.name",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "local.name",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::local.user_data",
+      "kind": "local",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+      "detail": "local.user_data",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::output.ecs_cluster",
+      "kind": "output",
+      "semantic_role": "symbol",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/outputs.tf",
+      "detail": "ecs_cluster",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::provider.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/versions.tf",
+      "detail": "aws",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/versions.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::terraform.required_providers.aws",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/versions.tf",
+      "detail": "aws",
+      "metadata": {}
+    },
+    {
+      "id": "awslabs__ec2-spot-labs.ecs-spot-terraform::terraform.required_providers.template",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "awslabs__ec2-spot-labs.ecs-spot-terraform",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/versions.tf",
+      "detail": "template",
+      "metadata": {}
+    }
+  ],
+  "edges": [
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.__comments__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.__comments__.value",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.__is_block__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.arn",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.auto_scaling_group_provider.auto_scaling_group_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.default_cooldown",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.desired_capacity",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.force_delete",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.health_check_grace_period",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.max_size",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.min_size",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.instances_distribution",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.instances_distribution.on_demand_base_capacity",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.instances_distribution.on_demand_percentage_above_base_capacity",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.instances_distribution.spot_allocation_strategy",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.launch_template",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.launch_template.launch_template_specification",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.launch_template.launch_template_specification.launch_template_id",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.launch_template.launch_template_specification.version",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.launch_template.override",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.launch_template.override.instance_type",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.protect_from_scale_in",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.tag",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.tag.key",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.tag.propagate_at_launch",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.tag.value",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.vpc_zone_identifier",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.__comments__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.__comments__.value",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.__is_block__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.arn",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.auto_scaling_group_provider.auto_scaling_group_arn",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.default_cooldown",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.desired_capacity",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.force_delete",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.health_check_grace_period",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.max_size",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.min_size",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.instances_distribution",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.instances_distribution.on_demand_base_capacity",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.instances_distribution.on_demand_percentage_above_base_capacity",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.instances_distribution.spot_allocation_strategy",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.launch_template",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.launch_template.launch_template_specification",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.launch_template.launch_template_specification.launch_template_id",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.launch_template.launch_template_specification.version",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.launch_template.override",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.launch_template.override.instance_type",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.protect_from_scale_in",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.tag",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.tag.key",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.tag.propagate_at_launch",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.tag.value",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.vpc_zone_identifier",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.__is_block__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.auto_scaling_group_provider",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.auto_scaling_group_provider.auto_scaling_group_arn",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.auto_scaling_group_provider.managed_scaling",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.auto_scaling_group_provider.managed_scaling.status",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.auto_scaling_group_provider.managed_scaling.target_capacity",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.auto_scaling_group_provider.managed_termination_protection",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.capacity_providers",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_od.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.default_capacity_provider_strategy.capacity_provider",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.__is_block__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.auto_scaling_group_provider",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.auto_scaling_group_provider.auto_scaling_group_arn",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.auto_scaling_group_provider.managed_scaling",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.auto_scaling_group_provider.managed_scaling.status",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.auto_scaling_group_provider.managed_scaling.target_capacity",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.auto_scaling_group_provider.managed_termination_protection",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.capacity_providers",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_capacity_provider.cp_spot.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.default_capacity_provider_strategy.capacity_provider",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::output.ecs_cluster",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.__comments__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.__comments__.value",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.__is_block__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.capacity_providers",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.default_capacity_provider_strategy",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.default_capacity_provider_strategy.capacity_provider",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.default_capacity_provider_strategy.weight",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.setting",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.setting.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.setting.value",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_instance_profile.ecs_instance_profile.__is_block__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_instance_profile.ecs_instance_profile",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_instance_profile.ecs_instance_profile.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_instance_profile.ecs_instance_profile",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_instance_profile.ecs_instance_profile.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.iam_instance_profile.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_instance_profile.ecs_instance_profile.role",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_instance_profile.ecs_instance_profile",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role.__is_block__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role.assume_role_policy",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role.id",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_instance_profile.ecs_instance_profile.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role_policy_attachment.ecs_instance_role_attachment.role",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role.path",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role_policy_attachment.ecs_instance_role_attachment.__is_block__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role_policy_attachment.ecs_instance_role_attachment",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role_policy_attachment.ecs_instance_role_attachment.policy_arn",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role_policy_attachment.ecs_instance_role_attachment",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role_policy_attachment.ecs_instance_role_attachment.role",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role_policy_attachment.ecs_instance_role_attachment",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.__is_block__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.iam_instance_profile",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.iam_instance_profile.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.id",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.mixed_instances_policy.launch_template.launch_template_specification.launch_template_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.id",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.mixed_instances_policy.launch_template.launch_template_specification.launch_template_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.image_id",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.user_data",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.__is_block__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.filter",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.filter.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.filter.values",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.id",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.image_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.most_recent",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs.owners",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_ami.amazon_linux2_ecs",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.__is_block__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.json",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_iam_role.ecs_instance_role.assume_role_policy",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.statement",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.statement.actions",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.statement.principals",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.statement.principals.identifiers",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy.statement.principals.type",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_iam_policy_document.ecs_instance_policy",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_subnet_ids.subnets.__is_block__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_subnet_ids.subnets",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_subnet_ids.subnets.ids",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.vpc_zone_identifier",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_subnet_ids.subnets.ids",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.vpc_zone_identifier",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_subnet_ids.subnets.vpc_id",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_subnet_ids.subnets",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_vpc.default.__is_block__",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_vpc.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_vpc.default.default",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_vpc.default",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_vpc.default.id",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::data.aws_subnet_ids.subnets.vpc_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::local.cluster_name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.tag.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::local.cluster_name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.tag.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::local.cluster_name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_ecs_cluster.ecs_cluster.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::local.cluster_name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::local.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_od_asg.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::local.name",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_autoscaling_group.ecs_spot_asg.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "awslabs__ec2-spot-labs.ecs-spot-terraform::local.user_data",
+      "target": "awslabs__ec2-spot-labs.ecs-spot-terraform::aws_launch_template.ecs_lt.user_data",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "awslabs__ec2-spot-labs.ecs-spot-terraform": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/main.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/outputs.tf",
+        "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__ec2-spot-labs_extract_19v49z4t/awslabs__ec2-spot-labs/ecs-spot-terraform/versions.tf"
+      ],
+      "variables": [],
+      "outputs": [
+        "ecs_cluster"
+      ],
+      "module_calls": [],
+      "parse_errors": []
+    }
+  }
+}

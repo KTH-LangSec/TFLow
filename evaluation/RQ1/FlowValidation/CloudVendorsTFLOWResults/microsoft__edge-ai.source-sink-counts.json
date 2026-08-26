@@ -1,0 +1,100 @@
+{
+  "app_id": "microsoft__edge-ai",
+  "reachability_summary": "/home/rof13thfloor/work/IaC/IaC-Security/TFLow/results/microsoft__edge-ai.graph.reachability.json",
+  "totals": {
+    "source_node_count": 851,
+    "sink_node_count": 32997
+  },
+  "subclasses": [
+    {
+      "id": "2.1",
+      "source_node_count": 197,
+      "sink_node_count": 418,
+      "reachable": true,
+      "path_count": 54,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 54
+        },
+        "sink": {
+          "attribute": 54
+        }
+      }
+    },
+    {
+      "id": "2.2",
+      "source_node_count": 219,
+      "sink_node_count": 1159,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "2.3",
+      "source_node_count": 22,
+      "sink_node_count": 25992,
+      "reachable": true,
+      "path_count": 11,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "data": 11
+        },
+        "sink": {
+          "attribute": 11
+        }
+      }
+    },
+    {
+      "id": "3.1",
+      "source_node_count": 208,
+      "sink_node_count": 28,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.2",
+      "source_node_count": 22,
+      "sink_node_count": 183,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "3.3",
+      "source_node_count": 42,
+      "sink_node_count": 2167,
+      "reachable": false,
+      "path_count": 0,
+      "reachable_path_count_by_kind": {
+        "source": {},
+        "sink": {}
+      }
+    },
+    {
+      "id": "4.1",
+      "source_node_count": 141,
+      "sink_node_count": 3050,
+      "reachable": true,
+      "path_count": 43,
+      "reachable_path_count_by_kind": {
+        "source": {
+          "variable": 37,
+          "data": 6
+        },
+        "sink": {
+          "output": 43
+        }
+      }
+    }
+  ]
+}

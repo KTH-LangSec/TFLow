@@ -1,0 +1,1688 @@
+{
+  "metadata": {
+    "node_count": 109,
+    "edge_count": 111
+  },
+  "warnings": [
+    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/.terraform/modules/modules.json",
+    "Remote module source not resolved: Azure/naming/azurerm (module key naming)"
+  ],
+  "nodes": [
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.openai",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "openai",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.endpoint",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "azurerm_cognitive_account.openai.endpoint",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.kind",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "kind",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.primary_access_key",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "azurerm_cognitive_account.openai.primary_access_key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.sku_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "sku_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.speech",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "speech",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.endpoint",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "azurerm_cognitive_account.speech.endpoint",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.kind",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "kind",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.primary_access_key",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "azurerm_cognitive_account.speech.primary_access_key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.sku_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "sku_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.vision",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "vision",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.kind",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "kind",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.sku_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "sku_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "app",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.container_app_environment_id",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "container_app_environment_id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.identity",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "identity",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.identity.type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.revision_mode",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "revision_mode",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.template",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "template",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.template.container",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "container",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.cpu",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "cpu",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.env",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "env",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.env.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.env.value",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "value",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.image",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "image",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.memory",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "memory",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app_environment.env",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "env",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app_environment.env.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app_environment.env.id",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "azurerm_container_app_environment.env.id",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app_environment.env.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app_environment.env.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_app_environment.env.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_registry.acr",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "acr",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_registry.acr.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_registry.acr.admin_enabled",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "admin_enabled",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_registry.acr.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_registry.acr.login_server",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "azurerm_container_registry.acr.login_server",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_registry.acr.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_registry.acr.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_container_registry.acr.sku",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "sku",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "cosmosdb",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.capabilities",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "capabilities",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.capabilities.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.consistency_policy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "consistency_policy",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.consistency_policy.consistency_level",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "consistency_level",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.endpoint",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "azurerm_cosmosdb_account.cosmosdb.endpoint",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.geo_location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "geo_location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.geo_location.failover_priority",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "failover_priority",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.geo_location.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.kind",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "kind",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.network_acl_bypass_for_azure_services",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "network_acl_bypass_for_azure_services",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.offer_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "offer_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.primary_key",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "azurerm_cosmosdb_account.cosmosdb.primary_key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "llm_as_judge",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_storage_account.storage",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "storage",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_storage_account.storage.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_storage_account.storage.account_replication_type",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "account_replication_type",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_storage_account.storage.account_tier",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "account_tier",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_storage_account.storage.location",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "location",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_storage_account.storage.name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_storage_account.storage.primary_access_key",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "azurerm_storage_account.storage.primary_access_key",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::azurerm_storage_account.storage.resource_group_name",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "resource_group_name",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::execution_context",
+      "kind": "execution_context",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": null,
+      "detail": "root",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::module.naming.source",
+      "kind": "module_source",
+      "semantic_role": "artifact",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "naming",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::null_resource.upload_image",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "upload_image",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::null_resource.upload_image.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::null_resource.upload_image.depends_on",
+      "kind": "depends_on",
+      "semantic_role": "sink",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "depends_on",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::null_resource.upload_image.provisioner.local-exec",
+      "kind": "local_exec",
+      "semantic_role": "sink",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "local-exec",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::path.module",
+      "kind": "builtin",
+      "semantic_role": "reference",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "path.module",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::provider.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::provider.azurerm.key_vault",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "key_vault",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::provider.azurerm.key_vault.purge_soft_delete_on_destroy",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "purge_soft_delete_on_destroy",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::provider.azurerm.key_vault.recover_soft_deleted_key_vaults",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "recover_soft_deleted_key_vaults",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::provider.azurerm.resource_group",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "resource_group",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::provider.azurerm.resource_group.prevent_deletion_if_contains_resources",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "prevent_deletion_if_contains_resources",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::random_string.suffix",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "suffix",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::random_string.suffix.__is_block__",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "__is_block__",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::random_string.suffix.length",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "length",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::random_string.suffix.numeric",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "numeric",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::random_string.suffix.result",
+      "kind": "resource",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "random_string.suffix.result",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::random_string.suffix.special",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "special",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::random_string.suffix.upper",
+      "kind": "attribute",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "upper",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::terraform",
+      "kind": "terraform",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "terraform",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::terraform.required_providers.azurerm",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "azurerm",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::terraform.required_providers.random",
+      "kind": "provider_config",
+      "semantic_role": "control_plane",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "random",
+      "metadata": {}
+    },
+    {
+      "id": "microsoft__llm-as-judge::var.subscription_id",
+      "kind": "variable",
+      "semantic_role": "symbol",
+      "module_path": "microsoft__llm-as-judge",
+      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf",
+      "detail": "subscription_id",
+      "metadata": {
+        "is_root_input": true,
+        "has_default": false,
+        "has_validation": false,
+        "declared_type": "string"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.__is_block__",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.endpoint",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.env.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.kind",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.location",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.name",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.primary_access_key",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.env.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.resource_group_name",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.sku_name",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.openai",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.__is_block__",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.speech",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.endpoint",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.env.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.kind",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.speech",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.location",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.speech",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.name",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.speech",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.primary_access_key",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.env.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.resource_group_name",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.speech",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.sku_name",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.speech",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.__is_block__",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.vision",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.kind",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.vision",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.location",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.vision",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.name",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.vision",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.resource_group_name",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.vision",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.sku_name",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.vision",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.__is_block__",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.container_app_environment_id",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.identity",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.identity.type",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.name",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.resource_group_name",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.revision_mode",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.template",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.template.container",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.cpu",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.env",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.env.name",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.env.value",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.image",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.memory",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.name",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app_environment.env.__is_block__",
+      "target": "microsoft__llm-as-judge::azurerm_container_app_environment.env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app_environment.env.id",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app.container_app_environment_id",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app_environment.env.location",
+      "target": "microsoft__llm-as-judge::azurerm_container_app_environment.env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app_environment.env.name",
+      "target": "microsoft__llm-as-judge::azurerm_container_app_environment.env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_app_environment.env.resource_group_name",
+      "target": "microsoft__llm-as-judge::azurerm_container_app_environment.env",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_registry.acr",
+      "target": "microsoft__llm-as-judge::null_resource.upload_image.depends_on",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_registry.acr.__is_block__",
+      "target": "microsoft__llm-as-judge::azurerm_container_registry.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_registry.acr.admin_enabled",
+      "target": "microsoft__llm-as-judge::azurerm_container_registry.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_registry.acr.location",
+      "target": "microsoft__llm-as-judge::azurerm_container_registry.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_registry.acr.login_server",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.image",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_registry.acr.name",
+      "target": "microsoft__llm-as-judge::azurerm_container_registry.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_registry.acr.name",
+      "target": "microsoft__llm-as-judge::null_resource.upload_image.provisioner.local-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_registry.acr.resource_group_name",
+      "target": "microsoft__llm-as-judge::azurerm_container_registry.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_container_registry.acr.sku",
+      "target": "microsoft__llm-as-judge::azurerm_container_registry.acr",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.__is_block__",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.capabilities",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.capabilities.name",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.consistency_policy",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.consistency_policy.consistency_level",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.endpoint",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.env.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.geo_location",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.geo_location.failover_priority",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.geo_location.location",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.kind",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.location",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.name",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.network_acl_bypass_for_azure_services",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.offer_type",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.primary_key",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.env.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.resource_group_name",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.__is_block__",
+      "target": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.location",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.location",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.location",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.location",
+      "target": "microsoft__llm-as-judge::azurerm_container_app_environment.env.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.location",
+      "target": "microsoft__llm-as-judge::azurerm_container_registry.acr.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.location",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.geo_location.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.location",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.location",
+      "target": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.location",
+      "target": "microsoft__llm-as-judge::azurerm_storage_account.storage.location",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.name",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.name",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.name",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.name",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.name",
+      "target": "microsoft__llm-as-judge::azurerm_container_app_environment.env.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.name",
+      "target": "microsoft__llm-as-judge::azurerm_container_registry.acr.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.name",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.name",
+      "target": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_resource_group.llm_as_judge.name",
+      "target": "microsoft__llm-as-judge::azurerm_storage_account.storage.resource_group_name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_storage_account.storage.__is_block__",
+      "target": "microsoft__llm-as-judge::azurerm_storage_account.storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_storage_account.storage.account_replication_type",
+      "target": "microsoft__llm-as-judge::azurerm_storage_account.storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_storage_account.storage.account_tier",
+      "target": "microsoft__llm-as-judge::azurerm_storage_account.storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_storage_account.storage.location",
+      "target": "microsoft__llm-as-judge::azurerm_storage_account.storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_storage_account.storage.name",
+      "target": "microsoft__llm-as-judge::azurerm_storage_account.storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_storage_account.storage.primary_access_key",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app.template.container.env.value",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::azurerm_storage_account.storage.resource_group_name",
+      "target": "microsoft__llm-as-judge::azurerm_storage_account.storage",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::module.naming.source",
+      "target": "microsoft__llm-as-judge::module.naming",
+      "kind": "module-source",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::null_resource.upload_image.__is_block__",
+      "target": "microsoft__llm-as-judge::null_resource.upload_image",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::null_resource.upload_image.depends_on",
+      "target": "microsoft__llm-as-judge::null_resource.upload_image",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::path.module",
+      "target": "microsoft__llm-as-judge::null_resource.upload_image.provisioner.local-exec",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::random_string.suffix.__is_block__",
+      "target": "microsoft__llm-as-judge::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::random_string.suffix.length",
+      "target": "microsoft__llm-as-judge::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::random_string.suffix.numeric",
+      "target": "microsoft__llm-as-judge::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::random_string.suffix.result",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.openai.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::random_string.suffix.result",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.speech.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::random_string.suffix.result",
+      "target": "microsoft__llm-as-judge::azurerm_cognitive_account.vision.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::random_string.suffix.result",
+      "target": "microsoft__llm-as-judge::azurerm_container_app.app.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::random_string.suffix.result",
+      "target": "microsoft__llm-as-judge::azurerm_container_app_environment.env.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::random_string.suffix.result",
+      "target": "microsoft__llm-as-judge::azurerm_container_registry.acr.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::random_string.suffix.result",
+      "target": "microsoft__llm-as-judge::azurerm_cosmosdb_account.cosmosdb.name",
+      "kind": "reference",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::random_string.suffix.special",
+      "target": "microsoft__llm-as-judge::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::random_string.suffix.upper",
+      "target": "microsoft__llm-as-judge::random_string.suffix",
+      "kind": "attribute-to-base",
+      "detail": null
+    },
+    {
+      "source": "microsoft__llm-as-judge::var.subscription_id",
+      "target": "microsoft__llm-as-judge::provider.azurerm",
+      "kind": "reference",
+      "detail": null
+    }
+  ],
+  "modules": {
+    "microsoft__llm-as-judge": {
+      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge",
+      "source_files": [
+        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf"
+      ],
+      "variables": [
+        "subscription_id"
+      ],
+      "outputs": [],
+      "module_calls": [
+        {
+          "label": "naming",
+          "source": "Azure/naming/azurerm",
+          "args": [],
+          "module_path": "module.naming",
+          "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__llm-as-judge_extract_uq20v28q/microsoft__llm-as-judge/main.tf"
+        }
+      ],
+      "parse_errors": []
+    }
+  }
+}
