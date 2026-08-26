@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Iterable, List, Optional, Set
 
 
-DEFAULT_DATASET_PATH = Path("/home/rof13thfloor/work/IaC/1000")
+DEFAULT_DATASET_PATH = Path("/home/XXXX-2/work/IaC/1000")
 DEFAULT_OUTPUT_DIR = Path(__file__).resolve().with_name("results")
 DEFAULT_TERRAFORM_TIMEOUT = 30
 DEFAULT_WORKERS = 5

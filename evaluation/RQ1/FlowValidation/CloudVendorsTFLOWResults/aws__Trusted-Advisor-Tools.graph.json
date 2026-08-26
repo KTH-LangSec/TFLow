@@ -4,8 +4,8 @@
     "edge_count": 154
   },
   "warnings": [
-    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/.terraform/modules/modules.json",
-    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/.terraform/modules/modules.json"
+    "Remote modules requested but module manifest was not found: /home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/.terraform/modules/modules.json"
   ],
   "nodes": [
     {
@@ -13,7 +13,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta-12Fnkpl8Y5-automation-event-bus",
       "metadata": {}
     },
@@ -22,7 +22,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -31,7 +31,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "aws_cloudwatch_event_bus.ta-12Fnkpl8Y5-automation-event-bus.arn",
       "metadata": {}
     },
@@ -40,7 +40,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -49,7 +49,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "test",
       "metadata": {}
     },
@@ -58,7 +58,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -67,7 +67,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "event_bus_name",
       "metadata": {}
     },
@@ -76,7 +76,7 @@
       "kind": "policy_artifact",
       "semantic_role": "artifact",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "policy",
       "metadata": {}
     },
@@ -85,7 +85,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta-12Fnkpl8Y5-automation-event-rule",
       "metadata": {}
     },
@@ -94,7 +94,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -103,7 +103,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "description",
       "metadata": {}
     },
@@ -112,7 +112,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "event_bus_name",
       "metadata": {}
     },
@@ -121,7 +121,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "event_pattern",
       "metadata": {}
     },
@@ -130,7 +130,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -139,7 +139,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "step_function_target",
       "metadata": {}
     },
@@ -148,7 +148,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -157,7 +157,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "arn",
       "metadata": {}
     },
@@ -166,7 +166,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "event_bus_name",
       "metadata": {}
     },
@@ -175,7 +175,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "role_arn",
       "metadata": {}
     },
@@ -184,7 +184,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "rule",
       "metadata": {}
     },
@@ -193,7 +193,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "target_id",
       "metadata": {}
     },
@@ -202,7 +202,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta-12Fnkpl8Y5-events-role",
       "metadata": {}
     },
@@ -211,7 +211,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -220,7 +220,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "aws_iam_role.ta-12Fnkpl8Y5-events-role.arn",
       "metadata": {}
     },
@@ -229,7 +229,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "assume_role_policy",
       "metadata": {}
     },
@@ -238,7 +238,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "inline_policy",
       "metadata": {}
     },
@@ -247,7 +247,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -256,7 +256,7 @@
       "kind": "policy_artifact",
       "semantic_role": "artifact",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "policy",
       "metadata": {}
     },
@@ -265,7 +265,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -274,7 +274,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta-12Fnkpl8Y5-lambda-role",
       "metadata": {}
     },
@@ -283,7 +283,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -292,7 +292,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "aws_iam_role.ta-12Fnkpl8Y5-lambda-role.arn",
       "metadata": {}
     },
@@ -301,7 +301,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "assume_role_policy",
       "metadata": {}
     },
@@ -310,7 +310,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "inline_policy",
       "metadata": {}
     },
@@ -319,7 +319,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -328,7 +328,7 @@
       "kind": "policy_artifact",
       "semantic_role": "artifact",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "policy",
       "metadata": {}
     },
@@ -337,7 +337,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -346,7 +346,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta-12Fnkpl8Y5-stepfunctions-role",
       "metadata": {}
     },
@@ -355,7 +355,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -364,7 +364,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "aws_iam_role.ta-12Fnkpl8Y5-stepfunctions-role.arn",
       "metadata": {}
     },
@@ -373,7 +373,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "assume_role_policy",
       "metadata": {}
     },
@@ -382,7 +382,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "inline_policy",
       "metadata": {}
     },
@@ -391,7 +391,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -400,7 +400,7 @@
       "kind": "policy_artifact",
       "semantic_role": "artifact",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "policy",
       "metadata": {}
     },
@@ -409,7 +409,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -418,7 +418,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta-12Fnkpl8Y5-cloudtraileventlookup",
       "metadata": {}
     },
@@ -427,7 +427,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -436,7 +436,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "architectures",
       "metadata": {}
     },
@@ -445,7 +445,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "aws_lambda_function.ta-12Fnkpl8Y5-cloudtraileventlookup.arn",
       "metadata": {}
     },
@@ -454,7 +454,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "description",
       "metadata": {}
     },
@@ -463,7 +463,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "filename",
       "metadata": {}
     },
@@ -472,7 +472,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "function_name",
       "metadata": {}
     },
@@ -481,7 +481,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "handler",
       "metadata": {}
     },
@@ -490,7 +490,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "role",
       "metadata": {}
     },
@@ -499,7 +499,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "runtime",
       "metadata": {}
     },
@@ -508,7 +508,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "source_code_hash",
       "metadata": {}
     },
@@ -517,7 +517,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "tags",
       "metadata": {}
     },
@@ -526,7 +526,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "Name",
       "metadata": {}
     },
@@ -535,7 +535,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "timeout",
       "metadata": {}
     },
@@ -544,7 +544,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta-12Fnkpl8Y5-deactivateiamkey",
       "metadata": {}
     },
@@ -553,7 +553,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -562,7 +562,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "architectures",
       "metadata": {}
     },
@@ -571,7 +571,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "aws_lambda_function.ta-12Fnkpl8Y5-deactivateiamkey.arn",
       "metadata": {}
     },
@@ -580,7 +580,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "description",
       "metadata": {}
     },
@@ -589,7 +589,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "filename",
       "metadata": {}
     },
@@ -598,7 +598,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "function_name",
       "metadata": {}
     },
@@ -607,7 +607,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "handler",
       "metadata": {}
     },
@@ -616,7 +616,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "role",
       "metadata": {}
     },
@@ -625,7 +625,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "runtime",
       "metadata": {}
     },
@@ -634,7 +634,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "source_code_hash",
       "metadata": {}
     },
@@ -643,7 +643,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "tags",
       "metadata": {}
     },
@@ -652,7 +652,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "Name",
       "metadata": {}
     },
@@ -661,7 +661,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "timeout",
       "metadata": {}
     },
@@ -670,7 +670,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta-12Fnkpl8Y5-snsmessage",
       "metadata": {}
     },
@@ -679,7 +679,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -688,7 +688,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "architectures",
       "metadata": {}
     },
@@ -697,7 +697,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "aws_lambda_function.ta-12Fnkpl8Y5-snsmessage.arn",
       "metadata": {}
     },
@@ -706,7 +706,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "description",
       "metadata": {}
     },
@@ -715,7 +715,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "environment",
       "metadata": {}
     },
@@ -724,7 +724,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "variables",
       "metadata": {}
     },
@@ -733,7 +733,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "\"TOPIC_ARN\"",
       "metadata": {}
     },
@@ -742,7 +742,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "filename",
       "metadata": {}
     },
@@ -751,7 +751,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "function_name",
       "metadata": {}
     },
@@ -760,7 +760,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "handler",
       "metadata": {}
     },
@@ -769,7 +769,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "role",
       "metadata": {}
     },
@@ -778,7 +778,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "runtime",
       "metadata": {}
     },
@@ -787,7 +787,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "source_code_hash",
       "metadata": {}
     },
@@ -796,7 +796,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "tags",
       "metadata": {}
     },
@@ -805,7 +805,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "Name",
       "metadata": {}
     },
@@ -814,7 +814,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "timeout",
       "metadata": {}
     },
@@ -823,7 +823,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta-12Fnkpl8Y5-automation_sfn_state_machine",
       "metadata": {}
     },
@@ -832,7 +832,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -841,7 +841,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "aws_sfn_state_machine.ta-12Fnkpl8Y5-automation_sfn_state_machine.arn",
       "metadata": {}
     },
@@ -850,7 +850,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "definition",
       "metadata": {}
     },
@@ -859,7 +859,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -868,7 +868,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "role_arn",
       "metadata": {}
     },
@@ -877,7 +877,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta-12Fnkpl8Y5-exposedkey-snstopic",
       "metadata": {}
     },
@@ -886,7 +886,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -895,7 +895,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "aws_sns_topic.ta-12Fnkpl8Y5-exposedkey-snstopic.arn",
       "metadata": {}
     },
@@ -904,7 +904,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "kms_master_key_id",
       "metadata": {}
     },
@@ -913,7 +913,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -922,7 +922,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta-12Fnkpl8Y5-exposedkey-email",
       "metadata": {}
     },
@@ -931,7 +931,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -940,7 +940,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "endpoint",
       "metadata": {}
     },
@@ -949,7 +949,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "protocol",
       "metadata": {}
     },
@@ -958,7 +958,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "topic_arn",
       "metadata": {}
     },
@@ -967,7 +967,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "python_lambda_package",
       "metadata": {}
     },
@@ -976,7 +976,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -985,7 +985,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "data.archive_file.python_lambda_package.output_base64sha256",
       "metadata": {}
     },
@@ -994,7 +994,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "output_path",
       "metadata": {}
     },
@@ -1003,7 +1003,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "source_file",
       "metadata": {}
     },
@@ -1012,7 +1012,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "type",
       "metadata": {}
     },
@@ -1021,7 +1021,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta-12Fnkpl8Y5-cloudtraileventlookup_package",
       "metadata": {}
     },
@@ -1030,7 +1030,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1039,7 +1039,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "data.archive_file.ta-12Fnkpl8Y5-cloudtraileventlookup_package.output_base64sha256",
       "metadata": {}
     },
@@ -1048,7 +1048,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "output_path",
       "metadata": {}
     },
@@ -1057,7 +1057,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "source_file",
       "metadata": {}
     },
@@ -1066,7 +1066,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "type",
       "metadata": {}
     },
@@ -1075,7 +1075,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta-12Fnkpl8Y5-snsmessage_package",
       "metadata": {}
     },
@@ -1084,7 +1084,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1093,7 +1093,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "data.archive_file.ta-12Fnkpl8Y5-snsmessage_package.output_base64sha256",
       "metadata": {}
     },
@@ -1102,7 +1102,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "output_path",
       "metadata": {}
     },
@@ -1111,7 +1111,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "source_file",
       "metadata": {}
     },
@@ -1120,7 +1120,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "type",
       "metadata": {}
     },
@@ -1129,7 +1129,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "org",
       "metadata": {}
     },
@@ -1138,7 +1138,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1147,7 +1147,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "data.aws_organizations_organization.org.id",
       "metadata": {}
     },
@@ -1165,7 +1165,7 @@
       "kind": "output",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "event_bus_arn",
       "metadata": {}
     },
@@ -1174,7 +1174,7 @@
       "kind": "builtin",
       "semantic_role": "reference",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "path.module",
       "metadata": {}
     },
@@ -1183,7 +1183,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "aws",
       "metadata": {}
     },
@@ -1192,7 +1192,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "tags",
       "metadata": {}
     },
@@ -1201,7 +1201,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "auto-delete",
       "metadata": {}
     },
@@ -1210,7 +1210,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "deployment",
       "metadata": {}
     },
@@ -1219,7 +1219,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -1228,7 +1228,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta_check_id",
       "metadata": {}
     },
@@ -1237,7 +1237,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "ta_check_name",
       "metadata": {}
     },
@@ -1246,7 +1246,7 @@
       "kind": "terraform",
       "semantic_role": "control_plane",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "terraform",
       "metadata": {}
     },
@@ -1255,7 +1255,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "aws",
       "metadata": {}
     },
@@ -1264,7 +1264,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "var.email",
       "metadata": {
         "is_root_input": true,
@@ -1278,7 +1278,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
       "detail": "var.region",
       "metadata": {
         "is_root_input": true,
@@ -1292,7 +1292,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "ta-12Fnkpl8Y5-automation-event-rule",
       "metadata": {}
     },
@@ -1301,7 +1301,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1310,7 +1310,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "description",
       "metadata": {}
     },
@@ -1319,7 +1319,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "event_bus_name",
       "metadata": {}
     },
@@ -1328,7 +1328,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "event_pattern",
       "metadata": {}
     },
@@ -1337,7 +1337,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -1346,7 +1346,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "step_function_target",
       "metadata": {}
     },
@@ -1355,7 +1355,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1364,7 +1364,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "arn",
       "metadata": {}
     },
@@ -1373,7 +1373,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "event_bus_name",
       "metadata": {}
     },
@@ -1382,7 +1382,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "role_arn",
       "metadata": {}
     },
@@ -1391,7 +1391,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "rule",
       "metadata": {}
     },
@@ -1400,7 +1400,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "target_id",
       "metadata": {}
     },
@@ -1409,7 +1409,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "ta-12Fnkpl8Y5-crossaccount-iam-role",
       "metadata": {}
     },
@@ -1418,7 +1418,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1427,7 +1427,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "assume_role_policy",
       "metadata": {}
     },
@@ -1436,7 +1436,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "inline_policy",
       "metadata": {}
     },
@@ -1445,7 +1445,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -1454,7 +1454,7 @@
       "kind": "policy_artifact",
       "semantic_role": "artifact",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "policy",
       "metadata": {}
     },
@@ -1463,7 +1463,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -1472,7 +1472,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "ta-12Fnkpl8Y5-events-role",
       "metadata": {}
     },
@@ -1481,7 +1481,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1490,7 +1490,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "aws_iam_role.ta-12Fnkpl8Y5-events-role.arn",
       "metadata": {}
     },
@@ -1499,7 +1499,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "assume_role_policy",
       "metadata": {}
     },
@@ -1508,7 +1508,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "inline_policy",
       "metadata": {}
     },
@@ -1517,7 +1517,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -1526,7 +1526,7 @@
       "kind": "policy_artifact",
       "semantic_role": "artifact",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "policy",
       "metadata": {}
     },
@@ -1535,7 +1535,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -1553,7 +1553,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "aws",
       "metadata": {}
     },
@@ -1562,7 +1562,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "tags",
       "metadata": {}
     },
@@ -1571,7 +1571,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "auto-delete",
       "metadata": {}
     },
@@ -1580,7 +1580,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "deployment",
       "metadata": {}
     },
@@ -1589,7 +1589,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -1598,7 +1598,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "ta_check_id",
       "metadata": {}
     },
@@ -1607,7 +1607,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "ta_check_name",
       "metadata": {}
     },
@@ -1616,7 +1616,7 @@
       "kind": "terraform",
       "semantic_role": "control_plane",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "terraform",
       "metadata": {}
     },
@@ -1625,7 +1625,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "aws",
       "metadata": {}
     },
@@ -1634,7 +1634,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "var.main_aws_account_id",
       "metadata": {
         "is_root_input": true,
@@ -1648,7 +1648,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
       "detail": "var.region",
       "metadata": {
         "is_root_input": true,
@@ -2586,10 +2586,10 @@
   ],
   "modules": {
     "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.main": {
-      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main",
+      "directory": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main",
       "source_files": [
-        "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/variables.tf"
+        "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/main.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/main/variables.tf"
       ],
       "variables": [
         "email",
@@ -2602,10 +2602,10 @@
       "parse_errors": []
     },
     "aws__Trusted-Advisor-Tools.ExposedAccessKeys.terraform.member": {
-      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member",
+      "directory": "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member",
       "source_files": [
-        "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/variables.tf"
+        "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/main.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/aws__Trusted-Advisor-Tools_extract_fw4pbuie/aws__Trusted-Advisor-Tools/ExposedAccessKeys/terraform/member/variables.tf"
       ],
       "variables": [
         "main_aws_account_id",

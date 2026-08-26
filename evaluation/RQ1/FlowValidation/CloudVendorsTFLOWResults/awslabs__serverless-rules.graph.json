@@ -4,8 +4,8 @@
     "edge_count": 28
   },
   "warnings": [
-    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/.terraform/modules/modules.json",
-    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/.terraform/modules/modules.json"
+    "Remote modules requested but module manifest was not found: /home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/.terraform/modules/modules.json"
   ],
   "nodes": [
     {
@@ -13,7 +13,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "lambda_role",
       "metadata": {}
     },
@@ -22,7 +22,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -31,7 +31,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "aws_iam_role.lambda_role.arn",
       "metadata": {}
     },
@@ -40,7 +40,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "assume_role_policy",
       "metadata": {}
     },
@@ -49,7 +49,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -58,7 +58,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "this",
       "metadata": {}
     },
@@ -67,7 +67,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -76,7 +76,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "filename",
       "metadata": {}
     },
@@ -85,7 +85,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "function_name",
       "metadata": {}
     },
@@ -94,7 +94,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "handler",
       "metadata": {}
     },
@@ -103,7 +103,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "role",
       "metadata": {}
     },
@@ -112,7 +112,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "runtime",
       "metadata": {}
     },
@@ -121,7 +121,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "tracing_config",
       "metadata": {}
     },
@@ -130,7 +130,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "mode",
       "metadata": {}
     },
@@ -148,7 +148,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "this",
       "metadata": {}
     },
@@ -157,7 +157,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -166,7 +166,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "random_pet.this.id",
       "metadata": {}
     },
@@ -175,7 +175,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "length",
       "metadata": {}
     },
@@ -184,7 +184,7 @@
       "kind": "terraform",
       "semantic_role": "control_plane",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "terraform",
       "metadata": {}
     },
@@ -193,7 +193,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "aws",
       "metadata": {}
     },
@@ -202,7 +202,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "awslabs__serverless-rules.examples.tflint",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf",
       "detail": "random",
       "metadata": {}
     },
@@ -211,7 +211,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "dlq",
       "metadata": {}
     },
@@ -220,7 +220,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -229,7 +229,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "aws_sqs_queue.dlq.arn",
       "metadata": {}
     },
@@ -238,7 +238,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -247,7 +247,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "queue_with_dlq",
       "metadata": {}
     },
@@ -256,7 +256,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -265,7 +265,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -274,7 +274,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "redrive_policy",
       "metadata": {}
     },
@@ -283,7 +283,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "test_queue",
       "metadata": {}
     },
@@ -292,7 +292,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "__comments__",
       "metadata": {}
     },
@@ -301,7 +301,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "value",
       "metadata": {}
     },
@@ -310,7 +310,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -319,7 +319,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "message_retention_seconds",
       "metadata": {}
     },
@@ -328,7 +328,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -337,7 +337,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "visibility_timeout_seconds",
       "metadata": {}
     },
@@ -355,7 +355,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "awslabs__serverless-rules.tflint-ruleset-aws-serverless",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf",
       "detail": "aws",
       "metadata": {}
     }
@@ -532,9 +532,9 @@
   ],
   "modules": {
     "awslabs__serverless-rules.examples.tflint": {
-      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint",
+      "directory": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint",
       "source_files": [
-        "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf"
+        "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/examples/tflint/main.tf"
       ],
       "variables": [],
       "outputs": [],
@@ -542,9 +542,9 @@
       "parse_errors": []
     },
     "awslabs__serverless-rules.tflint-ruleset-aws-serverless": {
-      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless",
+      "directory": "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless",
       "source_files": [
-        "/home/rof13thfloor/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf"
+        "/home/XXXX-2/work/IaC/rq3/r3/awslabs__serverless-rules_extract_x4m_k7_v/awslabs__serverless-rules/tflint-ruleset-aws-serverless/scratch_file.tf"
       ],
       "variables": [],
       "outputs": [],

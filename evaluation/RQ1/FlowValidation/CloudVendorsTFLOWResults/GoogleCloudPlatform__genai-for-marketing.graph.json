@@ -4,7 +4,7 @@
     "edge_count": 340
   },
   "warnings": [
-    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/.terraform/modules/modules.json",
     "Remote module source not resolved: terraform-google-modules/cloud-storage/google (module key gcs_assets_bucket)",
     "Remote module source not resolved: terraform-google-modules/bigquery/google (module key bigquery)",
     "Remote module source not resolved: terraform-google-modules/service-accounts/google (module key genai_run_service_account)",
@@ -16,7 +16,7 @@
       "kind": "templatefile",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "templatefile",
       "metadata": {}
     },
@@ -25,7 +25,7 @@
       "kind": "templatefile",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "templatefile",
       "metadata": {}
     },
@@ -34,7 +34,7 @@
       "kind": "templatefile",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "templatefile",
       "metadata": {}
     },
@@ -43,7 +43,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "bq_tag_generation.tag_metadata_from_bq",
       "metadata": {}
     },
@@ -52,7 +52,7 @@
       "kind": "builtin",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "count.index",
       "metadata": {}
     },
@@ -61,7 +61,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "data.external.gdrive_pointers",
       "metadata": {}
     },
@@ -70,7 +70,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -79,7 +79,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -88,7 +88,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
       "detail": "program",
       "metadata": {}
     },
@@ -97,7 +97,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "data.external.gdrive_pointers.result.doc_gdrive_id",
       "metadata": {}
     },
@@ -106,7 +106,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "data.external.gdrive_pointers.result.folder_gdrive_id",
       "metadata": {}
     },
@@ -115,7 +115,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "data.external.gdrive_pointers.result.sheet_gdrive_id",
       "metadata": {}
     },
@@ -124,7 +124,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "data.external.gdrive_pointers.result.slide_gdrive_id",
       "metadata": {}
     },
@@ -133,7 +133,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "data.google_firebase_web_app_config.app_front",
       "metadata": {}
     },
@@ -142,7 +142,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -151,7 +151,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "data.google_firebase_web_app_config.app_front.api_key",
       "metadata": {}
     },
@@ -160,7 +160,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "data.google_firebase_web_app_config.app_front.auth_domain",
       "metadata": {}
     },
@@ -169,7 +169,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -178,7 +178,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "provider",
       "metadata": {}
     },
@@ -187,7 +187,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "web_app_id",
       "metadata": {}
     },
@@ -196,7 +196,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -205,7 +205,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -214,7 +214,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "data.google_project.project.number",
       "metadata": {}
     },
@@ -223,7 +223,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "project_id",
       "metadata": {}
     },
@@ -232,7 +232,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "data_gen.generate_and_populate_dataset",
       "metadata": {}
     },
@@ -250,7 +250,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
       "detail": "gdrive_folder_results.json",
       "metadata": {}
     },
@@ -259,7 +259,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "genai_marketing_infra.json",
       "metadata": {}
     },
@@ -268,7 +268,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "docker-repo",
       "metadata": {}
     },
@@ -277,7 +277,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -286,7 +286,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -295,7 +295,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "format",
       "metadata": {}
     },
@@ -304,7 +304,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -313,7 +313,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -322,7 +322,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "repository_id",
       "metadata": {}
     },
@@ -331,7 +331,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "backend",
       "metadata": {}
     },
@@ -340,7 +340,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -349,7 +349,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -358,7 +358,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -367,7 +367,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -376,7 +376,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "google_cloud_run_service.backend.status[0].url",
       "metadata": {}
     },
@@ -385,7 +385,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "template",
       "metadata": {}
     },
@@ -394,7 +394,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "spec",
       "metadata": {}
     },
@@ -403,7 +403,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "containers",
       "metadata": {}
     },
@@ -412,7 +412,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "image",
       "metadata": {}
     },
@@ -421,7 +421,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "service_account_name",
       "metadata": {}
     },
@@ -430,7 +430,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "traffic",
       "metadata": {}
     },
@@ -439,7 +439,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "latest_revision",
       "metadata": {}
     },
@@ -448,7 +448,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "percent",
       "metadata": {}
     },
@@ -457,7 +457,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "invoker",
       "metadata": {}
     },
@@ -466,7 +466,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -475,7 +475,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -484,7 +484,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "member",
       "metadata": {}
     },
@@ -493,7 +493,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -502,7 +502,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "role",
       "metadata": {}
     },
@@ -511,7 +511,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "service",
       "metadata": {}
     },
@@ -520,7 +520,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "tag_template",
       "metadata": {}
     },
@@ -529,7 +529,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -538,7 +538,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -547,7 +547,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "display_name",
       "metadata": {}
     },
@@ -556,7 +556,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "fields",
       "metadata": {}
     },
@@ -565,7 +565,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "display_name",
       "metadata": {}
     },
@@ -574,7 +574,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "field_id",
       "metadata": {}
     },
@@ -583,7 +583,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "is_required",
       "metadata": {}
     },
@@ -592,7 +592,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "type",
       "metadata": {}
     },
@@ -601,7 +601,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "primitive_type",
       "metadata": {}
     },
@@ -610,7 +610,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "force_delete",
       "metadata": {}
     },
@@ -619,7 +619,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "google_data_catalog_tag_template.tag_template.id",
       "metadata": {}
     },
@@ -628,7 +628,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "google_data_catalog_tag_template.tag_template.name",
       "metadata": {}
     },
@@ -637,7 +637,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -646,7 +646,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "region",
       "metadata": {}
     },
@@ -655,7 +655,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "tag_template_id",
       "metadata": {}
     },
@@ -664,7 +664,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "chat_app",
       "metadata": {}
     },
@@ -673,7 +673,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -682,7 +682,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "chat_engine_config",
       "metadata": {}
     },
@@ -691,7 +691,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "agent_creation_config",
       "metadata": {}
     },
@@ -700,7 +700,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "business",
       "metadata": {}
     },
@@ -709,7 +709,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "default_language_code",
       "metadata": {}
     },
@@ -718,7 +718,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "time_zone",
       "metadata": {}
     },
@@ -727,7 +727,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "google_discovery_engine_chat_engine.chat_app.chat_engine_metadata[0].dialogflow_agent",
       "metadata": {}
     },
@@ -736,7 +736,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "collection_id",
       "metadata": {}
     },
@@ -745,7 +745,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "common_config",
       "metadata": {}
     },
@@ -754,7 +754,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "company_name",
       "metadata": {}
     },
@@ -763,7 +763,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "data_store_ids",
       "metadata": {}
     },
@@ -772,7 +772,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "display_name",
       "metadata": {}
     },
@@ -781,7 +781,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "engine_id",
       "metadata": {}
     },
@@ -790,7 +790,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "industry_vertical",
       "metadata": {}
     },
@@ -799,7 +799,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -808,7 +808,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -817,7 +817,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "search_datastore",
       "metadata": {}
     },
@@ -826,7 +826,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -835,7 +835,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "content_config",
       "metadata": {}
     },
@@ -844,7 +844,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "create_advanced_site_search",
       "metadata": {}
     },
@@ -853,7 +853,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "google_discovery_engine_data_store.search_datastore.data_store_id",
       "metadata": {}
     },
@@ -862,7 +862,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -871,7 +871,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "display_name",
       "metadata": {}
     },
@@ -880,7 +880,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "document_processing_config",
       "metadata": {}
     },
@@ -889,7 +889,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "industry_vertical",
       "metadata": {}
     },
@@ -898,7 +898,7 @@
       "kind": "lifecycle",
       "semantic_role": "control_plane",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "0",
       "metadata": {}
     },
@@ -907,7 +907,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -916,7 +916,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -925,7 +925,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "solution_types",
       "metadata": {}
     },
@@ -934,7 +934,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "storage_datastore",
       "metadata": {}
     },
@@ -943,7 +943,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -952,7 +952,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "content_config",
       "metadata": {}
     },
@@ -961,7 +961,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "data_store_id",
       "metadata": {}
     },
@@ -970,7 +970,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -979,7 +979,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "display_name",
       "metadata": {}
     },
@@ -988,7 +988,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "document_processing_config",
       "metadata": {}
     },
@@ -997,7 +997,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "industry_vertical",
       "metadata": {}
     },
@@ -1006,7 +1006,7 @@
       "kind": "lifecycle",
       "semantic_role": "control_plane",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "0",
       "metadata": {}
     },
@@ -1015,7 +1015,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -1024,7 +1024,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -1033,7 +1033,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "solution_types",
       "metadata": {}
     },
@@ -1042,7 +1042,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "website_datastore",
       "metadata": {}
     },
@@ -1051,7 +1051,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1060,7 +1060,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "content_config",
       "metadata": {}
     },
@@ -1069,7 +1069,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "data_store_id",
       "metadata": {}
     },
@@ -1078,7 +1078,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -1087,7 +1087,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "display_name",
       "metadata": {}
     },
@@ -1096,7 +1096,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "industry_vertical",
       "metadata": {}
     },
@@ -1105,7 +1105,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -1114,7 +1114,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -1123,7 +1123,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "solution_types",
       "metadata": {}
     },
@@ -1132,7 +1132,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "search_app",
       "metadata": {}
     },
@@ -1141,7 +1141,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1150,7 +1150,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "collection_id",
       "metadata": {}
     },
@@ -1159,7 +1159,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "data_store_ids",
       "metadata": {}
     },
@@ -1168,7 +1168,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "display_name",
       "metadata": {}
     },
@@ -1177,7 +1177,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "engine_id",
       "metadata": {}
     },
@@ -1186,7 +1186,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "google_discovery_engine_search_engine.search_app.id",
       "metadata": {}
     },
@@ -1195,7 +1195,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -1204,7 +1204,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -1213,7 +1213,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "search_engine_config",
       "metadata": {}
     },
@@ -1222,7 +1222,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "firebase",
       "metadata": {}
     },
@@ -1231,7 +1231,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1240,7 +1240,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -1249,7 +1249,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -1258,7 +1258,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "provider",
       "metadata": {}
     },
@@ -1267,7 +1267,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "app_front",
       "metadata": {}
     },
@@ -1276,7 +1276,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1285,7 +1285,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "google_firebase_web_app.app_front.app_id",
       "metadata": {}
     },
@@ -1294,7 +1294,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -1303,7 +1303,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "display_name",
       "metadata": {}
     },
@@ -1312,7 +1312,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -1321,7 +1321,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "provider",
       "metadata": {}
     },
@@ -1330,7 +1330,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "database",
       "metadata": {}
     },
@@ -1339,7 +1339,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1348,7 +1348,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "deletion_policy",
       "metadata": {}
     },
@@ -1357,7 +1357,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -1366,7 +1366,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "location_id",
       "metadata": {}
     },
@@ -1375,7 +1375,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -1384,7 +1384,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -1393,7 +1393,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "type",
       "metadata": {}
     },
@@ -1402,7 +1402,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "cb_roles",
       "metadata": {}
     },
@@ -1411,7 +1411,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1420,7 +1420,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "count",
       "metadata": {}
     },
@@ -1429,7 +1429,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "member",
       "metadata": {}
     },
@@ -1438,7 +1438,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "project",
       "metadata": {}
     },
@@ -1447,7 +1447,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "role",
       "metadata": {}
     },
@@ -1456,7 +1456,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "backend_deployment_url",
       "metadata": {}
     },
@@ -1465,7 +1465,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "local.bq_tables",
       "metadata": {}
     },
@@ -1474,7 +1474,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "local.cb_roles",
       "metadata": {}
     },
@@ -1483,7 +1483,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "local.chat_engine_id",
       "metadata": {}
     },
@@ -1492,7 +1492,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "cloud_run_backend_sa",
       "metadata": {}
     },
@@ -1501,7 +1501,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "local.data_store_id",
       "metadata": {}
     },
@@ -1510,7 +1510,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "dialogflow_cx_agent_id",
       "metadata": {}
     },
@@ -1519,7 +1519,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "firebase_config",
       "metadata": {}
     },
@@ -1528,7 +1528,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "frontend_deployment",
       "metadata": {}
     },
@@ -1537,7 +1537,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
       "detail": "local.gdrive_pointers",
       "metadata": {}
     },
@@ -1546,7 +1546,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "local.infra_ouput",
       "metadata": {}
     },
@@ -1555,7 +1555,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "project_id",
       "metadata": {}
     },
@@ -1564,7 +1564,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "region",
       "metadata": {}
     },
@@ -1573,7 +1573,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "local.search_engine_id",
       "metadata": {}
     },
@@ -1582,7 +1582,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "local.services",
       "metadata": {}
     },
@@ -1591,7 +1591,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "local.storage_data_store_id",
       "metadata": {}
     },
@@ -1600,7 +1600,7 @@
       "kind": "local",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "local.website_data_store_id",
       "metadata": {}
     },
@@ -1609,7 +1609,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "aux_data",
       "metadata": {}
     },
@@ -1618,7 +1618,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1627,7 +1627,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "content",
       "metadata": {}
     },
@@ -1636,7 +1636,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "filename",
       "metadata": {}
     },
@@ -1645,7 +1645,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "config_toml",
       "metadata": {}
     },
@@ -1654,7 +1654,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1663,7 +1663,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "content",
       "metadata": {}
     },
@@ -1672,7 +1672,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -1681,7 +1681,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "filename",
       "metadata": {}
     },
@@ -1690,7 +1690,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "enviroments_ts",
       "metadata": {}
     },
@@ -1699,7 +1699,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1708,7 +1708,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "content",
       "metadata": {}
     },
@@ -1717,7 +1717,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "filename",
       "metadata": {}
     },
@@ -1726,7 +1726,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "form_config_json",
       "metadata": {}
     },
@@ -1735,7 +1735,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1744,7 +1744,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "content",
       "metadata": {}
     },
@@ -1753,7 +1753,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "filename",
       "metadata": {}
     },
@@ -1762,7 +1762,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "genai_marketing_infra",
       "metadata": {}
     },
@@ -1771,7 +1771,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1780,7 +1780,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "content",
       "metadata": {}
     },
@@ -1789,7 +1789,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "filename",
       "metadata": {}
     },
@@ -1798,7 +1798,7 @@
       "kind": "module_output",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "module.bigquery",
       "metadata": {}
     },
@@ -1807,7 +1807,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "dataset_id",
       "metadata": {}
     },
@@ -1816,7 +1816,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "dataset_name",
       "metadata": {}
     },
@@ -1825,7 +1825,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "default_table_expiration_ms",
       "metadata": {}
     },
@@ -1834,7 +1834,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -1843,7 +1843,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -1852,7 +1852,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "project_id",
       "metadata": {}
     },
@@ -1861,7 +1861,7 @@
       "kind": "module_source",
       "semantic_role": "artifact",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "bigquery",
       "metadata": {}
     },
@@ -1870,7 +1870,7 @@
       "kind": "module_output",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "module.bigquery.table_ids",
       "metadata": {}
     },
@@ -1879,7 +1879,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "tables",
       "metadata": {}
     },
@@ -1888,7 +1888,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -1897,7 +1897,7 @@
       "kind": "module_output",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "module.gcs_assets_bucket.name",
       "metadata": {}
     },
@@ -1906,7 +1906,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "names",
       "metadata": {}
     },
@@ -1915,7 +1915,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "prefix",
       "metadata": {}
     },
@@ -1924,7 +1924,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "project_id",
       "metadata": {}
     },
@@ -1933,7 +1933,7 @@
       "kind": "module_source",
       "semantic_role": "artifact",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "gcs_assets_bucket",
       "metadata": {}
     },
@@ -1942,7 +1942,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -1951,7 +1951,7 @@
       "kind": "module_output",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "module.genai_run_service_account.email",
       "metadata": {}
     },
@@ -1960,7 +1960,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "names",
       "metadata": {}
     },
@@ -1969,7 +1969,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "project_id",
       "metadata": {}
     },
@@ -1978,7 +1978,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "project_roles",
       "metadata": {}
     },
@@ -1987,7 +1987,7 @@
       "kind": "module_source",
       "semantic_role": "artifact",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
       "detail": "genai_run_service_account",
       "metadata": {}
     },
@@ -1996,7 +1996,7 @@
       "kind": "module_output",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "module.project_services",
       "metadata": {}
     },
@@ -2005,7 +2005,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "activate_apis",
       "metadata": {}
     },
@@ -2014,7 +2014,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "disable_services_on_destroy",
       "metadata": {}
     },
@@ -2023,7 +2023,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "enable_apis",
       "metadata": {}
     },
@@ -2032,7 +2032,7 @@
       "kind": "module_input",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "project_id",
       "metadata": {}
     },
@@ -2041,7 +2041,7 @@
       "kind": "module_source",
       "semantic_role": "artifact",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "project_services",
       "metadata": {}
     },
@@ -2050,7 +2050,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "bq_tables_populate",
       "metadata": {}
     },
@@ -2059,7 +2059,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -2068,7 +2068,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -2077,7 +2077,7 @@
       "kind": "local_exec",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "local-exec",
       "metadata": {}
     },
@@ -2086,7 +2086,7 @@
       "kind": "null_resource_triggers",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "triggers",
       "metadata": {}
     },
@@ -2095,7 +2095,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "bq_dataset",
       "metadata": {}
     },
@@ -2104,7 +2104,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "bq_tagging",
       "metadata": {}
     },
@@ -2113,7 +2113,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -2122,7 +2122,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -2131,7 +2131,7 @@
       "kind": "local_exec",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "local-exec",
       "metadata": {}
     },
@@ -2140,7 +2140,7 @@
       "kind": "null_resource_triggers",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "triggers",
       "metadata": {}
     },
@@ -2149,7 +2149,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "bq_tables",
       "metadata": {}
     },
@@ -2158,7 +2158,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "tag_template",
       "metadata": {}
     },
@@ -2167,7 +2167,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "check_cloudbuild_api",
       "metadata": {}
     },
@@ -2176,7 +2176,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -2185,7 +2185,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -2194,7 +2194,7 @@
       "kind": "local_exec",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "local-exec",
       "metadata": {}
     },
@@ -2203,7 +2203,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "check_cloudresourcemanager_api",
       "metadata": {}
     },
@@ -2212,7 +2212,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -2221,7 +2221,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -2230,7 +2230,7 @@
       "kind": "local_exec",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "local-exec",
       "metadata": {}
     },
@@ -2239,7 +2239,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "check_iam_api",
       "metadata": {}
     },
@@ -2248,7 +2248,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -2257,7 +2257,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -2266,7 +2266,7 @@
       "kind": "local_exec",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "local-exec",
       "metadata": {}
     },
@@ -2275,7 +2275,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "check_run_api",
       "metadata": {}
     },
@@ -2284,7 +2284,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -2293,7 +2293,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -2302,7 +2302,7 @@
       "kind": "local_exec",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "local-exec",
       "metadata": {}
     },
@@ -2311,7 +2311,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "check_serviceusage_api",
       "metadata": {}
     },
@@ -2320,7 +2320,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -2329,7 +2329,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -2338,7 +2338,7 @@
       "kind": "local_exec",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "local-exec",
       "metadata": {}
     },
@@ -2347,7 +2347,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
       "detail": "create_folder",
       "metadata": {}
     },
@@ -2356,7 +2356,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -2365,7 +2365,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -2374,7 +2374,7 @@
       "kind": "local_exec",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
       "detail": "local-exec",
       "metadata": {}
     },
@@ -2383,7 +2383,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "genai_marketing_search_target_site",
       "metadata": {}
     },
@@ -2392,7 +2392,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -2401,7 +2401,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -2410,7 +2410,7 @@
       "kind": "local_exec",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "local-exec",
       "metadata": {}
     },
@@ -2419,7 +2419,7 @@
       "kind": "null_resource_triggers",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "triggers",
       "metadata": {}
     },
@@ -2428,7 +2428,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "search_app",
       "metadata": {}
     },
@@ -2437,7 +2437,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "null_resource.py_venv",
       "metadata": {}
     },
@@ -2446,7 +2446,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -2455,7 +2455,7 @@
       "kind": "local_exec",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "local-exec",
       "metadata": {}
     },
@@ -2464,7 +2464,7 @@
       "kind": "null_resource_triggers",
       "semantic_role": "sink",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "triggers",
       "metadata": {}
     },
@@ -2473,7 +2473,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
       "detail": "bq_dataset",
       "metadata": {}
     },
@@ -2482,7 +2482,7 @@
       "kind": "output",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
       "detail": "gdrive_pointers",
       "metadata": {}
     },
@@ -2491,7 +2491,7 @@
       "kind": "output",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
       "detail": "genai_marketing_infra",
       "metadata": {}
     },
@@ -2500,7 +2500,7 @@
       "kind": "builtin",
       "semantic_role": "reference",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "path.module",
       "metadata": {}
     },
@@ -2509,7 +2509,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
       "detail": "google",
       "metadata": {}
     },
@@ -2518,7 +2518,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
       "detail": "google-beta",
       "metadata": {}
     },
@@ -2527,7 +2527,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "random",
       "metadata": {}
     },
@@ -2536,7 +2536,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -2545,7 +2545,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "length",
       "metadata": {}
     },
@@ -2554,7 +2554,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "lower",
       "metadata": {}
     },
@@ -2563,7 +2563,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "special",
       "metadata": {}
     },
@@ -2572,7 +2572,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "upper",
       "metadata": {}
     },
@@ -2581,7 +2581,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "search_app_creation.create_target_site",
       "metadata": {}
     },
@@ -2590,7 +2590,7 @@
       "kind": "terraform",
       "semantic_role": "control_plane",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
       "detail": "terraform",
       "metadata": {}
     },
@@ -2599,7 +2599,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
       "detail": "module_name",
       "metadata": {}
     },
@@ -2608,7 +2608,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
       "detail": "external",
       "metadata": {}
     },
@@ -2617,7 +2617,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
       "detail": "google",
       "metadata": {}
     },
@@ -2626,7 +2626,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
       "detail": "google-beta",
       "metadata": {}
     },
@@ -2635,7 +2635,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
       "detail": "local",
       "metadata": {}
     },
@@ -2644,7 +2644,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
       "detail": "null",
       "metadata": {}
     },
@@ -2653,7 +2653,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf",
       "detail": "random",
       "metadata": {}
     },
@@ -2662,7 +2662,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "transactions_aux_data.py.tftpl",
       "metadata": {}
     },
@@ -2671,7 +2671,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.age_groups",
       "metadata": {
         "is_root_input": true,
@@ -2685,7 +2685,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.campaigns_themes",
       "metadata": {
         "is_root_input": true,
@@ -2699,7 +2699,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/variables.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/variables.tf",
       "detail": "chat_bot_name",
       "metadata": {
         "is_root_input": true,
@@ -2713,7 +2713,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.code_model_name",
       "metadata": {
         "is_root_input": true,
@@ -2727,7 +2727,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "var.company_name",
       "metadata": {
         "is_root_input": true,
@@ -2741,7 +2741,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.competitors",
       "metadata": {
         "is_root_input": true,
@@ -2755,7 +2755,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.dataset_name",
       "metadata": {
         "is_root_input": true,
@@ -2769,7 +2769,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "var.dataset_tables_min_records",
       "metadata": {
         "is_root_input": true,
@@ -2783,7 +2783,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/variables.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/variables.tf",
       "detail": "datastore_storage_folder",
       "metadata": {
         "is_root_input": true,
@@ -2797,7 +2797,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "var.datastore_uris",
       "metadata": {
         "is_root_input": true,
@@ -2811,7 +2811,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.domain",
       "metadata": {
         "is_root_input": true,
@@ -2825,7 +2825,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
       "detail": "var.gdrive_folder_name",
       "metadata": {
         "is_root_input": true,
@@ -2839,7 +2839,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
       "detail": "var.genai_location",
       "metadata": {
         "is_root_input": true,
@@ -2853,7 +2853,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/variables.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/variables.tf",
       "detail": "genai_marketing_service_account",
       "metadata": {
         "is_root_input": true,
@@ -2867,7 +2867,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.genders",
       "metadata": {
         "is_root_input": true,
@@ -2881,7 +2881,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.goals",
       "metadata": {
         "is_root_input": true,
@@ -2895,7 +2895,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.image_model_name",
       "metadata": {
         "is_root_input": true,
@@ -2909,7 +2909,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
       "detail": "var.location",
       "metadata": {
         "is_root_input": true,
@@ -2923,7 +2923,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.product_names",
       "metadata": {
         "is_root_input": true,
@@ -2937,7 +2937,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.project_id",
       "metadata": {
         "is_root_input": true,
@@ -2951,7 +2951,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.prompt_brand_overview",
       "metadata": {
         "is_root_input": true,
@@ -2965,7 +2965,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.region",
       "metadata": {
         "is_root_input": true,
@@ -2979,7 +2979,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/variables.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/variables.tf",
       "detail": "search_app_name",
       "metadata": {
         "is_root_input": true,
@@ -2993,7 +2993,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/variables.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/variables.tf",
       "detail": "showconsumerinsights",
       "metadata": {
         "is_root_input": true,
@@ -3007,7 +3007,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.tag_template_id",
       "metadata": {
         "is_root_input": true,
@@ -3021,7 +3021,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.text_model_name",
       "metadata": {
         "is_root_input": true,
@@ -3035,7 +3035,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "GoogleCloudPlatform__genai-for-marketing.infra",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
       "detail": "var.transaction_types",
       "metadata": {
         "is_root_input": true,
@@ -5089,19 +5089,19 @@
   ],
   "modules": {
     "GoogleCloudPlatform__genai-for-marketing.infra": {
-      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra",
+      "directory": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra",
       "source_files": [
-        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/backend.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/locals.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/variables.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf"
+        "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/backend.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/locals.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/outputs.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/search-conversation.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/shares.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/variables.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/versions.tf"
       ],
       "variables": [
         "age_groups",
@@ -5147,7 +5147,7 @@
             "project_id"
           ],
           "module_path": "module.gcs_assets_bucket",
-          "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf"
+          "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/app.tf"
         },
         {
           "label": "bigquery",
@@ -5162,7 +5162,7 @@
             "tables"
           ],
           "module_path": "module.bigquery",
-          "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf"
+          "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/bq.tf"
         },
         {
           "label": "genai_run_service_account",
@@ -5174,7 +5174,7 @@
             "project_roles"
           ],
           "module_path": "module.genai_run_service_account",
-          "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf"
+          "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/iam.tf"
         },
         {
           "label": "project_services",
@@ -5186,7 +5186,7 @@
             "project_id"
           ],
           "module_path": "module.project_services",
-          "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf"
+          "source_file": "/home/XXXX-2/work/IaC/rq3/r3/GoogleCloudPlatform__genai-for-marketing_extract_xzj_pzix/GoogleCloudPlatform__genai-for-marketing/infra/main.tf"
         }
       ],
       "parse_errors": []

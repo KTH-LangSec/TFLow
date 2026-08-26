@@ -4,8 +4,8 @@
     "edge_count": 229
   },
   "warnings": [
-    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/.terraform/modules/modules.json",
-    "Remote modules requested but module manifest was not found: /home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/.terraform/modules/modules.json"
+    "Remote modules requested but module manifest was not found: /home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/.terraform/modules/modules.json",
+    "Remote modules requested but module manifest was not found: /home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/.terraform/modules/modules.json"
   ],
   "nodes": [
     {
@@ -22,7 +22,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.archive_provider",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
       "detail": "azurerm",
       "metadata": {}
     },
@@ -31,7 +31,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.archive_provider",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
       "detail": "value",
       "metadata": {}
     },
@@ -40,7 +40,7 @@
       "kind": "terraform",
       "semantic_role": "control_plane",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.archive_provider",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
       "detail": "terraform",
       "metadata": {}
     },
@@ -49,7 +49,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.archive_provider",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
       "detail": "azurerm",
       "metadata": {}
     },
@@ -58,7 +58,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.archive_provider",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
       "detail": "oidc_request_token",
       "metadata": {
         "is_root_input": true,
@@ -72,7 +72,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.archive_provider",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
       "detail": "oidc_request_url",
       "metadata": {
         "is_root_input": true,
@@ -86,7 +86,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.archive_provider",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
       "detail": "oidc_token",
       "metadata": {
         "is_root_input": true,
@@ -100,7 +100,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.archive_provider",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf",
       "detail": "oidc_token_file_path",
       "metadata": {
         "is_root_input": true,
@@ -114,7 +114,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "aml_appins",
       "metadata": {}
     },
@@ -123,7 +123,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -132,7 +132,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "application_type",
       "metadata": {}
     },
@@ -141,7 +141,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -150,7 +150,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "azurerm_application_insights.aml_appins.id",
       "metadata": {}
     },
@@ -159,7 +159,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -168,7 +168,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -177,7 +177,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "resource_group_name",
       "metadata": {}
     },
@@ -186,7 +186,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "acr",
       "metadata": {}
     },
@@ -195,7 +195,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -204,7 +204,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "admin_enabled",
       "metadata": {}
     },
@@ -213,7 +213,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -222,7 +222,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "azurerm_container_registry.acr.id",
       "metadata": {}
     },
@@ -231,7 +231,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -240,7 +240,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -249,7 +249,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "resource_group_name",
       "metadata": {}
     },
@@ -258,7 +258,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "sku",
       "metadata": {}
     },
@@ -267,7 +267,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "akv",
       "metadata": {}
     },
@@ -276,7 +276,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -285,7 +285,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -294,7 +294,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "azurerm_key_vault.akv.id",
       "metadata": {}
     },
@@ -303,7 +303,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -312,7 +312,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -321,7 +321,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "resource_group_name",
       "metadata": {}
     },
@@ -330,7 +330,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "sku_name",
       "metadata": {}
     },
@@ -339,7 +339,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "tenant_id",
       "metadata": {}
     },
@@ -348,7 +348,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "batch",
       "metadata": {}
     },
@@ -357,7 +357,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -366,7 +366,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "identity",
       "metadata": {}
     },
@@ -375,7 +375,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "type",
       "metadata": {}
     },
@@ -384,7 +384,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "azurerm_machine_learning_compute_cluster.batch.identity[0].principal_id",
       "metadata": {}
     },
@@ -393,7 +393,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -402,7 +402,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "machine_learning_workspace_id",
       "metadata": {}
     },
@@ -411,7 +411,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -420,7 +420,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "scale_settings",
       "metadata": {}
     },
@@ -429,7 +429,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "max_node_count",
       "metadata": {}
     },
@@ -438,7 +438,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "min_node_count",
       "metadata": {}
     },
@@ -447,7 +447,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "scale_down_nodes_after_idle_duration",
       "metadata": {}
     },
@@ -456,7 +456,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "vm_priority",
       "metadata": {}
     },
@@ -465,7 +465,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "vm_size",
       "metadata": {}
     },
@@ -474,7 +474,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "training",
       "metadata": {}
     },
@@ -483,7 +483,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -492,7 +492,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "identity",
       "metadata": {}
     },
@@ -501,7 +501,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "type",
       "metadata": {}
     },
@@ -510,7 +510,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "azurerm_machine_learning_compute_cluster.training.identity[0].principal_id",
       "metadata": {}
     },
@@ -519,7 +519,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -528,7 +528,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "machine_learning_workspace_id",
       "metadata": {}
     },
@@ -537,7 +537,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -546,7 +546,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "scale_settings",
       "metadata": {}
     },
@@ -555,7 +555,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "max_node_count",
       "metadata": {}
     },
@@ -564,7 +564,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "min_node_count",
       "metadata": {}
     },
@@ -573,7 +573,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "scale_down_nodes_after_idle_duration",
       "metadata": {}
     },
@@ -582,7 +582,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "vm_priority",
       "metadata": {}
     },
@@ -591,7 +591,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "vm_size",
       "metadata": {}
     },
@@ -600,7 +600,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "workspace_artifact",
       "metadata": {}
     },
@@ -609,7 +609,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -618,7 +618,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -627,7 +627,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -636,7 +636,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "service_data_auth_identity",
       "metadata": {}
     },
@@ -645,7 +645,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "storage_container_id",
       "metadata": {}
     },
@@ -654,7 +654,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "workspace_id",
       "metadata": {}
     },
@@ -663,7 +663,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "workspace_blob",
       "metadata": {}
     },
@@ -672,7 +672,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -681,7 +681,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -690,7 +690,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "is_default",
       "metadata": {}
     },
@@ -699,7 +699,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -708,7 +708,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "service_data_auth_identity",
       "metadata": {}
     },
@@ -717,7 +717,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "storage_container_id",
       "metadata": {}
     },
@@ -726,7 +726,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "workspace_id",
       "metadata": {}
     },
@@ -735,7 +735,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "workspace_working_dir",
       "metadata": {}
     },
@@ -744,7 +744,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -753,7 +753,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -762,7 +762,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -771,7 +771,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "service_data_auth_identity",
       "metadata": {}
     },
@@ -780,7 +780,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "storage_container_id",
       "metadata": {}
     },
@@ -789,7 +789,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "workspace_id",
       "metadata": {}
     },
@@ -798,7 +798,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "workspace_file",
       "metadata": {}
     },
@@ -807,7 +807,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -816,7 +816,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -825,7 +825,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -834,7 +834,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "service_data_identity",
       "metadata": {}
     },
@@ -843,7 +843,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "storage_fileshare_id",
       "metadata": {}
     },
@@ -852,7 +852,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "workspace_id",
       "metadata": {}
     },
@@ -861,7 +861,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "adl_mlw",
       "metadata": {}
     },
@@ -870,7 +870,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__comments__",
       "metadata": {}
     },
@@ -879,7 +879,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "value",
       "metadata": {}
     },
@@ -888,7 +888,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -897,7 +897,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "application_insights_id",
       "metadata": {}
     },
@@ -906,7 +906,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "container_registry_id",
       "metadata": {}
     },
@@ -915,7 +915,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -924,7 +924,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "azurerm_machine_learning_workspace.adl_mlw.id",
       "metadata": {}
     },
@@ -933,7 +933,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "identity",
       "metadata": {}
     },
@@ -942,7 +942,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "type",
       "metadata": {}
     },
@@ -951,7 +951,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "azurerm_machine_learning_workspace.adl_mlw.identity[0].principal_id",
       "metadata": {}
     },
@@ -960,7 +960,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "key_vault_id",
       "metadata": {}
     },
@@ -969,7 +969,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -978,7 +978,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -987,7 +987,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "public_network_access_enabled",
       "metadata": {}
     },
@@ -996,7 +996,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "resource_group_name",
       "metadata": {}
     },
@@ -1005,7 +1005,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "storage_account_id",
       "metadata": {}
     },
@@ -1014,7 +1014,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "v1_legacy_mode_enabled",
       "metadata": {}
     },
@@ -1023,7 +1023,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "rg",
       "metadata": {}
     },
@@ -1032,7 +1032,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1041,7 +1041,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -1050,7 +1050,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -1059,7 +1059,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "batch_blob",
       "metadata": {}
     },
@@ -1068,7 +1068,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1077,7 +1077,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "principal_id",
       "metadata": {}
     },
@@ -1086,7 +1086,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "role_definition_name",
       "metadata": {}
     },
@@ -1095,7 +1095,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "scope",
       "metadata": {}
     },
@@ -1104,7 +1104,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "batch_data_scientist",
       "metadata": {}
     },
@@ -1113,7 +1113,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1122,7 +1122,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "principal_id",
       "metadata": {}
     },
@@ -1131,7 +1131,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "role_definition_name",
       "metadata": {}
     },
@@ -1140,7 +1140,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "scope",
       "metadata": {}
     },
@@ -1149,7 +1149,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "batch_queue",
       "metadata": {}
     },
@@ -1158,7 +1158,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1167,7 +1167,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "principal_id",
       "metadata": {}
     },
@@ -1176,7 +1176,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "role_definition_name",
       "metadata": {}
     },
@@ -1185,7 +1185,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "scope",
       "metadata": {}
     },
@@ -1194,7 +1194,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "batch_table",
       "metadata": {}
     },
@@ -1203,7 +1203,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1212,7 +1212,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "principal_id",
       "metadata": {}
     },
@@ -1221,7 +1221,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "role_definition_name",
       "metadata": {}
     },
@@ -1230,7 +1230,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "scope",
       "metadata": {}
     },
@@ -1239,7 +1239,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "training_blob",
       "metadata": {}
     },
@@ -1248,7 +1248,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1257,7 +1257,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "principal_id",
       "metadata": {}
     },
@@ -1266,7 +1266,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "role_definition_name",
       "metadata": {}
     },
@@ -1275,7 +1275,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "scope",
       "metadata": {}
     },
@@ -1284,7 +1284,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "training_data_scientist",
       "metadata": {}
     },
@@ -1293,7 +1293,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1302,7 +1302,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "principal_id",
       "metadata": {}
     },
@@ -1311,7 +1311,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "role_definition_name",
       "metadata": {}
     },
@@ -1320,7 +1320,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "scope",
       "metadata": {}
     },
@@ -1329,7 +1329,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "training_queue",
       "metadata": {}
     },
@@ -1338,7 +1338,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1347,7 +1347,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "principal_id",
       "metadata": {}
     },
@@ -1356,7 +1356,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "role_definition_name",
       "metadata": {}
     },
@@ -1365,7 +1365,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "scope",
       "metadata": {}
     },
@@ -1374,7 +1374,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "training_table",
       "metadata": {}
     },
@@ -1383,7 +1383,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1392,7 +1392,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "principal_id",
       "metadata": {}
     },
@@ -1401,7 +1401,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "role_definition_name",
       "metadata": {}
     },
@@ -1410,7 +1410,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "scope",
       "metadata": {}
     },
@@ -1419,7 +1419,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "workspace_data_scientist",
       "metadata": {}
     },
@@ -1428,7 +1428,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1437,7 +1437,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "principal_id",
       "metadata": {}
     },
@@ -1446,7 +1446,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "role_definition_name",
       "metadata": {}
     },
@@ -1455,7 +1455,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "scope",
       "metadata": {}
     },
@@ -1464,7 +1464,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "stacc",
       "metadata": {}
     },
@@ -1473,7 +1473,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__comments__",
       "metadata": {}
     },
@@ -1482,7 +1482,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "value",
       "metadata": {}
     },
@@ -1491,7 +1491,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1500,7 +1500,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "account_replication_type",
       "metadata": {}
     },
@@ -1509,7 +1509,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "account_tier",
       "metadata": {}
     },
@@ -1518,7 +1518,7 @@
       "kind": "depends_on",
       "semantic_role": "sink",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "depends_on",
       "metadata": {}
     },
@@ -1527,7 +1527,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "azurerm_storage_account.stacc.id",
       "metadata": {}
     },
@@ -1536,7 +1536,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "location",
       "metadata": {}
     },
@@ -1545,7 +1545,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -1554,7 +1554,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "resource_group_name",
       "metadata": {}
     },
@@ -1563,7 +1563,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "shared_access_key_enabled",
       "metadata": {}
     },
@@ -1572,7 +1572,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "workspace_artifact",
       "metadata": {}
     },
@@ -1581,7 +1581,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1590,7 +1590,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "container_access_type",
       "metadata": {}
     },
@@ -1599,7 +1599,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "azurerm_storage_container.workspace_artifact.id",
       "metadata": {}
     },
@@ -1608,7 +1608,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -1617,7 +1617,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "storage_account_id",
       "metadata": {}
     },
@@ -1626,7 +1626,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "workspace_blob",
       "metadata": {}
     },
@@ -1635,7 +1635,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1644,7 +1644,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "container_access_type",
       "metadata": {}
     },
@@ -1653,7 +1653,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "azurerm_storage_container.workspace_blob.id",
       "metadata": {}
     },
@@ -1662,7 +1662,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -1671,7 +1671,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "storage_account_id",
       "metadata": {}
     },
@@ -1680,7 +1680,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "workspace_working_dir",
       "metadata": {}
     },
@@ -1689,7 +1689,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1698,7 +1698,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "container_access_type",
       "metadata": {}
     },
@@ -1707,7 +1707,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "azurerm_storage_container.workspace_working_dir.id",
       "metadata": {}
     },
@@ -1716,7 +1716,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -1725,7 +1725,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "storage_account_id",
       "metadata": {}
     },
@@ -1734,7 +1734,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "workspace_file",
       "metadata": {}
     },
@@ -1743,7 +1743,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1752,7 +1752,7 @@
       "kind": "resource",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "azurerm_storage_share.workspace_file.id",
       "metadata": {}
     },
@@ -1761,7 +1761,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "name",
       "metadata": {}
     },
@@ -1770,7 +1770,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "quota",
       "metadata": {}
     },
@@ -1779,7 +1779,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "storage_account_id",
       "metadata": {}
     },
@@ -1788,7 +1788,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "current",
       "metadata": {}
     },
@@ -1797,7 +1797,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "__is_block__",
       "metadata": {}
     },
@@ -1806,7 +1806,7 @@
       "kind": "data",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "data.azurerm_client_config.current.tenant_id",
       "metadata": {}
     },
@@ -1824,7 +1824,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
       "detail": "azurerm",
       "metadata": {}
     },
@@ -1833,7 +1833,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
       "detail": "machine_learning",
       "metadata": {}
     },
@@ -1842,7 +1842,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
       "detail": "purge_soft_deleted_workspace_on_destroy",
       "metadata": {}
     },
@@ -1851,7 +1851,7 @@
       "kind": "terraform",
       "semantic_role": "control_plane",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
       "detail": "terraform",
       "metadata": {}
     },
@@ -1860,7 +1860,7 @@
       "kind": "backend_config",
       "semantic_role": "control_plane",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
       "detail": "azurerm",
       "metadata": {}
     },
@@ -1869,7 +1869,7 @@
       "kind": "attribute",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
       "detail": "value",
       "metadata": {}
     },
@@ -1878,7 +1878,7 @@
       "kind": "provider_config",
       "semantic_role": "control_plane",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/terraform.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/terraform.tf",
       "detail": "azurerm",
       "metadata": {}
     },
@@ -1887,7 +1887,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.appinsights_name",
       "metadata": {
         "is_root_input": true,
@@ -1901,7 +1901,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.batch_cluster_idle_seconds",
       "metadata": {
         "is_root_input": true,
@@ -1915,7 +1915,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.batch_cluster_max_nodes",
       "metadata": {
         "is_root_input": true,
@@ -1929,7 +1929,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.batch_cluster_min_nodes",
       "metadata": {
         "is_root_input": true,
@@ -1943,7 +1943,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.batch_cluster_name",
       "metadata": {
         "is_root_input": true,
@@ -1957,7 +1957,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.batch_cluster_vm_size",
       "metadata": {
         "is_root_input": true,
@@ -1971,7 +1971,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.container_registry_name",
       "metadata": {
         "is_root_input": true,
@@ -1985,7 +1985,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.keyvault_name",
       "metadata": {
         "is_root_input": true,
@@ -1999,7 +1999,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.location",
       "metadata": {
         "is_root_input": true,
@@ -2013,7 +2013,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.rg_name",
       "metadata": {
         "is_root_input": true,
@@ -2027,7 +2027,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/variables.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/variables.tf",
       "detail": "service_principal_object_id",
       "metadata": {
         "is_root_input": true,
@@ -2041,7 +2041,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.storage_acct",
       "metadata": {
         "is_root_input": true,
@@ -2055,7 +2055,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/variables.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/variables.tf",
       "detail": "tfstate_rg_name",
       "metadata": {
         "is_root_input": true,
@@ -2069,7 +2069,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/variables.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/variables.tf",
       "detail": "tfstate_storage_acct",
       "metadata": {
         "is_root_input": true,
@@ -2083,7 +2083,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.training_cluster_idle_seconds",
       "metadata": {
         "is_root_input": true,
@@ -2097,7 +2097,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.training_cluster_max_nodes",
       "metadata": {
         "is_root_input": true,
@@ -2111,7 +2111,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.training_cluster_min_nodes",
       "metadata": {
         "is_root_input": true,
@@ -2125,7 +2125,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.training_cluster_name",
       "metadata": {
         "is_root_input": true,
@@ -2139,7 +2139,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.training_cluster_vm_size",
       "metadata": {
         "is_root_input": true,
@@ -2153,7 +2153,7 @@
       "kind": "variable",
       "semantic_role": "symbol",
       "module_path": "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace",
-      "source_file": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+      "source_file": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
       "detail": "var.workspace_name",
       "metadata": {
         "is_root_input": true,
@@ -3541,9 +3541,9 @@
   ],
   "modules": {
     "microsoft__dstoolkit-mlops-v2.infra.archive_provider": {
-      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider",
+      "directory": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider",
       "source_files": [
-        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf"
+        "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/archive_provider/update_provider.tf"
       ],
       "variables": [
         "oidc_request_token",
@@ -3556,12 +3556,12 @@
       "parse_errors": []
     },
     "microsoft__dstoolkit-mlops-v2.infra.terraform.public_workspace": {
-      "directory": "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace",
+      "directory": "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace",
       "source_files": [
-        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/terraform.tf",
-        "/home/rof13thfloor/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/variables.tf"
+        "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/main.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/provider.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/terraform.tf",
+        "/home/XXXX-2/work/IaC/rq3/r3/microsoft__dstoolkit-mlops-v2_extract_lgukns2n/microsoft__dstoolkit-mlops-v2/infra/terraform/public_workspace/variables.tf"
       ],
       "variables": [
         "appinsights_name",
