@@ -15,6 +15,8 @@ It includes the evaluation results, the implementation of KICS queries using OPA
 │   ├── class-4/
 │   ├── class-5/
 │   └── README.md
+├── ThreatModel/                       # Threat classes and source-sink mappings
+│   └── README.md
 ├── TFLow/                             # Terraform data-flow analysis tool
 │   ├── pg_extractor/                   
 │   ├── TerraDS-data/                   
@@ -47,11 +49,12 @@ It includes the evaluation results, the implementation of KICS queries using OPA
 
 - `evaluation/` contains the experimental outputs used to answer the paper's research questions, including correctness checks, validated flows, reachability artifacts, upstream reports, and KICS results.
 - `PoCs/` contains demonstrations for threat Classes 2/3, 4, and 5.
+- `ThreatModel/` lists the assets, sources, and sinks of each threat subclass.
 - `TFLow/` contains the extractor, graph model, semantic analysis, runners, tests, and reachability configuration for the Terraform data-flow analysis tool.
 
 ## Notes
 
-Additional README files in `PoCs/`, `TFLow/`, and the relevant evaluation subdirectories provide usage and artifact-specific details.
+Additional README files in `PoCs/`, `ThreatModel/`, `TFLow/`, and the relevant evaluation subdirectories provide usage and artifact-specific details.
 
 ## Updated TerraDS Dataset
 We use an updated version of the TerraDS dataset in the evaluation. This dataset is accessible at the [TerraDS Repository](https://figshare.com/s/c17bcc090520e61bf714). All IDs in the evaluation results correspond to the IDs in this updated dataset.
